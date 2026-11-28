@@ -1,0 +1,83 @@
+{
+  "id": "reply",
+  "version": 1,
+  "title": "回消息人格测试",
+  "category": "love",
+  "theme": "pastel",
+  "cover": "回",
+  "description": "消息已读不回的人，心里在想什么。",
+  "duration": "2 分钟",
+  "scoring": { "type": "weights" },
+  "questions": [
+    { "id": "q1", "text": "手机响了一声，你：", "options": [
+      { "id": "q1a", "text": "立刻拿起来看", "score": { "instant": 2, "seen": 1 } },
+      { "id": "q1b", "text": "等忙完这一波再看", "score": { "forget": 2, "draft": 1 } },
+      { "id": "q1c", "text": "看一眼，想好怎么回，然后忘了", "score": { "seen": 2, "forget": 1 } }
+    ] },
+    { "id": "q2", "text": "你回消息的长度通常：", "options": [
+      { "id": "q2a", "text": "一句，不超过十个字", "score": { "seen": 2, "instant": 1 } },
+      { "id": "q2b", "text": "分段，一条接一条", "score": { "essay": 2, "voice": 1 } },
+      { "id": "q2c", "text": "语音，六十秒那种", "score": { "voice": 2, "call": 1 } }
+    ] },
+    { "id": "q3", "text": "有人给你发「在吗」，你：", "options": [
+      { "id": "q3a", "text": "在，什么事", "score": { "instant": 2, "seen": 1 } },
+      { "id": "q3b", "text": "直接打电话过去", "score": { "call": 2, "voice": 1 } },
+      { "id": "q3c", "text": "等他说清楚是什么事", "score": { "forget": 2, "seen": 1 } }
+    ] },
+    { "id": "q4", "text": "你打了一大段话，最后：", "options": [
+      { "id": "q4a", "text": "删了，只发了一个好的", "score": { "draft": 2, "seen": 1 } },
+      { "id": "q4b", "text": "发了，还补一句有点长", "score": { "essay": 2, "voice": 1 } },
+      { "id": "q4c", "text": "改成语音说", "score": { "voice": 2, "call": 1 } }
+    ] },
+    { "id": "q5", "text": "朋友失恋，凌晨发来一长段，你：", "options": [
+      { "id": "q5a", "text": "逐条回，写到天亮", "score": { "essay": 2, "instant": 1 } },
+      { "id": "q5b", "text": "发一个抱抱的表情包", "score": { "sticker": 2, "seen": 1 } },
+      { "id": "q5c", "text": "直接打过去，说别打字了", "score": { "call": 2, "voice": 1 } }
+    ] },
+    { "id": "q6", "text": "你的聊天记录里，最常出现的是：", "options": [
+      { "id": "q6a", "text": "哈哈哈，后面跟一堆图", "score": { "sticker": 2, "seen": 1 } },
+      { "id": "q6b", "text": "一整屏的绿色长条", "score": { "essay": 2, "instant": 1 } },
+      { "id": "q6c", "text": "对方说三句，你回一句", "score": { "seen": 2, "forget": 1 } }
+    ] },
+    { "id": "q7", "text": "看到一条不想回的消息，你：", "options": [
+      { "id": "q7a", "text": "放一边，等一个合适的时机", "score": { "forget": 2, "draft": 1 } },
+      { "id": "q7b", "text": "回个表情包，表示收到了", "score": { "sticker": 2, "seen": 1 } },
+      { "id": "q7c", "text": "回一句收到，然后结束", "score": { "seen": 2, "instant": 1 } }
+    ] },
+    { "id": "q8", "text": "你手机的电量，通常：", "options": [
+      { "id": "q8a", "text": "下午就见底，一直在回消息", "score": { "instant": 2, "essay": 1 } },
+      { "id": "q8b", "text": "晚上还有八十", "score": { "forget": 2, "seen": 1 } },
+      { "id": "q8c", "text": "经常关机，找我请打电话", "score": { "call": 2, "forget": 1 } }
+    ] },
+    { "id": "q9", "text": "你有事找朋友，会：", "options": [
+      { "id": "q9a", "text": "打字说清楚，一次性说完", "score": { "essay": 2, "draft": 1 } },
+      { "id": "q9b", "text": "打电话，打字太慢", "score": { "call": 2, "voice": 1 } },
+      { "id": "q9c", "text": "发条语音", "score": { "voice": 2, "call": 1 } }
+    ] },
+    { "id": "q10", "text": "你的草稿箱里存着：", "options": [
+      { "id": "q10a", "text": "三条没发出去的表白", "score": { "draft": 2, "essay": 1 } },
+      { "id": "q10b", "text": "几个写了又删的算了", "score": { "draft": 2, "sticker": 1 } },
+      { "id": "q10c", "text": "空的，我想什么说什么", "score": { "instant": 2, "call": 1 } }
+    ] },
+    { "id": "q11", "text": "对方回得很慢，你：", "options": [
+      { "id": "q11a", "text": "继续发，直到他回", "score": { "instant": 2, "essay": 1 } },
+      { "id": "q11b", "text": "也不回了，互相耗着", "score": { "seen": 2, "forget": 1 } },
+      { "id": "q11c", "text": "直接打电话问他是不是出事了", "score": { "call": 2, "voice": 1 } }
+    ] },
+    { "id": "q12", "text": "如果消息有已读提示，你：", "options": [
+      { "id": "q12a", "text": "会看十遍，确认自己没打错字", "score": { "draft": 2, "essay": 1 } },
+      { "id": "q12b", "text": "无所谓，我本来就不点开", "score": { "forget": 2, "seen": 1 } },
+      { "id": "q12c", "text": "已读不回，理直气壮", "score": { "seen": 2, "sticker": 1 } }
+    ] }
+  ],
+  "results": [
+    { "id": "instant", "seal": "秒", "title": "秒回选手", "tag": "手机长在手上", "subtitle": "不是我很闲，是我怕你等", "summary": "你的消息永远是对方正在输入的最快版本。", "traits": ["洗澡也把手机放旁边", "回完还要补一句刚看到", "最恨别人已读不回"], "strengths": ["让人安心，从不吊着", "效率高，沟通不费劲", "热情，聊天不冷场"], "matchingReason": "在「手机响」「对方回得慢」这些题里，你都选了马上回的那一边。", "easterEgg": "你秒回，然后盯着屏幕等了一个小时。", "shareText": "我不是闲，我是怕你等。" },
+    { "id": "draft", "seal": "稿", "title": "草稿箱人格", "tag": "写了又删", "subtitle": "我打了三百字，发出去一个嗯", "summary": "你脑子里的话很多，真正发出去的很少，删掉的最多。", "traits": ["一句话要改五遍", "发完立刻回看，想撤回", "对表情符号的用法有严格标准"], "strengths": ["说话谨慎，不伤人", "在意对方的感受", "文字能力强，写得出分寸"], "matchingReason": "在「打一大段」「表白」「回喜欢的人」这些题里，你都选了写了又删的那一边。", "easterEgg": "你的输入法比你的朋友更了解你。", "shareText": "我打了三百字，最后发了一个嗯。" },
+    { "id": "forget", "seal": "忘", "title": "隔天回选手", "tag": "看到就忘", "subtitle": "我不是不回，我是当时在忙，然后就忘了", "summary": "你的消息通常会晚一天到，但一定会到。", "traits": ["未读红点常年九十九", "想起来回的时候，事情已经过去了", "突然半夜回一条很长的"], "strengths": ["不被手机控制", "真有急事会打电话", "回得晚，但回得认真"], "matchingReason": "在「手机响」「不想回的消息」这些题里，你都选了放一放的那一边。", "easterEgg": "你回在吗，对方已经换了工作。", "shareText": "我回得慢，但我回得很真诚。" },
+    { "id": "seen", "seal": "读", "title": "已读不回", "tag": "用眼神回复", "subtitle": "我看到了，我在心里回过了", "summary": "你不是不在乎，你只是在脑内完成了整段对话。", "traits": ["点开看完就退出，觉得已经回应过", "看到长消息会先收藏，然后再也没看", "面对面反而话很多"], "strengths": ["不被无效社交消耗", "省话，句句有用", "重要的事一定当面说"], "matchingReason": "在「不想回的消息」「对方回得慢」这些题里，你都选了不着急回的那一边。", "easterEgg": "你已读了一条，对方在等你三天。", "shareText": "我回了，在心里回的。" },
+    { "id": "voice", "seal": "语", "title": "语音长条", "tag": "六十秒乘五", "subtitle": "打字太慢，我直接说", "summary": "你的聊天记录里全是绿色长条，朋友都学会了转文字。", "traits": ["一条语音能顶一篇日记", "边说边笑，自己先乐", "手上有事也要发语音"], "strengths": ["表达有温度，听得见情绪", "效率高，一件事一次说完", "不怕露怯，很真诚"], "matchingReason": "在「回消息的方式」「有事找朋友」这些题里，你都选了说出来那一边。", "easterEgg": "你发过最长的一条语音，时长五分四十秒。", "shareText": "打字太慢，我直接说。" },
+    { "id": "sticker", "seal": "包", "title": "表情包人格", "tag": "一张图顶十句话", "subtitle": "我不是不想聊，我是词穷", "summary": "你的聊天记录可以没有任何文字，但绝不可能没有图。", "traits": ["收藏夹里有五千张表情包", "能用图解决绝不打字", "发表情包前会挑很久"], "strengths": ["气氛担当，从不冷场", "情绪表达准确，一张图到位", "不给对方压力，轻松"], "matchingReason": "在「怎么回」「不想回」这些题里，你都选了用图代替文字那一边。", "easterEgg": "你吵架吵到一半，发了一个算了，然后真的算了。", "shareText": "我没什么想说的，但我有很多图。" },
+    { "id": "essay", "seal": "文", "title": "小作文选手", "tag": "一条顶一篇", "subtitle": "我怕说得不够清楚，于是一次说完", "summary": "别人的消息是一句，你的是一条带小标题的长文。", "traits": ["回消息会自动分段", "一件事要交代清楚背景和原因", "看到嗯会有点受伤"], "strengths": ["表达清楚，不产生误会", "认真对待每一次交流", "逻辑好，能一次说完"], "matchingReason": "在「回消息的长度」「朋友失恋」这些题里，你都选了写很多的那一边。", "easterEgg": "你发完小作文，对方回了一个好，你盯着那个字看了很久。", "shareText": "我不是话多，我是怕你没听懂。" },
+    { "id": "call", "seal": "电", "title": "直接打电话", "tag": "打字太慢", "subtitle": "三句话能说清的事，别发三十条", "summary": "在你这里，沟通成本最低的方式是按下通话键。", "traits": ["微信常年静音，电话一定接", "有事直接打，不铺垫", "最烦在吗两个字"], "strengths": ["效率极高，问题当场解决", "敢直接面对，不躲", "有急事一定找得到人"], "matchingReason": "在「有事找朋友」「对方回得慢」这些题里，你都选了直接打电话那一边。", "easterEgg": "你打过去，对方正在开会，你说那我等你散会。", "shareText": "在吗？在。那我说了。" }
+  ]
+}

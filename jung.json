@@ -1,0 +1,982 @@
+{
+  "id": "jung",
+  "version": 1,
+  "title": "荣格潜意识原型",
+  "category": "personality",
+  "theme": "mystic",
+  "cover": "原",
+  "description": "英雄、智者、小丑、照顾者……你反复扮演的那个角色，往往不是别人安排的，是你自己选的。",
+  "duration": "4 分钟",
+  "scoring": {
+    "type": "weights"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "text": "遇到一件很难的事，你第一反应是：",
+      "options": [
+        {
+          "id": "q1a",
+          "text": "硬扛，扛过去再说",
+          "score": {
+            "hero": 2,
+            "ruler": 1
+          }
+        },
+        {
+          "id": "q1b",
+          "text": "先拆解，搞清楚难点在哪",
+          "score": {
+            "sage": 2,
+            "magician": 1
+          }
+        },
+        {
+          "id": "q1c",
+          "text": "先找个人一起面对",
+          "score": {
+            "caregiver": 2,
+            "lover": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "你更希望自己成为：",
+      "options": [
+        {
+          "id": "q2a",
+          "text": "被人记住的人",
+          "score": {
+            "hero": 2,
+            "ruler": 1
+          }
+        },
+        {
+          "id": "q2b",
+          "text": "活得明白的人",
+          "score": {
+            "sage": 2,
+            "innocent": 1
+          }
+        },
+        {
+          "id": "q2c",
+          "text": "自由自在的人",
+          "score": {
+            "explorer": 2,
+            "jester": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "在一群人里，你常常：",
+      "options": [
+        {
+          "id": "q3a",
+          "text": "讲点好笑的，把气氛托起来",
+          "score": {
+            "jester": 2,
+            "lover": 1
+          }
+        },
+        {
+          "id": "q3b",
+          "text": "安静听着，偶尔一句见血",
+          "score": {
+            "sage": 3
+          }
+        },
+        {
+          "id": "q3c",
+          "text": "张罗吃的喝的，照顾大家",
+          "score": {
+            "caregiver": 2,
+            "everyman": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "你最容易被人说：",
+      "options": [
+        {
+          "id": "q4a",
+          "text": "你太较真了",
+          "score": {
+            "hero": 2,
+            "ruler": 1
+          }
+        },
+        {
+          "id": "q4b",
+          "text": "你想太多了",
+          "score": {
+            "sage": 2,
+            "magician": 1
+          }
+        },
+        {
+          "id": "q4c",
+          "text": "你怎么老不正经",
+          "score": {
+            "jester": 2,
+            "rebel": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "看到一条不公平的规则，你：",
+      "options": [
+        {
+          "id": "q5a",
+          "text": "直接掀桌子",
+          "score": {
+            "rebel": 2,
+            "hero": 1
+          }
+        },
+        {
+          "id": "q5b",
+          "text": "想办法绕过去",
+          "score": {
+            "magician": 2,
+            "explorer": 1
+          }
+        },
+        {
+          "id": "q5c",
+          "text": "在自己那一亩地里改",
+          "score": {
+            "ruler": 2,
+            "creator": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "你更愿意被爱，还是被敬：",
+      "options": [
+        {
+          "id": "q6a",
+          "text": "被敬",
+          "score": {
+            "ruler": 2,
+            "hero": 1
+          }
+        },
+        {
+          "id": "q6b",
+          "text": "被爱",
+          "score": {
+            "lover": 2,
+            "caregiver": 1
+          }
+        },
+        {
+          "id": "q6c",
+          "text": "都无所谓，别管我就行",
+          "score": {
+            "explorer": 2,
+            "rebel": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "text": "你独处时最常做的事：",
+      "options": [
+        {
+          "id": "q7a",
+          "text": "做点东西，写写画画",
+          "score": {
+            "creator": 2,
+            "magician": 1
+          }
+        },
+        {
+          "id": "q7b",
+          "text": "看资料，越看越深",
+          "score": {
+            "sage": 3
+          }
+        },
+        {
+          "id": "q7c",
+          "text": "发呆，或者出门乱走",
+          "score": {
+            "explorer": 2,
+            "innocent": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "text": "朋友崩溃大哭，你会：",
+      "options": [
+        {
+          "id": "q8a",
+          "text": "抱着他，让他哭完",
+          "score": {
+            "caregiver": 2,
+            "lover": 1
+          }
+        },
+        {
+          "id": "q8b",
+          "text": "帮他理清下一步怎么办",
+          "score": {
+            "sage": 2,
+            "ruler": 1
+          }
+        },
+        {
+          "id": "q8c",
+          "text": "讲个烂笑话，先把他逗笑",
+          "score": {
+            "jester": 2,
+            "caregiver": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "text": "你更相信：",
+      "options": [
+        {
+          "id": "q9a",
+          "text": "努力就有用",
+          "score": {
+            "hero": 2,
+            "innocent": 1
+          }
+        },
+        {
+          "id": "q9b",
+          "text": "方法比努力重要",
+          "score": {
+            "sage": 2,
+            "magician": 1
+          }
+        },
+        {
+          "id": "q9c",
+          "text": "运气比什么都重要",
+          "score": {
+            "jester": 2,
+            "everyman": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "text": "在一个新集体里，你会先：",
+      "options": [
+        {
+          "id": "q10a",
+          "text": "摸清谁说了算",
+          "score": {
+            "ruler": 2,
+            "sage": 1
+          }
+        },
+        {
+          "id": "q10b",
+          "text": "找最需要帮助的人",
+          "score": {
+            "caregiver": 2,
+            "everyman": 1
+          }
+        },
+        {
+          "id": "q10c",
+          "text": "先玩起来，认识几个算几个",
+          "score": {
+            "jester": 2,
+            "explorer": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "text": "你做过最像「主角」的事是：",
+      "options": [
+        {
+          "id": "q11a",
+          "text": "在关键时刻站出来",
+          "score": {
+            "hero": 2,
+            "ruler": 1
+          }
+        },
+        {
+          "id": "q11b",
+          "text": "一个人扛下一件没人知道的事",
+          "score": {
+            "caregiver": 2,
+            "hero": 1
+          }
+        },
+        {
+          "id": "q11c",
+          "text": "我好像一直不是主角",
+          "score": {
+            "everyman": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "text": "你害怕的是：",
+      "options": [
+        {
+          "id": "q12a",
+          "text": "变成一个平庸的人",
+          "score": {
+            "hero": 2,
+            "creator": 1
+          }
+        },
+        {
+          "id": "q12b",
+          "text": "失去自由",
+          "score": {
+            "explorer": 2,
+            "rebel": 1
+          }
+        },
+        {
+          "id": "q12c",
+          "text": "身边的人离开",
+          "score": {
+            "lover": 2,
+            "caregiver": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "text": "你怎么面对「规则」：",
+      "options": [
+        {
+          "id": "q13a",
+          "text": "先遵守，再改进",
+          "score": {
+            "ruler": 2,
+            "everyman": 1
+          }
+        },
+        {
+          "id": "q13b",
+          "text": "能破就破",
+          "score": {
+            "rebel": 2,
+            "jester": 1
+          }
+        },
+        {
+          "id": "q13c",
+          "text": "找规则的漏洞",
+          "score": {
+            "magician": 2,
+            "sage": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "text": "你更容易被哪种人吸引：",
+      "options": [
+        {
+          "id": "q14a",
+          "text": "有本事、有气场的人",
+          "score": {
+            "ruler": 2,
+            "hero": 1
+          }
+        },
+        {
+          "id": "q14b",
+          "text": "纯粹、干净的人",
+          "score": {
+            "innocent": 2,
+            "lover": 1
+          }
+        },
+        {
+          "id": "q14c",
+          "text": "有意思、不按常理的人",
+          "score": {
+            "jester": 2,
+            "rebel": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "text": "你的房间/工位最能说明：",
+      "options": [
+        {
+          "id": "q15a",
+          "text": "我是个做东西的人",
+          "score": {
+            "creator": 2,
+            "magician": 1
+          }
+        },
+        {
+          "id": "q15b",
+          "text": "我是个讲效率的人",
+          "score": {
+            "ruler": 2,
+            "hero": 1
+          }
+        },
+        {
+          "id": "q15c",
+          "text": "我随时准备走",
+          "score": {
+            "explorer": 2,
+            "rebel": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "text": "别人找你帮忙，你：",
+      "options": [
+        {
+          "id": "q16a",
+          "text": "基本不拒绝",
+          "score": {
+            "caregiver": 2,
+            "everyman": 1
+          }
+        },
+        {
+          "id": "q16b",
+          "text": "看是谁",
+          "score": {
+            "lover": 2,
+            "ruler": 1
+          }
+        },
+        {
+          "id": "q16c",
+          "text": "看这事有没有意思",
+          "score": {
+            "explorer": 2,
+            "jester": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "text": "你怎么消化坏情绪：",
+      "options": [
+        {
+          "id": "q17a",
+          "text": "做点什么，把它变成作品",
+          "score": {
+            "creator": 2,
+            "magician": 1
+          }
+        },
+        {
+          "id": "q17b",
+          "text": "想明白它从哪来",
+          "score": {
+            "sage": 3
+          }
+        },
+        {
+          "id": "q17c",
+          "text": "出去玩一趟",
+          "score": {
+            "explorer": 2,
+            "jester": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "text": "如果人生是一场戏，你想演：",
+      "options": [
+        {
+          "id": "q18a",
+          "text": "主角",
+          "score": {
+            "hero": 2,
+            "ruler": 1
+          }
+        },
+        {
+          "id": "q18b",
+          "text": "那个看透一切的配角",
+          "score": {
+            "sage": 3
+          }
+        },
+        {
+          "id": "q18c",
+          "text": "负责把观众逗笑的那个",
+          "score": {
+            "jester": 2,
+            "everyman": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "text": "你最不擅长：",
+      "options": [
+        {
+          "id": "q19a",
+          "text": "求人",
+          "score": {
+            "hero": 2,
+            "ruler": 1
+          }
+        },
+        {
+          "id": "q19b",
+          "text": "拒绝",
+          "score": {
+            "caregiver": 2,
+            "lover": 1
+          }
+        },
+        {
+          "id": "q19c",
+          "text": "长期待在一个地方",
+          "score": {
+            "explorer": 2,
+            "rebel": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "text": "你怎么看待「意义」：",
+      "options": [
+        {
+          "id": "q20a",
+          "text": "意义是自己给的",
+          "score": {
+            "creator": 2,
+            "hero": 1
+          }
+        },
+        {
+          "id": "q20b",
+          "text": "意义藏在细节里",
+          "score": {
+            "innocent": 3
+          }
+        },
+        {
+          "id": "q20c",
+          "text": "别想这个，先活着",
+          "score": {
+            "everyman": 2,
+            "jester": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "text": "你更容易：",
+      "options": [
+        {
+          "id": "q21a",
+          "text": "被宏大叙事点燃",
+          "score": {
+            "hero": 2,
+            "ruler": 1
+          }
+        },
+        {
+          "id": "q21b",
+          "text": "被一个小瞬间击中",
+          "score": {
+            "innocent": 2,
+            "lover": 1
+          }
+        },
+        {
+          "id": "q21c",
+          "text": "被一个古怪的想法勾住",
+          "score": {
+            "creator": 2,
+            "magician": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "text": "在一段关系里，你更像：",
+      "options": [
+        {
+          "id": "q22a",
+          "text": "那个一直在付出的人",
+          "score": {
+            "caregiver": 2,
+            "lover": 1
+          }
+        },
+        {
+          "id": "q22b",
+          "text": "那个需要被追的人",
+          "score": {
+            "lover": 2,
+            "ruler": 1
+          }
+        },
+        {
+          "id": "q22c",
+          "text": "那个随时会走的人",
+          "score": {
+            "explorer": 2,
+            "rebel": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "text": "如果明天世界末日，你会：",
+      "options": [
+        {
+          "id": "q23a",
+          "text": "去做一件一直没敢做的事",
+          "score": {
+            "hero": 2,
+            "explorer": 1
+          }
+        },
+        {
+          "id": "q23b",
+          "text": "和最重要的人待在一起",
+          "score": {
+            "lover": 2,
+            "caregiver": 1
+          }
+        },
+        {
+          "id": "q23c",
+          "text": "照常过，反正都一样",
+          "score": {
+            "everyman": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "text": "你希望别人在你葬礼上说：",
+      "options": [
+        {
+          "id": "q24a",
+          "text": "他做成了一件事",
+          "score": {
+            "hero": 2,
+            "creator": 1
+          }
+        },
+        {
+          "id": "q24b",
+          "text": "他是个好人",
+          "score": {
+            "caregiver": 2,
+            "everyman": 1
+          }
+        },
+        {
+          "id": "q24c",
+          "text": "他活得挺开心的",
+          "score": {
+            "jester": 2,
+            "innocent": 1
+          }
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "hero",
+      "seal": "勇",
+      "title": "英雄",
+      "tag": "我来",
+      "subtitle": "困难出现时，你往前走一步",
+      "summary": "你不太会算性价比，你更在意「这事总得有人做」。",
+      "traits": [
+        "遇到事本能地往前站",
+        "不太会示弱",
+        "对自己的要求比谁都高"
+      ],
+      "strengths": [
+        "扛事",
+        "关键时刻稳",
+        "给人安全感"
+      ],
+      "matchingReason": "你在困难、责任、站出来的题目里，几乎都没往后缩。",
+      "easterEgg": "你也会怕，只是没说。",
+      "shareText": "总得有人往前站，那就我吧。"
+    },
+    {
+      "id": "sage",
+      "seal": "智",
+      "title": "智者",
+      "tag": "先想明白",
+      "subtitle": "你更愿意看懂，而不是赢",
+      "summary": "你对「为什么」的执念，超过了对「怎么办」的焦虑。",
+      "traits": [
+        "习惯先观察再表态",
+        "不喜欢被情绪推着走",
+        "对浅薄的答案过敏"
+      ],
+      "strengths": [
+        "洞察",
+        "冷静",
+        "把复杂问题讲清楚"
+      ],
+      "matchingReason": "你在冲突和决策题里，几乎都选「先想清楚」。",
+      "easterEgg": "你早就看出来了，只是没打算说。",
+      "shareText": "我不急着赢，我先看清楚。"
+    },
+    {
+      "id": "explorer",
+      "seal": "游",
+      "title": "探索者",
+      "tag": "别困住我",
+      "subtitle": "你怕的不是难，是重复",
+      "summary": "你需要不断有新的东西，才能确认自己还活着。",
+      "traits": [
+        "讨厌被固定",
+        "好奇心重",
+        "随时准备换个地方"
+      ],
+      "strengths": [
+        "适应力",
+        "发现新可能",
+        "一个人也能活"
+      ],
+      "matchingReason": "你在选择里反复避开「稳定」和「长期」。",
+      "easterEgg": "你换了很多地方，但行李一直很少。",
+      "shareText": "我不是不安分，我是不想重复。"
+    },
+    {
+      "id": "rebel",
+      "seal": "叛",
+      "title": "反叛者",
+      "tag": "凭什么",
+      "subtitle": "规则不合理，你就想掀",
+      "summary": "你对「大家都这样」有本能的抗拒。",
+      "traits": [
+        "不服管",
+        "对不公平敏感",
+        "宁可吃亏也不低头"
+      ],
+      "strengths": [
+        "勇气",
+        "推动改变",
+        "不被裹挟"
+      ],
+      "matchingReason": "你在规则与冲突题里，几乎都选更硬的那条路。",
+      "easterEgg": "你反抗的往往不是规则，是被安排的感觉。",
+      "shareText": "不是我要闹，是这事不对。"
+    },
+    {
+      "id": "lover",
+      "seal": "爱",
+      "title": "爱人",
+      "tag": "关系至上",
+      "subtitle": "你活在人跟人的连接里",
+      "summary": "你对关系的敏感度，决定了你大部分的选择。",
+      "traits": [
+        "重视亲密关系",
+        "容易投入",
+        "怕被冷落"
+      ],
+      "strengths": [
+        "共情",
+        "浪漫",
+        "让人感到被珍惜"
+      ],
+      "matchingReason": "你在选择里，几乎都把「人」放在了「事」前面。",
+      "easterEgg": "你记得每个重要的人喜欢什么。",
+      "shareText": "事情可以再做，人不一定能再遇到。"
+    },
+    {
+      "id": "creator",
+      "seal": "创",
+      "title": "创造者",
+      "tag": "做出来",
+      "subtitle": "你想留下点自己的东西",
+      "summary": "你需要把想法变成实物，否则会难受。",
+      "traits": [
+        "表达欲强",
+        "对作品挑剔",
+        "讨厌纯粹的重复劳动"
+      ],
+      "strengths": [
+        "创造力",
+        "审美",
+        "把抽象变成具体"
+      ],
+      "matchingReason": "你在独处、情绪、工作方式题里，都选了「做点什么」。",
+      "easterEgg": "你的草稿比成品多十倍。",
+      "shareText": "我说不清，但我能做出来。"
+    },
+    {
+      "id": "ruler",
+      "seal": "治",
+      "title": "统治者",
+      "tag": "说了算",
+      "subtitle": "你天然想掌控局面",
+      "summary": "你对混乱的容忍度很低，总想把它理顺。",
+      "traits": [
+        "控制欲强",
+        "讲效率",
+        "不喜欢被人指挥"
+      ],
+      "strengths": [
+        "组织力",
+        "决断",
+        "把局面稳住"
+      ],
+      "matchingReason": "你在团队、规则、冲突题里，几乎都选「我来定」。",
+      "easterEgg": "你连玩都要按你的规则来。",
+      "shareText": "乱着也是过，不如按我的来。"
+    },
+    {
+      "id": "caregiver",
+      "seal": "护",
+      "title": "照顾者",
+      "tag": "我在",
+      "subtitle": "你总在照顾别人的情绪",
+      "summary": "你很难对别人的需要视而不见。",
+      "traits": [
+        "心软",
+        "不擅长拒绝",
+        "习惯把自己放后面"
+      ],
+      "strengths": [
+        "体贴",
+        "可靠",
+        "让人安心"
+      ],
+      "matchingReason": "你在人际关系题里，几乎都先想到对方。",
+      "easterEgg": "你照顾了所有人，唯独没人问你累不累。",
+      "shareText": "我没事，你先说你的。"
+    },
+    {
+      "id": "magician",
+      "seal": "术",
+      "title": "魔术师",
+      "tag": "另辟蹊径",
+      "subtitle": "你总能找到别人想不到的路",
+      "summary": "你相信凡事都有第三条路。",
+      "traits": [
+        "脑子活",
+        "喜欢走捷径",
+        "讨厌按流程来"
+      ],
+      "strengths": [
+        "变通",
+        "资源整合",
+        "把死局盘活"
+      ],
+      "matchingReason": "你在难题里，几乎都选「绕过去」而不是「硬扛」。",
+      "easterEgg": "你解决过的问题，别人至今没想明白怎么解的。",
+      "shareText": "路不止一条，你只看了第一条。"
+    },
+    {
+      "id": "innocent",
+      "seal": "真",
+      "title": "天真者",
+      "tag": "还相信",
+      "subtitle": "你愿意相信世界是好的",
+      "summary": "你不是没受过伤，是选择了不变得刻薄。",
+      "traits": [
+        "相信善意",
+        "容易被打动",
+        "不愿把人往坏处想"
+      ],
+      "strengths": [
+        "真诚",
+        "治愈感",
+        "让人放松"
+      ],
+      "matchingReason": "你在关系与选择题里，几乎都选了更柔软的那一边。",
+      "easterEgg": "你被辜负过，但下次还是先伸手。",
+      "shareText": "我知道会输，但我还是想信一次。"
+    },
+    {
+      "id": "everyman",
+      "seal": "常",
+      "title": "凡人",
+      "tag": "就想过好日子",
+      "subtitle": "你不想当主角，也不想当反派",
+      "summary": "你对「普通」没有羞耻感，这很难得。",
+      "traits": [
+        "务实",
+        "不爱折腾",
+        "对宏大叙事免疫"
+      ],
+      "strengths": [
+        "稳定",
+        "共情普通人",
+        "把日子过好"
+      ],
+      "matchingReason": "你在很多题里选了「差不多就行」，那不是没追求，是知道什么重要。",
+      "easterEgg": "你其实什么都懂，只是不想争。",
+      "shareText": "我不想赢，我只想好好过。"
+    },
+    {
+      "id": "jester",
+      "seal": "戏",
+      "title": "小丑",
+      "tag": "别太当真",
+      "subtitle": "你用玩笑消解一切沉重",
+      "summary": "你怕的不是苦，是苦得没有意义。",
+      "traits": [
+        "爱开玩笑",
+        "用幽默防御",
+        "不喜欢严肃场面"
+      ],
+      "strengths": [
+        "化解尴尬",
+        "让人放松",
+        "看得开"
+      ],
+      "matchingReason": "你在很多题里选了「讲个笑话」「别想太多」。",
+      "easterEgg": "你笑得最大声的时候，通常心里最不好受。",
+      "shareText": "都别当真，认真你就输了。"
+    }
+  ]
+}

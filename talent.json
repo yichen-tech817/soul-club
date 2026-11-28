@@ -1,0 +1,123 @@
+{
+  "id": "talent",
+  "version": 1,
+  "title": "隐藏天赋测试",
+  "category": "fantasy",
+  "theme": "mystic",
+  "cover": "赋",
+  "description": "你一直没当回事的那件事，可能正是天赋。",
+  "duration": "3 分钟",
+  "scoring": { "type": "weights" },
+  "questions": [
+    { "id": "q1", "text": "进入一个新环境，你最先注意到的是：", "options": [
+      { "id": "q1a", "text": "谁和谁关系好，谁一直没说话", "score": { "empathy": 2, "observation": 1 } },
+      { "id": "q1b", "text": "东西怎么摆的，哪一块看着不顺眼", "score": { "observation": 2, "aesthetics": 1 } },
+      { "id": "q1c", "text": "流程怎么走的，哪一步会卡住", "score": { "structure": 2, "learning": 1 } }
+    ] },
+    { "id": "q2", "text": "别人跟你讲一件烦心事，你：", "options": [
+      { "id": "q2a", "text": "先把他说的感受复述一遍，让他知道被听懂了", "score": { "empathy": 2, "persuasion": 1 } },
+      { "id": "q2b", "text": "帮他把事情理成几条，看能先动哪一条", "score": { "structure": 2, "execution": 1 } },
+      { "id": "q2c", "text": "讲点别的，把他从那个情绪里带出来", "score": { "persuasion": 2, "creativity": 1 } }
+    ] },
+    { "id": "q3", "text": "学一个新东西，你的方式是：", "options": [
+      { "id": "q3a", "text": "先找最靠谱的资料，从头看到尾", "score": { "learning": 2, "structure": 1 } },
+      { "id": "q3b", "text": "直接上手，错了再查", "score": { "execution": 2, "learning": 1 } },
+      { "id": "q3c", "text": "找个人教我，边聊边学", "score": { "persuasion": 2, "empathy": 1 } }
+    ] },
+    { "id": "q4", "text": "一件事交到你手上，你最先做的是：", "options": [
+      { "id": "q4a", "text": "拆成小步骤，排出先后", "score": { "structure": 2, "execution": 1 } },
+      { "id": "q4b", "text": "先想清楚它最后该长什么样", "score": { "creativity": 2, "aesthetics": 1 } },
+      { "id": "q4c", "text": "先做一点看看，做起来才知道", "score": { "execution": 2, "learning": 1 } }
+    ] },
+    { "id": "q5", "text": "你更容易被什么打动：", "options": [
+      { "id": "q5a", "text": "一个特别准的细节", "score": { "observation": 2, "aesthetics": 1 } },
+      { "id": "q5b", "text": "一个人没说出口的那部分", "score": { "empathy": 2, "observation": 1 } },
+      { "id": "q5c", "text": "一个想法本身的美", "score": { "aesthetics": 2, "creativity": 1 } }
+    ] },
+    { "id": "q6", "text": "朋友说你「眼睛毒」，多半是因为你：", "options": [
+      { "id": "q6a", "text": "一眼看出谁在装", "score": { "observation": 2, "empathy": 1 } },
+      { "id": "q6b", "text": "一眼看出哪儿不对味", "score": { "aesthetics": 2, "observation": 1 } },
+      { "id": "q6c", "text": "一眼看出这事有漏洞", "score": { "structure": 2, "observation": 1 } }
+    ] },
+    { "id": "q7", "text": "你更擅长哪一种「说服」：", "options": [
+      { "id": "q7a", "text": "讲道理，把逻辑摆清楚", "score": { "structure": 2, "learning": 1 } },
+      { "id": "q7b", "text": "讲感受，让对方觉得你懂他", "score": { "empathy": 2, "persuasion": 1 } },
+      { "id": "q7c", "text": "讲故事，让对方自己想到", "score": { "persuasion": 2, "creativity": 1 } }
+    ] },
+    { "id": "q8", "text": "遇到一个完全没接触过的领域，你：", "options": [
+      { "id": "q8a", "text": "兴奋，先扑进去再说", "score": { "learning": 2, "creativity": 1 } },
+      { "id": "q8b", "text": "有点慌，得先搭一个框架", "score": { "structure": 2, "learning": 1 } },
+      { "id": "q8c", "text": "先看看别人怎么做的，再决定", "score": { "observation": 2, "learning": 1 } }
+    ] },
+    { "id": "q9", "text": "你的桌面通常是：", "options": [
+      { "id": "q9a", "text": "东西不多，但每样都在该在的位置", "score": { "structure": 2, "aesthetics": 1 } },
+      { "id": "q9b", "text": "有点乱，但我知道每个东西在哪", "score": { "creativity": 2, "execution": 1 } },
+      { "id": "q9c", "text": "干净得像没人用过", "score": { "aesthetics": 2, "structure": 1 } }
+    ] },
+    { "id": "q10", "text": "一群人做一件谁都没做过的事，你通常是：", "options": [
+      { "id": "q10a", "text": "那个说「先这样试试」的人", "score": { "execution": 2, "creativity": 1 } },
+      { "id": "q10b", "text": "那个说「我们分一下工」的人", "score": { "structure": 2, "execution": 1 } },
+      { "id": "q10c", "text": "那个说「等一下，我们到底要什么」的人", "score": { "learning": 2, "structure": 1 } }
+    ] },
+    { "id": "q11", "text": "你怎么判断一个人靠不靠谱：", "options": [
+      { "id": "q11a", "text": "看他答应的事有没有做到", "score": { "execution": 2, "structure": 1 } },
+      { "id": "q11b", "text": "看他怎么对待比他弱的人", "score": { "empathy": 2, "observation": 1 } },
+      { "id": "q11c", "text": "看他说话有没有分量", "score": { "persuasion": 2, "observation": 1 } }
+    ] },
+    { "id": "q12", "text": "你更容易在什么事上卡住：", "options": [
+      { "id": "q12a", "text": "想法太多，选不出先做哪一个", "score": { "creativity": 2, "learning": 1 } },
+      { "id": "q12b", "text": "标准太高，做出来总觉得差一点", "score": { "aesthetics": 2, "execution": 1 } },
+      { "id": "q12c", "text": "太在意对方怎么想，话说不出口", "score": { "empathy": 2, "persuasion": 1 } }
+    ] },
+    { "id": "q13", "text": "别人夸你做出来的东西，你最想听到：", "options": [
+      { "id": "q13a", "text": "这个思路真新", "score": { "creativity": 2, "learning": 1 } },
+      { "id": "q13b", "text": "这个细节真讲究", "score": { "aesthetics": 2, "observation": 1 } },
+      { "id": "q13c", "text": "这东西真能用", "score": { "execution": 2, "structure": 1 } }
+    ] },
+    { "id": "q14", "text": "你学东西最快的时候是：", "options": [
+      { "id": "q14a", "text": "有人讲一遍，我再讲给别人听", "score": { "learning": 2, "persuasion": 1 } },
+      { "id": "q14b", "text": "自己动手做一遍，做错也没关系", "score": { "execution": 2, "learning": 1 } },
+      { "id": "q14c", "text": "看别人做，看多了就会了", "score": { "observation": 2, "empathy": 1 } }
+    ] },
+    { "id": "q15", "text": "一个方案被否了，你：", "options": [
+      { "id": "q15a", "text": "问清楚理由，改一版再来", "score": { "learning": 2, "structure": 1 } },
+      { "id": "q15b", "text": "换一个完全不同的做法", "score": { "creativity": 2, "execution": 1 } },
+      { "id": "q15c", "text": "先放一放，过两天再看", "score": { "aesthetics": 2, "observation": 1 } }
+    ] },
+    { "id": "q16", "text": "你更愿意做哪种事：", "options": [
+      { "id": "q16a", "text": "把复杂的事说清楚", "score": { "structure": 2, "persuasion": 1 } },
+      { "id": "q16b", "text": "把难看的东西变好看", "score": { "aesthetics": 2, "creativity": 1 } },
+      { "id": "q16c", "text": "把人拢到一起，让事情往前走", "score": { "persuasion": 2, "execution": 1 } }
+    ] },
+    { "id": "q17", "text": "你记住一个人的方式是：", "options": [
+      { "id": "q17a", "text": "记住他的表情和小动作", "score": { "observation": 2, "empathy": 1 } },
+      { "id": "q17b", "text": "记住他说过的一句原话", "score": { "persuasion": 2, "learning": 1 } },
+      { "id": "q17c", "text": "记住他给我的整体感觉", "score": { "empathy": 2, "aesthetics": 1 } }
+    ] },
+    { "id": "q18", "text": "如果只能保留一种能力，你选：", "options": [
+      { "id": "q18a", "text": "看得准", "score": { "observation": 2, "empathy": 1 } },
+      { "id": "q18b", "text": "学得快", "score": { "learning": 2, "creativity": 1 } },
+      { "id": "q18c", "text": "做得完", "score": { "execution": 2, "structure": 1 } }
+    ] },
+    { "id": "q19", "text": "你更受不了自己哪一点：", "options": [
+      { "id": "q19a", "text": "想得很好，做得不够", "score": { "execution": 2, "structure": 1 } },
+      { "id": "q19b", "text": "做得很顺，但没什么新意", "score": { "creativity": 2, "learning": 1 } },
+      { "id": "q19c", "text": "做得都对，但不够好看", "score": { "aesthetics": 2, "observation": 1 } }
+    ] },
+    { "id": "q20", "text": "很多年以后，你希望别人这样说起你：", "options": [
+      { "id": "q20a", "text": "他看人很准", "score": { "observation": 2, "empathy": 1 } },
+      { "id": "q20b", "text": "他做事很稳", "score": { "execution": 2, "structure": 1 } },
+      { "id": "q20c", "text": "他总能想到别人想不到的", "score": { "creativity": 2, "learning": 1 } }
+    ] }
+  ],
+  "results": [
+    { "id": "observation", "seal": "察", "title": "观察力", "tag": "眼睛比嘴快", "subtitle": "你没说，但我看见了", "summary": "你接收信息的方式，比一般人细一档——别人在听，你在看。", "traits": ["记得住别人忽略的细节", "对环境的变化格外敏感", "习惯先看，再判断"], "strengths": ["看人准，很少看走眼", "能发现别人漏掉的线索", "判断建立在事实上，不靠感觉"], "matchingReason": "在「最先注意到什么」「怎么记住一个人」「一眼看出什么」这几题里，你都选了看的那一边。", "easterEgg": "你能复述出三年前那顿饭，谁坐在哪个位置。", "shareText": "你没说，但我看见了。" },
+    { "id": "empathy", "seal": "感", "title": "共情力", "tag": "接得住情绪", "subtitle": "我知道你没说出口的那句", "summary": "你能接到别人话底下那一层，这让很多人愿意跟你说真话。", "traits": ["对情绪的变化很敏感", "习惯先替别人想一步", "边界感有时候太薄"], "strengths": ["让人安心，是天然的树洞", "能调解冲突，知道两边在气什么", "读空气，场面不对时最先察觉"], "matchingReason": "在「有人跟你倒苦水」「被什么打动」「在哪儿卡住」这几题里，你都先接住了人。", "easterEgg": "你看电影哭的那个点，总是别人没注意到的一秒。", "shareText": "我知道你没说出口的那句。" },
+    { "id": "structure", "seal": "序", "title": "结构化", "tag": "把乱的东西排好", "subtitle": "先分清楚，再谈怎么办", "summary": "你受不了「说不清」，只要给你一团乱，你就想把它拆开。", "traits": ["逻辑清晰，讨厌含糊", "看到无序会不舒服", "习惯先列清单再动手"], "strengths": ["拆解问题，把大事切成能做的小事", "统筹安排，进度在你手里不会失控", "把混乱翻译成步骤"], "matchingReason": "在「一件事交给你」「一群人做事」「方案被否」这几题里，你都先拆结构。", "easterEgg": "你连旅行都要做一张表，虽然最后没照它走。", "shareText": "别急，先把它拆开。" },
+    { "id": "creativity", "seal": "造", "title": "创造力", "tag": "总想换个做法", "subtitle": "一样的题，我想用别的方法解", "summary": "你对「本来就这样」有一种天然的不服气。", "traits": ["联想快，一个点能跳到很远", "讨厌重复，同样的路不想走第二遍", "想法总是比手快"], "strengths": ["出新点子，别人卡住时你能换角度", "找到意外的解法", "把死局做活"], "matchingReason": "在「桌面是什么样」「在哪儿卡住」「方案被否怎么办」这几题里，你都选了换一条路。", "easterEgg": "你走同一条路回家，会故意换一条。", "shareText": "一样的题，我想用别的方法解。" },
+    { "id": "execution", "seal": "行", "title": "执行力", "tag": "说了就去做", "subtitle": "别讨论了，先做出来再说", "summary": "你的强项不是想得多，而是让事情真的发生。", "traits": ["动手快，讨厌空谈", "不怕做错，错了就改", "对拖延零容忍"], "strengths": ["落地，能把手上的事推到底", "推进力强，一群人僵住时你先动", "在不确定里也敢先走一步"], "matchingReason": "在「学新东西」「交给你的事」「一群人做没做过的事」这几题里，你都选了先做。", "easterEgg": "你家的家具，一半是自己装的。", "shareText": "别讨论了，先做出来再说。" },
+    { "id": "learning", "seal": "学", "title": "学习力", "tag": "上手特别快", "subtitle": "给我三天，我能跟你聊这个", "summary": "你吸收新东西的速度，快到别人以为你本来就会。", "traits": ["好奇，见什么都想弄明白", "迁移能力强，旧经验能用到新地方", "不怕从零开始"], "strengths": ["快速上手，短时间能到及格线以上", "跨界，两个领域的知识能接上", "自己找答案，不等人教"], "matchingReason": "在「学新东西的方式」「陌生领域」「只能保留一种能力」这几题里，你都选了学。", "easterEgg": "你的搜索记录里，一半是「这个到底是怎么做的」。", "shareText": "给我三天，我能跟你聊这个。" },
+    { "id": "persuasion", "seal": "言", "title": "说服力", "tag": "让人点头", "subtitle": "我不是嘴甜，我是知道你在意什么", "summary": "你能找到对方真正在意的那个点，然后从那儿说进去。", "traits": ["会听，先弄明白对方要什么", "懂分寸，知道什么时候该停", "不怕开口，也不怕被拒绝"], "strengths": ["谈判，能把僵住的事谈开", "带动人，让一群人愿意跟着走", "把复杂的事讲成人话"], "matchingReason": "在「怎么说服人」「怎么判断人靠不靠谱」「愿意做哪种事」这几题里，你都选了开口。", "easterEgg": "你跟人争完，最后对方还会说一句谢谢。", "shareText": "我不是嘴甜，我是知道你在意什么。" },
+    { "id": "aesthetics", "seal": "美", "title": "审美力", "tag": "一眼看出不对味", "subtitle": "说不上哪里怪，但就是怪", "summary": "你对「对不对味」的判断，快过你给它的解释。", "traits": ["对比例、颜色、语气敏感", "挑剔，但不是故意为难人", "有一套自己的标准，而且不肯降"], "strengths": ["品味，做出来的东西一眼就分得出来", "能提升整体的质感", "让人记住，而不只是满意"], "matchingReason": "在「最先注意到什么」「被什么打动」「桌面是什么样」这几题里，你都选了好看的那一边。", "easterEgg": "你调整一张图的位置，可以调二十分钟。", "shareText": "说不上哪里怪，但就是怪。" }
+  ]
+}

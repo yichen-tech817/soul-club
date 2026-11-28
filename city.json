@@ -1,0 +1,102 @@
+{
+  "id": "city",
+  "version": 1,
+  "title": "灵魂老家城市测试",
+  "category": "fantasy",
+  "theme": "ink",
+  "cover": "城",
+  "description": "你的灵魂老家，在哪座城市。",
+  "duration": "3 分钟",
+  "scoring": { "type": "weights" },
+  "questions": [
+    { "id": "q1", "text": "你理想的一天，是从几点开始的：", "options": [
+      { "id": "q1a", "text": "九点，被楼下早点摊的味道叫醒", "score": { "chengdu": 2, "chongqing": 1 } },
+      { "id": "q1b", "text": "看太阳，醒了就起，不醒就继续", "score": { "dali": 2, "xiamen": 1 } },
+      { "id": "q1c", "text": "七点，出门先吃一碗热乎的", "score": { "xian": 2, "nanjing": 1 } }
+    ] },
+    { "id": "q2", "text": "挑住处的时候，你最看重哪一面：", "options": [
+      { "id": "q2a", "text": "窗子要能看见水，最好还有一点薄雾", "score": { "hangzhou": 2, "suzhou": 1 } },
+      { "id": "q2b", "text": "楼层要高，晚上看灯一层一层亮起来", "score": { "chongqing": 2, "changsha": 1 } },
+      { "id": "q2c", "text": "有个小院子，能摆一张桌子喝茶", "score": { "suzhou": 2, "nanjing": 1 } }
+    ] },
+    { "id": "q3", "text": "你理想的夏天晚上：", "options": [
+      { "id": "q3a", "text": "海边坐着，风大，啤酒很凉", "score": { "qingdao": 2, "xiamen": 1 } },
+      { "id": "q3b", "text": "夜市里挤着，油烟和吵闹都刚刚好", "score": { "changsha": 2, "chongqing": 1 } },
+      { "id": "q3c", "text": "开着窗，风吹进来是凉的，不用空调", "score": { "harbin": 2, "qingdao": 1 } }
+    ] },
+    { "id": "q4", "text": "如果可以随便挑，你更想住在：", "options": [
+      { "id": "q4a", "text": "一条窄巷的尽头，邻居会喊你吃饭", "score": { "xiamen": 2, "qingdao": 1 } },
+      { "id": "q4b", "text": "抬头就能看见山的地方，天特别蓝", "score": { "lhasa": 2, "dali": 1 } },
+      { "id": "q4c", "text": "一条种满梧桐的街上，秋天落叶铺满地", "score": { "nanjing": 2, "suzhou": 1 } }
+    ] },
+    { "id": "q5", "text": "如果明天开始不用打卡上班，你会：", "options": [
+      { "id": "q5a", "text": "找个有院子的地方住下，接点远程的活", "score": { "dali": 2, "lhasa": 1 } },
+      { "id": "q5b", "text": "还是留在城里，只是把节奏调慢一点", "score": { "hangzhou": 2, "suzhou": 1 } },
+      { "id": "q5c", "text": "开一家小店，卖点自己喜欢的东西", "score": { "xiamen": 2, "dali": 1 } }
+    ] },
+    { "id": "q6", "text": "你更愿意用哪种方式和一座城市相处：", "options": [
+      { "id": "q6a", "text": "走它的坡，钻它的巷子，吃它最辣的那口", "score": { "chongqing": 2, "chengdu": 1 } },
+      { "id": "q6b", "text": "沿着海一直走，走到没人的地方坐下", "score": { "qingdao": 2, "xiamen": 1 } },
+      { "id": "q6c", "text": "什么都不做，就在太阳底下坐着，看人来人往", "score": { "lhasa": 2, "dali": 1 } }
+    ] },
+    { "id": "q7", "text": "你对「好吃」的标准是：", "options": [
+      { "id": "q7a", "text": "精细，一小碟也能吃出层次", "score": { "suzhou": 2, "hangzhou": 1 } },
+      { "id": "q7b", "text": "够辣够热，吃完出一身汗", "score": { "changsha": 2, "chongqing": 1 } },
+      { "id": "q7c", "text": "家常，吃了很多年也不腻", "score": { "nanjing": 2, "xian": 1 } }
+    ] },
+    { "id": "q8", "text": "冬天里你最想做的事：", "options": [
+      { "id": "q8a", "text": "在暖气房里穿着短袖吃冰棍", "score": { "harbin": 2, "chengdu": 1 } },
+      { "id": "q8b", "text": "找个茶馆晒太阳，一下午就那么过去", "score": { "chengdu": 2, "dali": 1 } },
+      { "id": "q8c", "text": "去城墙上走一圈，风吹得脸疼也走", "score": { "xian": 2, "nanjing": 1 } }
+    ] },
+    { "id": "q9", "text": "你说话的节奏更像：", "options": [
+      { "id": "q9a", "text": "慢，一句话能拖出三个弯", "score": { "chengdu": 2, "hangzhou": 1 } },
+      { "id": "q9b", "text": "快，一句顶一句，不绕", "score": { "chongqing": 2, "changsha": 1 } },
+      { "id": "q9c", "text": "嗓门大，说着说着自己先笑", "score": { "changsha": 2, "chongqing": 1 } }
+    ] },
+    { "id": "q10", "text": "一个人的周末，你会：", "options": [
+      { "id": "q10a", "text": "骑车去城外，风吹一路", "score": { "dali": 2, "qingdao": 1 } },
+      { "id": "q10b", "text": "在家煮一壶茶，听点旧曲子", "score": { "suzhou": 2, "hangzhou": 1 } },
+      { "id": "q10c", "text": "去泡个澡，出来吃一顿硬的", "score": { "harbin": 2, "xian": 1 } }
+    ] },
+    { "id": "q11", "text": "你对「旧东西」的态度是：", "options": [
+      { "id": "q11a", "text": "旧的好，旧的东西里有年头", "score": { "xian": 2, "nanjing": 1 } },
+      { "id": "q11b", "text": "可以留，但要收拾得干干净净", "score": { "hangzhou": 2, "suzhou": 1 } },
+      { "id": "q11c", "text": "旧房子改一改，就能住得很舒服", "score": { "xiamen": 2, "dali": 1 } }
+    ] },
+    { "id": "q12", "text": "下面哪种日子你最过不下去：", "options": [
+      { "id": "q12a", "text": "一年到头见不到海", "score": { "qingdao": 2, "xiamen": 1 } },
+      { "id": "q12b", "text": "天天阴着，一个月见不到太阳", "score": { "lhasa": 2, "dali": 1 } },
+      { "id": "q12c", "text": "城市太新，没有一条像样的老街", "score": { "nanjing": 2, "xian": 1 } }
+    ] },
+    { "id": "q13", "text": "你希望你的城市至少要有：", "options": [
+      { "id": "q13a", "text": "随时随地能坐下来喝一杯茶的地方", "score": { "chengdu": 2, "changsha": 1 } },
+      { "id": "q13b", "text": "一段适合散步的水岸", "score": { "hangzhou": 2, "suzhou": 1 } },
+      { "id": "q13c", "text": "一座能让人安静下来的山", "score": { "lhasa": 2, "dali": 1 } }
+    ] },
+    { "id": "q14", "text": "你更愿意在什么样的地方老去：", "options": [
+      { "id": "q14a", "text": "有风、有院子、人不多的地方", "score": { "dali": 2, "xiamen": 1 } },
+      { "id": "q14b", "text": "楼上楼下都认识，出门就有人打招呼", "score": { "chongqing": 2, "changsha": 1 } },
+      { "id": "q14c", "text": "有树、有旧书店、下雨天好听的地方", "score": { "nanjing": 2, "suzhou": 1 } }
+    ] },
+    { "id": "q15", "text": "你心里那座城，最好的一点是：", "options": [
+      { "id": "q15a", "text": "随便一挖都是故事，走路像翻书", "score": { "xian": 2, "nanjing": 1 } },
+      { "id": "q15b", "text": "转个弯就是另一个世界，走不腻", "score": { "suzhou": 2, "hangzhou": 1 } },
+      { "id": "q15c", "text": "有海风，和夏天路边摊的啤酒", "score": { "qingdao": 2, "xiamen": 1 } }
+    ] }
+  ],
+  "results": [
+    { "id": "chengdu", "seal": "闲", "title": "成都", "tag": "巴适得板", "subtitle": "急啥子嘛，天塌下来先喝口茶", "summary": "你的生活哲学很简单：能坐着就不站着，能慢慢来就不赶。", "traits": ["对时间不焦虑", "把享受当正事", "把关系处成日常"], "strengths": ["情绪稳定，不容易被带节奏", "会照顾人，也懂得照顾自己", "把普通日子过出滋味"], "matchingReason": "在「几点起床」「喝茶的地方」「冬天做什么」这几题里，你都选了最松的那一档。", "easterEgg": "你说「马上到」，通常还要再半小时。", "shareText": "急啥子嘛，先喝口茶。" },
+    { "id": "dali", "seal": "风", "title": "大理", "tag": "风花雪月", "subtitle": "我不是逃，我是换一种活法", "summary": "你对「必须怎样」的耐受度，比一般人低很多。", "traits": ["要自由，讨厌被排进表格", "离自然近一点才踏实", "不太按时间表活"], "strengths": ["敢重新开始", "心里有空间，装得下不确定", "能把生活成本降下来"], "matchingReason": "在「不打卡会怎样」「一个人的周末」「在哪儿老去」这几题里，你都选了往外、往松的那边。", "easterEgg": "你的相册里一半是云，一半是猫。", "shareText": "风一吹，我就不想上班了。" },
+    { "id": "xian", "seal": "城", "title": "西安", "tag": "一城故事", "subtitle": "随便走走，脚下都是几百年", "summary": "你喜欢有厚度的东西，包括人。", "traits": ["念旧，觉得旧东西更可靠", "说话直，不绕圈子", "对「根」有执念"], "strengths": ["有底气，不容易被唬住", "重情义，认了就长久", "能在旧东西里看出价值"], "matchingReason": "在「早上吃什么」「旧东西」「城市最好的一点」这几题上，你都选了更旧的选项。", "easterEgg": "你吃面一定要配蒜，不加觉得少点什么。", "shareText": "这城太老了，我反而不慌。" },
+    { "id": "hangzhou", "seal": "湖", "title": "杭州", "tag": "刚刚好的精致", "subtitle": "不用最好，但要好看", "summary": "你对「分寸」的敏感，超过对「更多」的欲望。", "traits": ["审美在线，看不得将就", "克制，知道什么该留白", "要秩序里的舒服"], "strengths": ["品味好，做东西有质感", "有分寸，话说到点上", "把事办得体面"], "matchingReason": "在「窗子」「不用上班会怎样」「散步的水岸」这几题里，你都选了收着的那一档。", "easterEgg": "你点外卖都要挑摆盘好看的那家。", "shareText": "不用多好，顺眼就行。" },
+    { "id": "chongqing", "seal": "山", "title": "重庆", "tag": "立体生活", "subtitle": "没有一条路是平的", "summary": "你身上有一股江湖气：热、直接、讲义气。", "traits": ["性子直，有话当面说", "扛得住，越难越不肯认输", "爱热闹，怕冷场"], "strengths": ["抗压，硬仗打得下来", "执行力强，说了就干", "把朋友当自己人"], "matchingReason": "在「楼层」「和城市相处」「说话的节奏」这几题里，你都选了更用力的那边。", "easterEgg": "你导航永远看不懂，但你从来不走错。", "shareText": "路是斜的，人是直的。" },
+    { "id": "suzhou", "seal": "园", "title": "苏州", "tag": "慢工出细活", "subtitle": "一扇窗，也要框出一幅画", "summary": "你相信「讲究」不是矫情，是对日子的尊重。", "traits": ["细致，看得见别人忽略的地方", "慢热，但认了就很长", "对质感有要求"], "strengths": ["耐心，能守着一件事磨", "手艺感，做出来的东西经看", "把小事做到极好"], "matchingReason": "在「好吃」「一个人的周末」「城市最好的一点」这几题里，你都选了细的那一档。", "easterEgg": "你说话声音不大，但一句话能让人记很久。", "shareText": "慢一点，才看得见细节。" },
+    { "id": "qingdao", "seal": "海", "title": "青岛", "tag": "有风的日子", "subtitle": "红瓦绿树，海就在拐角", "summary": "你需要开阔，需要能喘上气的地方。", "traits": ["松弛，不爱较劲", "喜欢户外和风", "对拥挤有生理性排斥"], "strengths": ["心态好，不钻牛角尖", "能独处，一个人也不闷", "把生活过得清爽"], "matchingReason": "在「夏天晚上」「和城市相处」「最过不下去的日子」这几题里，你都选了有海的那边。", "easterEgg": "你判断一个地方好不好，先看能不能看到天。", "shareText": "风大点没关系，视野要开。" },
+    { "id": "changsha", "seal": "辣", "title": "长沙", "tag": "越夜越热闹", "subtitle": "这条街凌晨三点还亮着", "summary": "你的能量是外放的，人越多你越活。", "traits": ["直爽，情绪不藏", "喜欢热闹和烟火气", "表达欲旺盛"], "strengths": ["感染力强，能把气氛点着", "敢表达，不内耗", "在人群里如鱼得水"], "matchingReason": "在「夏天晚上」「好吃」「说话节奏」这几题里，你都选了最响的那一档。", "easterEgg": "你说「随便吃点」，最后点了八个菜。", "shareText": "不辣不热闹，不算过日子。" },
+    { "id": "harbin", "seal": "雪", "title": "哈尔滨", "tag": "冷得很敞亮", "subtitle": "外面零下二十，屋里穿短袖", "summary": "你偏爱反差，也敬重那种硬气。", "traits": ["直来直去，不绕弯", "耐得住，不喊苦", "幽默感偏冷"], "strengths": ["抗压，什么天气都能过", "不矫情，事来了就办", "关键时候最靠得住"], "matchingReason": "在「夏天晚上」「冬天做什么」「一个人的周末」这几题里，你都选了最冷也最痛快的那一档。", "easterEgg": "你冬天吃冰棍，夏天吃火锅。", "shareText": "冷是冷，但心里是热的。" },
+    { "id": "xiamen", "seal": "巷", "title": "厦门", "tag": "拐个弯就是海", "subtitle": "慢慢走，路上有猫", "summary": "你喜欢小小的、具体的、够得着的舒服。", "traits": ["温和，不咄咄逼人", "生活半径小但很密", "细节控"], "strengths": ["会经营日常", "亲和，让人放松", "把小事弄得好看"], "matchingReason": "在「住处」「开一家小店」「最过不下去的日子」这几题里，你都选了更小的那种单位。", "easterEgg": "你会为了一家店的味道，绕半小时的路。", "shareText": "不用很大，够舒服就好。" },
+    { "id": "lhasa", "seal": "光", "title": "拉萨", "tag": "离太阳很近", "subtitle": "走慢一点，氧气不够用", "summary": "你需要空间，需要那种能把人放空的开阔。", "traits": ["内省，习惯和自己待着", "耐力好，能熬", "不怕孤独"], "strengths": ["精神密度高，想得深", "能在安静里待住", "对虚的东西不感兴趣"], "matchingReason": "在「抬头见山」「太阳底下坐着」「城市要有山」这几题里，你都选了更空、更远的那边。", "easterEgg": "你在人多的地方待久了，会想找个能看见山的角度。", "shareText": "太阳底下坐一会儿，什么都能想通。" },
+    { "id": "nanjing", "seal": "树", "title": "南京", "tag": "有点旧，有点重", "subtitle": "梧桐叶落下来，整条街都慢了", "summary": "你喜欢有年头的东西，也接受生活里那点沉。", "traits": ["书卷气，喜欢读和想", "情绪深，不轻易说", "耐得住寂寞"], "strengths": ["判断力好，看得清轻重", "审美偏旧，耐看", "能把复杂的事想透"], "matchingReason": "在「院子」「家常的味道」「在哪儿老去」这几题里，你都选了有年头的那一档。", "easterEgg": "你偏爱阴天，觉得晴天太吵。", "shareText": "有点旧，但旧得刚好。" }
+  ]
+}

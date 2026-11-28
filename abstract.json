@@ -1,0 +1,127 @@
+{
+  "id": "abstract",
+  "version": 1,
+  "title": "原创抽象人格",
+  "category": "personality",
+  "theme": "candy",
+  "cover": "抽",
+  "description": "电子木鱼、待机冰箱、迁移 Wi-Fi……十二种互联网抽象存在。全部原创，不含任何现成测试的题目与命名。",
+  "duration": "3 分钟",
+  "scoring": { "type": "weights" },
+  "questions": [
+    { "id": "q1", "text": "早上闹钟响到第三遍，你通常：", "options": [
+      { "id": "q1a", "text": "已经坐起来喝水了，顺手看一眼今天的安排", "score": { "alarm": 2, "muyu": 1 } },
+      { "id": "q1b", "text": "再躺五分钟，结果躺了四十分钟", "score": { "bed": 2, "saver": 1 } },
+      { "id": "q1c", "text": "直接关掉，睡到自然醒", "score": { "bed": 2, "dandelion": 1 } }
+    ] },
+    { "id": "q2", "text": "群里刷了 99+ 条消息，你：", "options": [
+      { "id": "q2a", "text": "一条条看完，怕漏掉什么", "score": { "backup": 2, "fridge": 1 } },
+      { "id": "q2b", "text": "直接拉到最新，看个结论", "score": { "dandelion": 2, "popup": 1 } },
+      { "id": "q2c", "text": "折叠，等有人 @ 我再说", "score": { "saver": 2, "deepfish": 1 } }
+    ] },
+    { "id": "q3", "text": "一个人待了一整天，你的感觉是：", "options": [
+      { "id": "q3a", "text": "舒服，最好别有人找我", "score": { "deepfish": 2, "saver": 1 } },
+      { "id": "q3b", "text": "有点空，想找人说说话", "score": { "powerbank": 2, "wifi": 1 } },
+      { "id": "q3c", "text": "还行，但会反复刷新消息", "score": { "powerbank": 2, "popup": 1 } }
+    ] },
+    { "id": "q4", "text": "朋友临时改约，你：", "options": [
+      { "id": "q4a", "text": "算了，正好在家躺着", "score": { "bed": 2, "deepfish": 1 } },
+      { "id": "q4b", "text": "有点失落，但还是说没事", "score": { "powerbank": 2, "fridge": 1 } },
+      { "id": "q4c", "text": "正好，我也不太想去", "score": { "dandelion": 2, "saver": 1 } }
+    ] },
+    { "id": "q5", "text": "你的手机相册里最多的是：", "options": [
+      { "id": "q5a", "text": "截图，什么都截，怕以后用得上", "score": { "backup": 2, "fridge": 1 } },
+      { "id": "q5b", "text": "随手拍的天空、路边、猫", "score": { "dandelion": 2, "popup": 1 } },
+      { "id": "q5c", "text": "几乎不拍，内存告急才删", "score": { "saver": 2, "bed": 1 } }
+    ] },
+    { "id": "q6", "text": "遇到一件需要立刻决定的事，你：", "options": [
+      { "id": "q6a", "text": "先列一下利弊，不然不安心", "score": { "alarm": 2, "muyu": 1 } },
+      { "id": "q6b", "text": "先做了再说，错了再改", "score": { "popup": 2, "wifi": 1 } },
+      { "id": "q6c", "text": "能拖就拖，拖到不用决定", "score": { "bed": 2, "saver": 1 } }
+    ] },
+    { "id": "q7", "text": "朋友失恋了，半夜找你，你：", "options": [
+      { "id": "q7a", "text": "立刻接电话，陪他骂到天亮", "score": { "powerbank": 2, "wifi": 1 } },
+      { "id": "q7b", "text": "先听完，再一句一句帮他捋", "score": { "fridge": 2, "deepfish": 1 } },
+      { "id": "q7c", "text": "发个抱抱表情，明天再说", "score": { "saver": 2, "popup": 1 } }
+    ] },
+    { "id": "q8", "text": "你的歌单：", "options": [
+      { "id": "q8a", "text": "十年了就那几十首，反复听", "score": { "loop": 2, "muyu": 1 } },
+      { "id": "q8b", "text": "每周都在换，跟着心情走", "score": { "dandelion": 2, "popup": 1 } },
+      { "id": "q8c", "text": "基本不听歌，听播客或啥也不听", "score": { "fridge": 2, "saver": 1 } }
+    ] },
+    { "id": "q9", "text": "搬家的时候，你的行李：", "options": [
+      { "id": "q9a", "text": "两个箱子，说走就走", "score": { "dandelion": 2, "saver": 1 } },
+      { "id": "q9b", "text": "一堆「以后可能用得上」的东西", "score": { "backup": 2, "loop": 1 } },
+      { "id": "q9c", "text": "早就分好类，贴了标签", "score": { "alarm": 2, "fridge": 1 } }
+    ] },
+    { "id": "q10", "text": "在一场聚会里，你通常：", "options": [
+      { "id": "q10a", "text": "负责介绍大家认识，串场", "score": { "wifi": 2, "powerbank": 1 } },
+      { "id": "q10b", "text": "待在角落，和一个人聊到底", "score": { "deepfish": 2, "fridge": 1 } },
+      { "id": "q10c", "text": "中途找个理由先走", "score": { "saver": 2, "dandelion": 1 } }
+    ] },
+    { "id": "q11", "text": "你怎么处理「不想干但必须干」的事：", "options": [
+      { "id": "q11a", "text": "定个时间，一口气干掉", "score": { "alarm": 2, "muyu": 1 } },
+      { "id": "q11b", "text": "拖到最后一刻，靠死线驱动", "score": { "bed": 2, "popup": 1 } },
+      { "id": "q11c", "text": "边做边摸鱼，做一天", "score": { "saver": 2, "fridge": 1 } }
+    ] },
+    { "id": "q12", "text": "你更容易记住：", "options": [
+      { "id": "q12a", "text": "很久以前的一句对话", "score": { "backup": 2, "loop": 1 } },
+      { "id": "q12b", "text": "刚看到的八卦和梗", "score": { "popup": 2, "wifi": 1 } },
+      { "id": "q12c", "text": "什么都记不住，转头就忘", "score": { "dandelion": 2, "bed": 1 } }
+    ] },
+    { "id": "q13", "text": "别人夸你，你最受用的一句是：", "options": [
+      { "id": "q13a", "text": "「有你在我就放心了」", "score": { "fridge": 2, "alarm": 1 } },
+      { "id": "q13b", "text": "「跟你聊天真舒服」", "score": { "powerbank": 2, "wifi": 1 } },
+      { "id": "q13c", "text": "「你活得真自在」", "score": { "dandelion": 2, "bed": 1 } }
+    ] },
+    { "id": "q14", "text": "你的桌面/房间，最接近：", "options": [
+      { "id": "q14a", "text": "东西都有固定位置，动过我就知道", "score": { "alarm": 2, "muyu": 1 } },
+      { "id": "q14b", "text": "乱，但我知道每样在哪", "score": { "bed": 2, "backup": 1 } },
+      { "id": "q14c", "text": "空，能不摆就不摆", "score": { "saver": 2, "deepfish": 1 } }
+    ] },
+    { "id": "q15", "text": "面对一个完全陌生的环境，你：", "options": [
+      { "id": "q15a", "text": "先观察，摸清规则再行动", "score": { "deepfish": 2, "alarm": 1 } },
+      { "id": "q15b", "text": "主动搭话，先认识一个人", "score": { "wifi": 2, "powerbank": 1 } },
+      { "id": "q15c", "text": "随便逛逛，走哪算哪", "score": { "dandelion": 2, "popup": 1 } }
+    ] },
+    { "id": "q16", "text": "你的「充电方式」是：", "options": [
+      { "id": "q16a", "text": "和喜欢的人待一下午", "score": { "powerbank": 2, "wifi": 1 } },
+      { "id": "q16b", "text": "一个人做点重复的小事", "score": { "muyu": 2, "loop": 1 } },
+      { "id": "q16c", "text": "什么都不干，睡一天", "score": { "bed": 2, "saver": 1 } }
+    ] },
+    { "id": "q17", "text": "朋友让你推荐一部剧，你：", "options": [
+      { "id": "q17a", "text": "翻出自己的收藏夹，能说半小时", "score": { "backup": 2, "loop": 1 } },
+      { "id": "q17b", "text": "随口说一个最近在看的", "score": { "popup": 2, "dandelion": 1 } },
+      { "id": "q17c", "text": "「我最近没看什么」", "score": { "saver": 2, "deepfish": 1 } }
+    ] },
+    { "id": "q18", "text": "一件事做砸了，你：", "options": [
+      { "id": "q18a", "text": "复盘到半夜，把每一步重放一遍", "score": { "muyu": 2, "backup": 1 } },
+      { "id": "q18b", "text": "难受一会儿，然后找人吃饭", "score": { "powerbank": 2, "popup": 1 } },
+      { "id": "q18c", "text": "算了，下次注意", "score": { "bed": 2, "dandelion": 1 } }
+    ] },
+    { "id": "q19", "text": "如果生活是一台机器，你是里面的：", "options": [
+      { "id": "q19a", "text": "齿轮，不显眼但缺了会停", "score": { "fridge": 2, "alarm": 1 } },
+      { "id": "q19b", "text": "电源，大家都靠你", "score": { "powerbank": 2, "wifi": 1 } },
+      { "id": "q19c", "text": "散热口，安静地排掉所有热气", "score": { "deepfish": 2, "saver": 1 } }
+    ] },
+    { "id": "q20", "text": "深夜两点，你还没睡，因为：", "options": [
+      { "id": "q20a", "text": "在补白天没做完的事", "score": { "alarm": 2, "muyu": 1 } },
+      { "id": "q20b", "text": "在跟人聊天，停不下来", "score": { "powerbank": 2, "wifi": 1 } },
+      { "id": "q20c", "text": "就是不想睡，也说不上为什么", "score": { "bed": 2, "popup": 1 } }
+    ] }
+  ],
+  "results": [
+    { "id": "muyu", "seal": "鱼", "title": "电子木鱼", "tag": "靠仪式续命", "subtitle": "敲一下，算一下，日子就过去了", "summary": "你需要一点点固定的仪式，才能把日子过下去。", "traits": ["需要固定的小动作才能安心", "讨厌计划被人打乱", "看起来佛，其实很执着"], "strengths": ["稳定的自我节律", "把小事做出仪式感", "情绪自愈能力"], "matchingReason": "你反复选择「先做熟悉的那件事」——仪式感就是你的秩序。", "easterEgg": "你的「随便」里，藏着三个必须满足的条件。", "shareText": "我不是佛，我只是需要敲两下。" },
+    { "id": "powerbank", "seal": "充", "title": "人类充电宝", "tag": "靠人回血", "subtitle": "一个人待着会掉电", "summary": "你的电量来自人，独处太久会没电。", "traits": ["情绪跟着关系走", "擅长把人哄好", "怕被冷落"], "strengths": ["共情力", "把人聚在一起", "危机时稳定别人"], "matchingReason": "你在「找人说说话」和「先照顾别人」上几乎不犹豫。", "easterEgg": "你充电一晚上，别人用你三小时。", "shareText": "我不是黏人，我是耗电快。" },
+    { "id": "deepfish", "seal": "缸", "title": "深海鱼缸", "tag": "安静的观察者", "subtitle": "我在看，但我不说", "summary": "你待在角落，却把一切都看在眼里。", "traits": ["观察多于表达", "慢热", "讨厌被打断"], "strengths": ["看得准", "不受气氛裹挟", "关键时刻只说一句"], "matchingReason": "你几乎每次都选「先看看」——你在收集信息，不在逃避。", "easterEgg": "你以为自己隐身了，其实大家都知道你在。", "shareText": "我不说话，不代表我没看见。" },
+    { "id": "dandelion", "seal": "蒲", "title": "赛博蒲公英", "tag": "随处可落", "subtitle": "风往哪吹，我就去哪", "summary": "你适应力强，也不太留得住。", "traits": ["随遇而安", "讨厌被固定", "兴趣迁移快"], "strengths": ["适应力", "快速融入", "把陌生变熟悉"], "matchingReason": "你总选「到了再说」——不是没计划，是不想让计划绑住你。", "easterEgg": "你换了八个城市，行李箱还是那一只。", "shareText": "我没有根，我就是根。" },
+    { "id": "alarm", "seal": "钟", "title": "人形闹钟", "tag": "掌控节奏", "subtitle": "时间一到，我就响", "summary": "你对时间的敏感，来自对失控的恐惧。", "traits": ["守时", "计划性强", "见不得别人拖"], "strengths": ["时间管理", "靠谱", "推动进度"], "matchingReason": "你每次都选「提前安排好」——秩序让你有安全感。", "easterEgg": "你连「放松」都要排进日程。", "shareText": "不是我急，是时间不等我。" },
+    { "id": "bed", "seal": "床", "title": "折叠床", "tag": "随时躺平", "subtitle": "能躺着，就不站着", "summary": "你把「低消耗」活成了生活哲学。", "traits": ["能省则省", "讨厌麻烦", "关键时刻才发力"], "strengths": ["节能", "不内耗", "关键时刻靠谱"], "matchingReason": "你几乎都选「算了，先躺着」——精力要花在刀刃上。", "easterEgg": "你躺着的时候，脑子比站着快。", "shareText": "我不是懒，我是在省电。" },
+    { "id": "wifi", "seal": "联", "title": "移动 Wi-Fi", "tag": "社交枢纽", "subtitle": "有我在，大家就能连上", "summary": "你天生是那个把人和人接起来的人。", "traits": ["会介绍人认识", "信息灵通", "怕冷场"], "strengths": ["连接能力", "组局", "让新人放松"], "matchingReason": "你总选「我来组一下」——你受不了场面冷下来。", "easterEgg": "你认识所有人，但没几个人认识真正的你。", "shareText": "信号满格，欢迎连接。" },
+    { "id": "fridge", "seal": "箱", "title": "待机冰箱", "tag": "低存在感高实用性", "subtitle": "你不响，但你一直在", "summary": "你不抢眼，但离了你，日子就不对。", "traits": ["安静", "可靠", "不主动表达需求"], "strengths": ["稳定输出", "兜底", "不添乱"], "matchingReason": "你反复选「把事做好就行」——你信的是结果，不是掌声。", "easterEgg": "你的「没事」，通常是刚忙完一堆事。", "shareText": "我不发光，我保温。" },
+    { "id": "loop", "seal": "循", "title": "单曲循环", "tag": "认死理", "subtitle": "一首歌能听十年", "summary": "你对喜欢的东西，有一种近乎固执的忠诚。", "traits": ["专一", "怀旧", "不喜欢换"], "strengths": ["深度", "长期主义", "把一件事做透"], "matchingReason": "你总选「还是老样子好」——熟悉让你放松。", "easterEgg": "你的歌单十年没变，但每首都听过一千遍。", "shareText": "不是我不换，是新歌不如它。" },
+    { "id": "backup", "seal": "备", "title": "云端备份", "tag": "什么都留着", "subtitle": "删掉之前，先备份", "summary": "你舍不得扔，也舍不得删。", "traits": ["念旧", "细致", "容易被过去绑住"], "strengths": ["记忆力", "资料管理", "重感情"], "matchingReason": "你总选「先留着，说不定有用」——你在给未来留后路。", "easterEgg": "你手机里存着五年前的聊天记录。", "shareText": "我不是囤积，我是在保存证据。" },
+    { "id": "popup", "seal": "弹", "title": "弹窗广告", "tag": "突然出现", "subtitle": "你永远不知道我什么时候冒出来", "summary": "你不按常理出牌，出现得毫无预告。", "traits": ["跳脱", "有梗", "注意力短"], "strengths": ["制造惊喜", "救场", "打破僵局"], "matchingReason": "你总选「想到什么就说什么」——你信第一反应。", "easterEgg": "你消失的时候，也没人找得到你。", "shareText": "我可能迟到，但从不缺席。" },
+    { "id": "saver", "seal": "省", "title": "省电模式", "tag": "低耗运行", "subtitle": "只剩 20%，但还能撑一天", "summary": "你习惯把能量用在刀刃上。", "traits": ["克制", "不爱社交", "耐力强"], "strengths": ["抗压", "不浪费", "持久"], "matchingReason": "你总选「能不动就不动」——你不是没电，是不想浪费。", "easterEgg": "你看着没电，其实还有隐藏电量。", "shareText": "别看我 20%，我能撑到明天。" }
+  ]
+}

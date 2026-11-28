@@ -1,0 +1,98 @@
+{
+  "id": "love",
+  "version": 1,
+  "title": "恋爱人格测试",
+  "category": "love",
+  "theme": "pastel",
+  "cover": "恋",
+  "description": "你谈恋爱时，是哪种让人又爱又恨的人。",
+  "duration": "3 分钟",
+  "scoring": { "type": "weights" },
+  "questions": [
+    { "id": "q1", "text": "刚确定关系的第一周，你最想：", "options": [
+      { "id": "q1a", "text": "天天见面，最好住一起", "score": { "glue": 2, "giver": 1 } },
+      { "id": "q1b", "text": "先观察，别太快投入", "score": { "kettle": 2, "ghost": 1 } },
+      { "id": "q1c", "text": "先把他以前的动态翻一遍", "score": { "detective": 2, "tester": 1 } }
+    ] },
+    { "id": "q2", "text": "他半夜发来「在吗」，你：", "options": [
+      { "id": "q2a", "text": "秒回，还顺手发了十条", "score": { "glue": 2, "giver": 1 } },
+      { "id": "q2b", "text": "第二天早上再回", "score": { "ghost": 2, "kettle": 1 } },
+      { "id": "q2c", "text": "先想他为什么挑这个点", "score": { "detective": 2, "tester": 1 } }
+    ] },
+    { "id": "q3", "text": "你送的礼物，他没发朋友圈，你：", "options": [
+      { "id": "q3a", "text": "不在意，心意到了就行", "score": { "steady": 2, "kettle": 1 } },
+      { "id": "q3b", "text": "截图问闺蜜，这算不算不爱", "score": { "tester": 2, "detective": 1 } },
+      { "id": "q3c", "text": "开始留意他最近的反应", "score": { "detective": 2, "ghost": 1 } }
+    ] },
+    { "id": "q4", "text": "吵架时，你最容易说：", "options": [
+      { "id": "q4a", "text": "随便你吧，然后消失", "score": { "ghost": 2, "kettle": 1 } },
+      { "id": "q4b", "text": "你到底还爱不爱我", "score": { "tester": 2, "glue": 1 } },
+      { "id": "q4c", "text": "我们坐下来把话说清楚", "score": { "steady": 2, "coach": 1 } }
+    ] },
+    { "id": "q5", "text": "朋友问你「你们到哪一步了」，你：", "options": [
+      { "id": "q5a", "text": "分析得头头是道，像在讲别人的事", "score": { "coach": 2, "detective": 1 } },
+      { "id": "q5b", "text": "还没想好怎么说", "score": { "kettle": 2, "ghost": 1 } },
+      { "id": "q5c", "text": "直接报进度，连日期都记得", "score": { "steady": 2, "glue": 1 } }
+    ] },
+    { "id": "q6", "text": "你发现自己开始在意他，第一反应：", "options": [
+      { "id": "q6a", "text": "太好了，我要天天见他", "score": { "glue": 2, "giver": 1 } },
+      { "id": "q6b", "text": "先退一步，看他会不会追", "score": { "tester": 2, "ghost": 1 } },
+      { "id": "q6c", "text": "完了，我又有软肋了", "score": { "kettle": 2, "coach": 1 } }
+    ] },
+    { "id": "q7", "text": "他忙起来两天没空理你，你：", "options": [
+      { "id": "q7a", "text": "给他点外卖，别饿着", "score": { "giver": 2, "glue": 1 } },
+      { "id": "q7b", "text": "正好，我也有一堆事", "score": { "kettle": 2, "steady": 1 } },
+      { "id": "q7c", "text": "把这两天的聊天记录翻一遍找线索", "score": { "detective": 2, "tester": 1 } }
+    ] },
+    { "id": "q8", "text": "你们的纪念日，你：", "options": [
+      { "id": "q8a", "text": "提前一个月订好餐厅", "score": { "steady": 2, "giver": 1 } },
+      { "id": "q8b", "text": "当天想起来才说一句", "score": { "ghost": 2, "kettle": 1 } },
+      { "id": "q8c", "text": "假装忘了，看他记不记得", "score": { "tester": 2, "detective": 1 } }
+    ] },
+    { "id": "q9", "text": "恋爱里你最容易累的是：", "options": [
+      { "id": "q9a", "text": "一直在付出，对方好像没看见", "score": { "giver": 2, "glue": 1 } },
+      { "id": "q9b", "text": "一直在猜他在想什么", "score": { "detective": 2, "tester": 1 } },
+      { "id": "q9c", "text": "一直解释我为什么需要空间", "score": { "kettle": 2, "ghost": 1 } }
+    ] },
+    { "id": "q10", "text": "他哭的时候，你：", "options": [
+      { "id": "q10a", "text": "立刻抱住，什么都答应", "score": { "giver": 2, "glue": 1 } },
+      { "id": "q10b", "text": "有点手足无措，先递纸巾", "score": { "kettle": 2, "steady": 1 } },
+      { "id": "q10c", "text": "先分析问题出在哪", "score": { "coach": 2, "detective": 1 } }
+    ] },
+    { "id": "q11", "text": "你提分手，最可能的原因：", "options": [
+      { "id": "q11a", "text": "我付出太多，他习惯了", "score": { "giver": 2, "tester": 1 } },
+      { "id": "q11b", "text": "我需要一个人待着", "score": { "ghost": 2, "kettle": 1 } },
+      { "id": "q11c", "text": "我看不到未来", "score": { "steady": 2, "coach": 1 } }
+    ] },
+    { "id": "q12", "text": "朋友失恋来找你，你：", "options": [
+      { "id": "q12a", "text": "陪她骂到凌晨三点", "score": { "glue": 2, "giver": 1 } },
+      { "id": "q12b", "text": "给她列一张表，分析哪里出的问题", "score": { "coach": 2, "detective": 1 } },
+      { "id": "q12c", "text": "说一句过两天就好了，然后去睡了", "score": { "ghost": 2, "kettle": 1 } }
+    ] },
+    { "id": "q13", "text": "你心里最理想的一天：", "options": [
+      { "id": "q13a", "text": "和他待一整天，什么都不做", "score": { "glue": 2, "giver": 1 } },
+      { "id": "q13b", "text": "上午各忙各的，晚上一起吃饭", "score": { "steady": 2, "kettle": 1 } },
+      { "id": "q13c", "text": "一整天不联系，晚上聊两句", "score": { "ghost": 2, "steady": 1 } }
+    ] },
+    { "id": "q14", "text": "他问「你在想什么」，你：", "options": [
+      { "id": "q14a", "text": "老实说，包括不太好听的那部分", "score": { "steady": 2, "giver": 1 } },
+      { "id": "q14b", "text": "说没什么，其实在想很多", "score": { "kettle": 2, "ghost": 1 } },
+      { "id": "q14c", "text": "反问你觉得我在想什么", "score": { "tester": 2, "detective": 1 } }
+    ] },
+    { "id": "q15", "text": "恋爱这件事，你觉得自己：", "options": [
+      { "id": "q15a", "text": "很会谈，就是谈不久", "score": { "coach": 2, "tester": 1 } },
+      { "id": "q15b", "text": "不太会说，但很认真", "score": { "steady": 2, "giver": 1 } },
+      { "id": "q15c", "text": "一谈就容易失去自己", "score": { "glue": 2, "giver": 1 } }
+    ] }
+  ],
+  "results": [
+    { "id": "glue", "seal": "粘", "title": "人形挂件", "tag": "一喜欢就二十四小时在线", "subtitle": "我不是黏人，我是把你当成了默认背景", "summary": "你一恋爱，手机就从通讯工具变成了他的专属对讲机。", "traits": ["对方回一个嗯，你能分析出七种情绪", "他不在的时候，你会把他的日程背下来", "分开三天，你的生活像被按了暂停"], "strengths": ["爱得很直接，从不让人猜", "愿意把时间真的给出去", "热情能把一段关系烧热"], "matchingReason": "在「秒回」「天天见面」「他忙起来」这几题里，你都选了更靠近的那一边。", "easterEgg": "你嘴上说我不黏人，手已经在给他点外卖了。", "shareText": "我不是黏人，我是把你当默认背景。" },
+    { "id": "kettle", "seal": "慢", "title": "老式热水壶", "tag": "烧开了也不叫", "subtitle": "我热得很慢，凉得也很慢", "summary": "别人三句话就能开始的恋爱，你要用三个月确认自己不是一时兴起。", "traits": ["心里已经翻江倒海，脸上还是还好", "需要反复确认才敢真的投入", "一旦热起来，很难凉回去"], "strengths": ["不轻易开始，也不轻易结束", "看得清，只是说得慢", "热起来是真的热"], "matchingReason": "在「开始在意」「要不要先退一步」这类题上，你都选了再等等、再看看的那一边。", "easterEgg": "你暗示过三次，对方一次都没接到。", "shareText": "我烧开得很慢，但我会一直热着。" },
+    { "id": "detective", "seal": "查", "title": "恋爱侦探", "tag": "蛛丝马迹全记得", "subtitle": "你不需要证据，你就是证据", "summary": "别人谈恋爱靠感觉，你谈恋爱靠信息整合。", "traits": ["记得他说过的每一句前后矛盾的话", "能从标点符号里看出情绪", "查完又后悔，因为查到的多半不好受"], "strengths": ["观察力惊人，能提前发现关系的问题", "在意细节，说明真的上心", "逻辑清楚，吵架不留死角"], "matchingReason": "在「他没发朋友圈」「他开始忙」这些题里，你都选了去找线索的那一边。", "easterEgg": "你把他两年前的点赞记录翻到了底，还做了一条时间线。", "shareText": "我不是多疑，我是信息整合能力强。" },
+    { "id": "ghost", "seal": "隐", "title": "人间蒸发", "tag": "一不对劲就消失", "subtitle": "我不是不爱，我是先走了", "summary": "你处理关系问题的方式，是先让自己从现场消失。", "traits": ["一有压力就想静音", "消失不是报复，是不知道怎么面对", "回来时假装什么都没发生"], "strengths": ["独立，不给人添麻烦", "情绪自己消化，不甩锅", "想清楚了会认真谈"], "matchingReason": "在「吵架」「要空间」「被追问」这些题里，你都选了先退开的那个方向。", "easterEgg": "你消失三天，第四天发了一句在干嘛。", "shareText": "我不是不爱，我是先去冷静了，冷静了三天。" },
+    { "id": "giver", "seal": "给", "title": "人形充电宝", "tag": "付出到自动关机", "subtitle": "我不太会说，我只会给", "summary": "你把喜欢翻译成具体的照顾，然后等着对方也这样翻译一次。", "traits": ["记得他所有的忌口和习惯", "生气了也会先把饭做好", "付出到没电，才想起自己也需要"], "strengths": ["行动力强，爱有实感", "很会照顾人", "靠得住，不玩虚的"], "matchingReason": "在「送礼」「他忙」「吵架」这几题里，你都选了先照顾对方的那一边。", "easterEgg": "你照顾了所有人，最后一个人在医院挂号。", "shareText": "我的爱不说话，我的爱会给你点外卖。" },
+    { "id": "coach", "seal": "军", "title": "恋爱军师", "tag": "别人的恋爱专家", "subtitle": "我分析别人的感情，比自己的清楚十倍", "summary": "你脑子里有一套完整的恋爱理论，只是用不到自己身上。", "traits": ["朋友的情感问题，你能讲到半夜", "轮到自己，一条消息要打半小时", "很会总结，很少行动"], "strengths": ["共情强，朋友都爱找你", "看问题准，能劝住人", "表达清楚，不绕弯"], "matchingReason": "在「给建议」「分析他的动机」「自己的事」这几题里，你都选了站在旁边看的那一边。", "easterEgg": "你劝分了三对，自己那段拖了两年。", "shareText": "我说起恋爱头头是道，一谈就完蛋。" },
+    { "id": "tester", "seal": "考", "title": "恋爱考官", "tag": "先出题，再看你敢不敢答", "subtitle": "我不是作，我是在确认你在不在", "summary": "你会用一些小测试，去验证一个其实只能靠问的答案。", "traits": ["故意说算了，看对方追不追", "记得每一次他有没有主动", "用沉默计时，看谁先开口"], "strengths": ["对关系质量有要求", "不将就，敢较真", "一旦确认，会非常忠诚"], "matchingReason": "在「纪念日」「回消息速度」「谁先低头」这几题里，你都选了先看对方反应的那一边。", "easterEgg": "你说随便，其实心里早有一份标准答案。", "shareText": "我不是作，我在给你发考卷。" },
+    { "id": "steady", "seal": "稳", "title": "退休预备役", "tag": "一谈恋爱就想装修", "subtitle": "我不太浪漫，但我把事情都安排好了", "summary": "你的浪漫是具体的：提前订位、记得买药、把日子过成可以长期住的样子。", "traits": ["恋爱第三个月开始看房价", "吵架也要在十一点前解决，明天要上班", "不擅长惊喜，但从不缺席"], "strengths": ["靠谱，说到做到", "长期主义，不玩消失", "把关系当正事，不当消遣"], "matchingReason": "在「纪念日」「理想的一天」「分手理由」这几题里，你都选了长期、稳定的那一边。", "easterEgg": "你的恋爱纪念日，在日历里是带提醒的。", "shareText": "我不会说情话，但我会把日子过好。" }
+  ]
+}

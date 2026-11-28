@@ -1,0 +1,26 @@
+{
+  "brand": "SOUL LAB",
+  "version": 1,
+  "tests": [
+    { "id": "mbti", "title": "MBTI 16 型人格", "category": "personality", "theme": "mystic", "cover": "型", "questionCount": 24, "resultCount": 16, "duration": "4 分钟", "hot": true, "description": "四组倾向，十六种活法。原创娱乐版，不冒充官方量表。", "keywords": "mbti 16型 人格 i人 e人" },
+    { "id": "abstract", "title": "原创抽象人格", "category": "personality", "theme": "candy", "cover": "抽", "questionCount": 20, "resultCount": 12, "duration": "3 分钟", "hot": true, "description": "电子木鱼、待机冰箱、迁移 Wi-Fi……你是哪种抽象存在？", "keywords": "抽象 sbti 搞笑 网络 人格" },
+    { "id": "seven-sins", "title": "七宗罪人格", "category": "personality", "theme": "ink", "cover": "罪", "questionCount": 20, "resultCount": 7, "duration": "3 分钟", "hot": false, "description": "不是审判，是照镜子。看看你心里哪一宗最响。", "keywords": "七宗罪 欲望 人格 暗黑" },
+    { "id": "jung", "title": "荣格潜意识原型", "category": "personality", "theme": "mystic", "cover": "原", "questionCount": 24, "resultCount": 12, "duration": "4 分钟", "hot": false, "description": "英雄、智者、小丑、照顾者——你反复扮演的那个角色。", "keywords": "荣格 原型 潜意识 archetype" },
+    { "id": "enneagram", "title": "九型人格趣味版", "category": "personality", "theme": "mystic", "cover": "九", "questionCount": 27, "resultCount": 9, "duration": "4 分钟", "hot": false, "description": "你真正想要的是什么？九种动机，一种活法。", "keywords": "九型 人格 动机 enneagram" },
+    { "id": "soul-animal", "title": "灵魂动物人格", "category": "abstract", "theme": "candy", "cover": "兽", "questionCount": 15, "resultCount": 12, "duration": "2 分钟", "hot": true, "description": "如果灵魂有形状，它可能是一只猫、一头鲸，或者一只刺猬。", "keywords": "动物 灵魂 猫 狗 测试" },
+    { "id": "npc", "title": "NPC 感指数测试", "category": "abstract", "theme": "candy", "cover": "NPC", "questionCount": 12, "resultCount": 8, "duration": "2 分钟", "hot": true, "description": "你在别人的世界里，是主线角色还是背景板？", "keywords": "npc 游戏 梗 存在感" },
+    { "id": "soul-food", "title": "灵魂食物测试", "category": "abstract", "theme": "candy", "cover": "食", "questionCount": 12, "resultCount": 12, "duration": "2 分钟", "hot": false, "description": "你是火锅、螺蛳粉，还是凌晨那碗泡面？", "keywords": "食物 美食 人格 吃货" },
+    { "id": "main-character", "title": "显眼包指数测试", "category": "abstract", "theme": "candy", "cover": "包", "questionCount": 12, "resultCount": 8, "duration": "2 分钟", "hot": false, "description": "你在人群里，是发光体还是隐身衣？", "keywords": "显眼包 社恐 社交 梗" },
+    { "id": "vibe", "title": "专属氛围感人格", "category": "abstract", "theme": "pastel", "cover": "氛", "questionCount": 15, "resultCount": 10, "duration": "3 分钟", "hot": false, "description": "你身上那种说不清的味道，到底是什么？", "keywords": "氛围感 审美 人格 标签" },
+    { "id": "attachment", "title": "亲密关系依恋风格", "category": "love", "theme": "pastel", "cover": "依", "questionCount": 20, "resultCount": 4, "duration": "4 分钟", "hot": false, "description": "你在关系里的靠近与后退，是怎么发生的。", "keywords": "依恋 安全型 回避 焦虑 关系" },
+    { "id": "love", "title": "恋爱人格测试", "category": "love", "theme": "pastel", "cover": "恋", "questionCount": 15, "resultCount": 8, "duration": "3 分钟", "hot": true, "description": "你谈恋爱时，是哪种让人又爱又恨的人。", "keywords": "恋爱 感情 情侣 人格" },
+    { "id": "partner", "title": "社交搭子类型测试", "category": "love", "theme": "pastel", "cover": "搭", "questionCount": 12, "resultCount": 8, "duration": "2 分钟", "hot": false, "description": "饭搭子、游戏搭子、旅行搭子——你是哪种搭子？", "keywords": "搭子 社交 朋友 饭搭子" },
+    { "id": "reply", "title": "回消息人格测试", "category": "love", "theme": "pastel", "cover": "回", "questionCount": 12, "resultCount": 8, "duration": "2 分钟", "hot": true, "description": "消息已读不回的人，心里在想什么。", "keywords": "回消息 已读 聊天 人格" },
+    { "id": "ideal-friend", "title": "理想朋友类型测试", "category": "love", "theme": "pastel", "cover": "友", "questionCount": 15, "resultCount": 8, "duration": "3 分钟", "hot": false, "description": "你需要什么样的朋友，又是什么样的朋友。", "keywords": "朋友 友情 人格 需求" },
+    { "id": "history", "title": "中国历史人物匹配", "category": "fantasy", "theme": "ink", "cover": "史", "questionCount": 20, "resultCount": 12, "duration": "3 分钟", "hot": true, "description": "你的处事风格，更接近哪一位历史人物。", "keywords": "历史 人物 古代 灵魂" },
+    { "id": "rpg", "title": "RPG 世界职业测试", "category": "fantasy", "theme": "mystic", "cover": "职", "questionCount": 15, "resultCount": 8, "duration": "3 分钟", "hot": false, "description": "如果人生是一场 RPG，你出生在哪个职业。", "keywords": "rpg 游戏 职业 战士 法师" },
+    { "id": "city", "title": "灵魂老家城市测试", "category": "fantasy", "theme": "ink", "cover": "城", "questionCount": 15, "resultCount": 12, "duration": "3 分钟", "hot": true, "description": "你的灵魂老家，在哪座城市。", "keywords": "城市 老家 成都 大理 灵魂" },
+    { "id": "talent", "title": "隐藏天赋测试", "category": "fantasy", "theme": "mystic", "cover": "赋", "questionCount": 20, "resultCount": 8, "duration": "3 分钟", "hot": false, "description": "你一直没当回事的那件事，可能正是天赋。", "keywords": "天赋 优势 能力 潜能" },
+    { "id": "xiuxian", "title": "修仙人生剧本", "category": "fantasy", "theme": "ink", "cover": "仙", "questionCount": 20, "resultCount": 12, "duration": "3 分钟", "hot": false, "description": "灵根、功法、道侣、结局——你这辈子是哪本修仙文。", "keywords": "修仙 仙侠 小说 剧本 灵根" }
+  ]
+}

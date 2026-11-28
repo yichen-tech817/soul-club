@@ -1,0 +1,83 @@
+{
+  "id": "partner",
+  "version": 1,
+  "title": "社交搭子类型测试",
+  "category": "love",
+  "theme": "pastel",
+  "cover": "搭",
+  "description": "饭搭子、游戏搭子、旅行搭子——你是哪种搭子？",
+  "duration": "2 分钟",
+  "scoring": { "type": "weights" },
+  "questions": [
+    { "id": "q1", "text": "周末两天，你最想找谁：", "options": [
+      { "id": "q1a", "text": "能陪我连吃三顿的", "score": { "food": 2, "gossip": 1 } },
+      { "id": "q1b", "text": "能陪我在家打两天的", "score": { "game": 2, "silent": 1 } },
+      { "id": "q1c", "text": "能说走就走去隔壁城市的", "score": { "travel": 2, "shop": 1 } }
+    ] },
+    { "id": "q2", "text": "你手机里最活跃的群是：", "options": [
+      { "id": "q2a", "text": "外卖拼单群", "score": { "food": 2, "shop": 1 } },
+      { "id": "q2b", "text": "开黑群，凌晨还有人喊", "score": { "game": 2, "gossip": 1 } },
+      { "id": "q2c", "text": "什么都不聊，只发表情包的群", "score": { "silent": 2, "gossip": 1 } }
+    ] },
+    { "id": "q3", "text": "朋友临时放你鸽子，你：", "options": [
+      { "id": "q3a", "text": "一个人去吃，照样点一桌", "score": { "food": 2, "silent": 1 } },
+      { "id": "q3b", "text": "立刻在群里喊人替补", "score": { "gossip": 2, "game": 1 } },
+      { "id": "q3c", "text": "算了，正好在家躺一天", "score": { "silent": 2, "food": 1 } }
+    ] },
+    { "id": "q4", "text": "旅行的时候，你负责：", "options": [
+      { "id": "q4a", "text": "订房、排路线、算预算", "score": { "travel": 2, "food": 1 } },
+      { "id": "q4b", "text": "拍照、砍价、负责好看", "score": { "shop": 2, "food": 1 } },
+      { "id": "q4c", "text": "跟着走，别问我", "score": { "silent": 2, "travel": 1 } }
+    ] },
+    { "id": "q5", "text": "你最受不了搭子：", "options": [
+      { "id": "q5a", "text": "吃饭时一直看手机", "score": { "food": 2, "silent": 1 } },
+      { "id": "q5b", "text": "说好一起练，天天放鸽子", "score": { "gym": 2, "game": 1 } },
+      { "id": "q5c", "text": "逛街走两步就喊累", "score": { "shop": 2, "travel": 1 } }
+    ] },
+    { "id": "q6", "text": "凌晨一点，你打得出去的电话是：", "options": [
+      { "id": "q6a", "text": "能听我骂人的", "score": { "gossip": 2, "silent": 1 } },
+      { "id": "q6b", "text": "能立刻出门接我的", "score": { "emergency": 2, "travel": 1 } },
+      { "id": "q6c", "text": "能陪我打一局再睡的", "score": { "game": 2, "gossip": 1 } }
+    ] },
+    { "id": "q7", "text": "健身房办卡那天，你：", "options": [
+      { "id": "q7a", "text": "拉一个人一起，不然坚持不下来", "score": { "gym": 2, "game": 1 } },
+      { "id": "q7b", "text": "自己去，练完就走", "score": { "silent": 2, "gym": 1 } },
+      { "id": "q7c", "text": "先买装备，练不练再说", "score": { "shop": 2, "gym": 1 } }
+    ] },
+    { "id": "q8", "text": "你搬家，第一个想到：", "options": [
+      { "id": "q8a", "text": "能借我车、能帮我抬的", "score": { "emergency": 2, "food": 1 } },
+      { "id": "q8b", "text": "能帮我砍价、挑家具的", "score": { "shop": 2, "emergency": 1 } },
+      { "id": "q8c", "text": "能在我收拾的时候陪我聊天的", "score": { "gossip": 2, "silent": 1 } }
+    ] },
+    { "id": "q9", "text": "你和搭子最舒服的状态：", "options": [
+      { "id": "q9a", "text": "各玩各的手机，一句话不说", "score": { "silent": 2, "game": 1 } },
+      { "id": "q9b", "text": "边吃边聊，聊到店打烊", "score": { "food": 2, "gossip": 1 } },
+      { "id": "q9c", "text": "一起干一件很难的事", "score": { "gym": 2, "emergency": 1 } }
+    ] },
+    { "id": "q10", "text": "朋友说「陪我逛个街」，你：", "options": [
+      { "id": "q10a", "text": "逛，还能帮他挑", "score": { "shop": 2, "gossip": 1 } },
+      { "id": "q10b", "text": "逛可以，但我要先吃饭", "score": { "food": 2, "shop": 1 } },
+      { "id": "q10c", "text": "我在车里等你，顺便打两把", "score": { "game": 2, "silent": 1 } }
+    ] },
+    { "id": "q11", "text": "你更像哪种存在：", "options": [
+      { "id": "q11a", "text": "负责把人凑齐的那个", "score": { "gossip": 2, "game": 1 } },
+      { "id": "q11b", "text": "负责把事办成的那个", "score": { "emergency": 2, "travel": 1 } },
+      { "id": "q11c", "text": "负责在角落看你们闹的那个", "score": { "silent": 2, "food": 1 } }
+    ] },
+    { "id": "q12", "text": "如果只能留一个搭子，你留：", "options": [
+      { "id": "q12a", "text": "一起吃饭的", "score": { "food": 2, "gossip": 1 } },
+      { "id": "q12b", "text": "一起出门的", "score": { "travel": 2, "shop": 1 } },
+      { "id": "q12c", "text": "出事时一定在的", "score": { "emergency": 2, "silent": 1 } }
+    ] }
+  ],
+  "results": [
+    { "id": "food", "seal": "饭", "title": "饭搭子", "tag": "只负责吃，不负责聊人生", "subtitle": "我们之间唯一的深度交流，是这家的辣度", "summary": "你交朋友的入口是胃，一顿饭能解决的事，不用谈心。", "traits": ["能记住每家店的招牌菜", "点单从不纠结，直接报菜名", "吃完饭就散，毫不拖泥带水"], "strengths": ["不尴尬，吃就完事", "找店能力一流", "AA 从不含糊"], "matchingReason": "在「周末找谁」「最活跃的群」「搬家」这些题里，你几乎都绕回了吃。", "easterEgg": "你说下次约，通常指的是下次吃饭。", "shareText": "我们没什么共同语言，但我们有共同的菜单。" },
+    { "id": "game", "seal": "戏", "title": "游戏搭子", "tag": "上分靠他，掉分也靠他", "subtitle": "我们不必聊近况，能开麦就够了", "summary": "你们的友情建立在「再来一局」这四个字上，稳定且快乐。", "traits": ["凌晨还在说最后一把", "骂队友的时候最有默契", "现实里见面反而有点尴尬"], "strengths": ["配合默契，不用多说", "情绪稳定，输了也不甩锅", "随叫随到，比谁都准时"], "matchingReason": "在「熬夜」「周末」「凌晨打给谁」这些题里，你都选了开黑那一边。", "easterEgg": "你们认识三年，还不知道对方真名。", "shareText": "我们的友情，全靠再来一局维持。" },
+    { "id": "travel", "seal": "行", "title": "旅行搭子", "tag": "攻略、订房、拍照全包", "subtitle": "你负责说走就走，我负责把行程排好", "summary": "你是那种能把周末过成小长假的人，也是一个行走的行程表。", "traits": ["出发前做三版攻略", "行李箱里永远有备用充电宝", "看到好看的就要停下来拍"], "strengths": ["执行力强，说走就走", "抗突发，飞机延误也不慌", "会玩，能带气氛"], "matchingReason": "在「周末」「旅行你负责什么」这些题里，你都选了出门的那一边。", "easterEgg": "你的相册里有一半是替别人拍的。", "shareText": "别问我为什么去，先上车。" },
+    { "id": "gym", "seal": "练", "title": "健身搭子", "tag": "你不动他也不动", "subtitle": "我们说好一起变好，然后一起点了奶茶", "summary": "你们的关系靠互相监督维持，通常以双双放弃告终。", "traits": ["办卡那天最有动力", "互相发健身房的照片，然后去吃饭", "每次都说下周开始"], "strengths": ["有人陪着，才坚持得下去", "懂得鼓励，不打击", "气氛轻松，不内卷"], "matchingReason": "在「坚持」「最受不了搭子什么」这些题里，你反复指向同一个词：一起。", "easterEgg": "你们的健身卡，是同一天过期的。", "shareText": "一个人练不下去，两个人一起不练。" },
+    { "id": "shop", "seal": "逛", "title": "逛街搭子", "tag": "能陪你逛六小时", "subtitle": "不买东西也能逛，逛完还能聊", "summary": "你是那种进了商场就不看时间的人，也是全场最好的参谋。", "traits": ["试衣间门口等半小时不烦", "很会砍价，也很会劝人买", "逛到打烊还想再逛一家"], "strengths": ["审美在线，挑得准", "体力惊人", "从不说你穿这个显胖"], "matchingReason": "在「逛街」「挑东西」「周末」这些题里，你都选了逛的那一边。", "easterEgg": "你陪朋友买衣服，最后自己拎了两袋。", "shareText": "我不买，我只是想看看。" },
+    { "id": "gossip", "seal": "瓜", "title": "八卦搭子", "tag": "凌晨三点在线", "subtitle": "你不必解释前因后果，我早就看懂了", "summary": "你是群里的信息中心，也是所有人的情绪垃圾桶。", "traits": ["知道所有人的近况", "一句你听说了吗能聊两小时", "守得住秘密，但忍不住分析"], "strengths": ["消息灵通，能提前预警", "共情强，很会安慰人", "记得住每个人的雷点"], "matchingReason": "在「凌晨打给谁」「最活跃的群」「朋友失恋」这些题里，你都选了有人说话的那一边。", "easterEgg": "你说我不八卦，然后问了三个问题。", "shareText": "我不八卦，我只是关心得比较具体。" },
+    { "id": "silent", "seal": "静", "title": "沉默搭子", "tag": "不说话也不尴尬", "subtitle": "我们可以一整个下午不说一句话", "summary": "你理想的陪伴是：有人在，但不打扰。", "traits": ["最怕被人问你怎么不说话", "能和朋友各玩各的手机三小时", "微信一年不响也不难受"], "strengths": ["不消耗人，相处零压力", "尊重边界，不乱打听", "安静，但一直在"], "matchingReason": "在「最舒服的状态」「聚会」「周末」这些题里，你都选了不用说话的那一边。", "easterEgg": "你最好的朋友，是那种半年不联系也不会生气的人。", "shareText": "最好的陪伴，是不用说话的那种。" },
+    { "id": "emergency", "seal": "急", "title": "应急搭子", "tag": "出事第一个到", "subtitle": "平时不太联系，但你一句话我就出门", "summary": "你的友情是备用的，也是最后的。", "traits": ["凌晨三点能借到车", "搬家那天一定出现", "不太会说漂亮话，但事情都办了"], "strengths": ["靠得住，关键时刻不掉链子", "行动力强，不问为什么", "不怕麻烦"], "matchingReason": "在「搬家」「凌晨」「出事」这些题里，你都选了能顶上那一边。", "easterEgg": "你借出去的钱，自己都不记得多少。", "shareText": "平时不用找我，出事再找。" }
+  ]
+}

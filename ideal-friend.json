@@ -1,0 +1,98 @@
+{
+  "id": "ideal-friend",
+  "version": 1,
+  "title": "理想朋友类型测试",
+  "category": "love",
+  "theme": "pastel",
+  "cover": "友",
+  "description": "你需要什么样的朋友，又是什么样的朋友。",
+  "duration": "3 分钟",
+  "scoring": { "type": "weights" },
+  "questions": [
+    { "id": "q1", "text": "你崩溃的那天，最想找的朋友是：", "options": [
+      { "id": "q1a", "text": "听完只说一句，走，先吃饭", "score": { "steady": 2, "easy": 1 } },
+      { "id": "q1b", "text": "把事情一条条帮你捋清楚", "score": { "planner": 2, "truth": 1 } },
+      { "id": "q1c", "text": "什么都不问，就坐在你旁边", "score": { "hole": 2, "easy": 1 } }
+    ] },
+    { "id": "q2", "text": "朋友里最不能少的一个是：", "options": [
+      { "id": "q2a", "text": "敢当面说你最近胖了的", "score": { "truth": 2, "hole": 1 } },
+      { "id": "q2b", "text": "你一句话他能笑半小时", "score": { "chaos": 2, "sunny": 1 } },
+      { "id": "q2c", "text": "你说走他就订票", "score": { "backup": 2, "sunny": 1 } }
+    ] },
+    { "id": "q3", "text": "你和最好的朋友，多久联系一次：", "options": [
+      { "id": "q3a", "text": "每天，什么都发", "score": { "sunny": 2, "chaos": 1 } },
+      { "id": "q3b", "text": "半年不联系，一开口还是那样", "score": { "easy": 2, "steady": 1 } },
+      { "id": "q3c", "text": "有事才联系，但一定到", "score": { "backup": 2, "steady": 1 } }
+    ] },
+    { "id": "q4", "text": "朋友做了个很蠢的决定，你：", "options": [
+      { "id": "q4a", "text": "直接说，蠢就蠢", "score": { "truth": 2, "planner": 1 } },
+      { "id": "q4b", "text": "陪他做完，再一起收拾", "score": { "backup": 2, "steady": 1 } },
+      { "id": "q4c", "text": "先问他为什么想这么做", "score": { "hole": 2, "planner": 1 } }
+    ] },
+    { "id": "q5", "text": "你更喜欢哪种聚会：", "options": [
+      { "id": "q5a", "text": "三四个人，聊到凌晨", "score": { "hole": 2, "easy": 1 } },
+      { "id": "q5b", "text": "十几个人，热闹", "score": { "sunny": 2, "chaos": 1 } },
+      { "id": "q5c", "text": "两个人，干点具体的事", "score": { "planner": 2, "steady": 1 } }
+    ] },
+    { "id": "q6", "text": "朋友半夜打电话哭，你：", "options": [
+      { "id": "q6a", "text": "立刻接，听他说完", "score": { "hole": 2, "backup": 1 } },
+      { "id": "q6b", "text": "先问，你现在安全吗，需要我过去吗", "score": { "steady": 2, "backup": 1 } },
+      { "id": "q6c", "text": "先骂那个让他哭的人", "score": { "chaos": 2, "truth": 1 } }
+    ] },
+    { "id": "q7", "text": "你最怕朋友：", "options": [
+      { "id": "q7a", "text": "跟你客气", "score": { "easy": 2, "truth": 1 } },
+      { "id": "q7b", "text": "骗你，还说为你好", "score": { "truth": 2, "planner": 1 } },
+      { "id": "q7c", "text": "把你当工具人", "score": { "backup": 2, "steady": 1 } }
+    ] },
+    { "id": "q8", "text": "你朋友多吗：", "options": [
+      { "id": "q8a", "text": "很多，哪个局都有我", "score": { "sunny": 2, "chaos": 1 } },
+      { "id": "q8b", "text": "不多，但都很久", "score": { "easy": 2, "hole": 1 } },
+      { "id": "q8c", "text": "分得很清，谁能干什么我都有数", "score": { "planner": 2, "truth": 1 } }
+    ] },
+    { "id": "q9", "text": "你更像朋友里的：", "options": [
+      { "id": "q9a", "text": "出主意的那个", "score": { "planner": 2, "truth": 1 } },
+      { "id": "q9b", "text": "撑场子的那个", "score": { "sunny": 2, "backup": 1 } },
+      { "id": "q9c", "text": "听着的那个", "score": { "hole": 2, "steady": 1 } }
+    ] },
+    { "id": "q10", "text": "朋友夸你，你更想听：", "options": [
+      { "id": "q10a", "text": "你这人真靠谱", "score": { "steady": 2, "backup": 1 } },
+      { "id": "q10b", "text": "跟你在一起真开心", "score": { "sunny": 2, "chaos": 1 } },
+      { "id": "q10c", "text": "你说话真准", "score": { "truth": 2, "planner": 1 } }
+    ] },
+    { "id": "q11", "text": "如果要和朋友一起做件事，你选：", "options": [
+      { "id": "q11a", "text": "开个小店", "score": { "planner": 2, "steady": 1 } },
+      { "id": "q11b", "text": "半夜去爬山", "score": { "chaos": 2, "sunny": 1 } },
+      { "id": "q11c", "text": "什么都不做，就在家躺着", "score": { "easy": 2, "hole": 1 } }
+    ] },
+    { "id": "q12", "text": "朋友做了对不起你的事，你：", "options": [
+      { "id": "q12a", "text": "说清楚，然后看他还值不值得", "score": { "truth": 2, "steady": 1 } },
+      { "id": "q12b", "text": "算了，但心里降一级", "score": { "easy": 2, "hole": 1 } },
+      { "id": "q12c", "text": "当场翻脸，过后还能一起吃饭", "score": { "chaos": 2, "sunny": 1 } }
+    ] },
+    { "id": "q13", "text": "你最需要的其实是：", "options": [
+      { "id": "q13a", "text": "一个不会走的人", "score": { "steady": 2, "backup": 1 } },
+      { "id": "q13b", "text": "一个能陪你疯的人", "score": { "chaos": 2, "sunny": 1 } },
+      { "id": "q13c", "text": "一个懂你沉默的人", "score": { "hole": 2, "easy": 1 } }
+    ] },
+    { "id": "q14", "text": "朋友出事，你第一句是：", "options": [
+      { "id": "q14a", "text": "你在哪，我过来", "score": { "backup": 2, "steady": 1 } },
+      { "id": "q14b", "text": "先说，别憋着", "score": { "hole": 2, "truth": 1 } },
+      { "id": "q14c", "text": "我早说过吧", "score": { "truth": 2, "planner": 1 } }
+    ] },
+    { "id": "q15", "text": "你觉得友情里最重要的是：", "options": [
+      { "id": "q15a", "text": "不用装", "score": { "easy": 2, "hole": 1 } },
+      { "id": "q15b", "text": "有事真上", "score": { "backup": 2, "steady": 1 } },
+      { "id": "q15c", "text": "一起开心", "score": { "sunny": 2, "chaos": 1 } }
+    ] }
+  ],
+  "results": [
+    { "id": "steady", "seal": "稳", "title": "定海神针", "tag": "你崩他不崩", "subtitle": "你先别慌，我们一件一件来", "summary": "你最需要的那种朋友，是能在你乱的时候保持不乱的人。", "traits": ["遇事第一句是现在什么情况", "不跟着你一起慌", "给的建议都能落地"], "strengths": ["情绪稳定，能托住人", "判断清楚，不乱许诺", "关键时刻最靠得住"], "matchingReason": "在「崩溃那天」「半夜电话」「朋友出事」这些题里，你都选了先稳住的那一边。", "easterEgg": "你问他怎么办，他先问你吃饭了没。", "shareText": "你先别慌，我们一件一件来。" },
+    { "id": "truth", "seal": "镜", "title": "说真话的镜子", "tag": "不哄你，但站你这边", "subtitle": "我可以陪你去，但我得先说你两句", "summary": "你要的不是安慰，是一个不会骗你的人。", "traits": ["会说这事你也有问题", "不附和你骂人，但会陪你骂完", "难听的话也当面说"], "strengths": ["诚实，不糊弄", "判断独立，不被情绪带跑", "是真的为你好"], "matchingReason": "在「朋友做蠢事」「想听什么夸奖」这些题里，你都选了说真话那一边。", "easterEgg": "他上次说我支持你，后面跟了四十分钟的分析。", "shareText": "我不哄你，但我不会走。" },
+    { "id": "sunny", "seal": "阳", "title": "自带电量", "tag": "一出现就热闹", "subtitle": "走，别想了，先出门", "summary": "你需要一个能把你从床上拎起来的人，而不是陪你一起躺的人。", "traits": ["随时都有局", "能在电梯里跟陌生人聊起来", "情绪好得像不用充电"], "strengths": ["感染力强，能带动人", "乐观，能换个角度看事", "不怕生，替你挡社交"], "matchingReason": "在「聚会」「朋友多吗」「一起做件事」这些题里，你都选了热闹的那一边。", "easterEgg": "你本来只想待在家，最后被拉去吃了两顿。", "shareText": "走，别想了，先出门。" },
+    { "id": "hole", "seal": "洞", "title": "树洞", "tag": "只听，不评价", "subtitle": "你说，我不打断，也不急着给方案", "summary": "你需要的不是建议，是一个安全的、不会外传的地方。", "traits": ["听你讲三遍同一件事也不烦", "不追问，等你自己说", "守得住秘密"], "strengths": ["共情强，能接住情绪", "嘴严，从不外传", "耐心，不催你"], "matchingReason": "在「崩溃那天」「半夜电话」「最需要什么」这些题里，你都选了有人听着的那一边。", "easterEgg": "他听你说了两个小时，最后只问了一句现在好点了吗。", "shareText": "你说，我不打断。" },
+    { "id": "chaos", "seal": "疯", "title": "一起犯傻", "tag": "陪你干蠢事", "subtitle": "正常的事我们不做", "summary": "你需要一个不会问为什么的人，你说走他就走。", "traits": ["凌晨三点说去看日出，他真的起床", "出主意比你还疯", "事后一起被骂"], "strengths": ["有趣，生活不无聊", "不怕丢脸，敢试", "回忆制造机"], "matchingReason": "在「半夜」「一起做件事」这些题里，你都选了更疯的那一边。", "easterEgg": "你们干过最疯的事，至今不敢跟家里说。", "shareText": "正常的事，我们不做。" },
+    { "id": "planner", "seal": "谋", "title": "军师", "tag": "什么都替你想好了", "subtitle": "你别管了，我来安排", "summary": "你需要一个把混乱整理成清单的人。", "traits": ["出门前发你一份行程表", "连备用方案都准备了", "做决定比你还快"], "strengths": ["条理清楚，效率高", "考虑周全，很少出岔子", "可靠，交给他就放心"], "matchingReason": "在「出事」「一起做事」「朋友多吗」这些题里，你都选了有人安排的那一边。", "easterEgg": "你们出去玩，他只让你负责带你自己。", "shareText": "你别管了，我来安排。" },
+    { "id": "easy", "seal": "淡", "title": "免维护朋友", "tag": "半年不联系也不尴尬", "subtitle": "我们不用天天聊，但一开口就是从前", "summary": "你最珍惜的关系，是不需要维护也不会掉线的那种。", "traits": ["不点赞不评论但都记得", "见面不需要寒暄，直接进正题", "不追问你的隐私"], "strengths": ["零压力，不消耗", "尊重边界，不越界", "关系耐久，经得起时间"], "matchingReason": "在「多久联系」「最怕朋友什么」「友情里最重要」这些题里，你都选了不用刻意的那一边。", "easterEgg": "你们上次聊天是去年，这次是从我分手了开始的。", "shareText": "我们不用天天聊，但一开口就是从前。" },
+    { "id": "backup", "seal": "撑", "title": "有事真上", "tag": "平时不在，出事第一个到", "subtitle": "别废话，地址发我", "summary": "你衡量友情的标准很简单：真出事的时候，谁在。", "traits": ["凌晨也接电话", "不问原因，先问在哪", "帮完忙不提这事"], "strengths": ["靠得住，行动派", "不怕麻烦，敢担事", "关键时刻顶得上"], "matchingReason": "在「搬家」「出事」「朋友最不能少」这些题里，你都选了真上那一边。", "easterEgg": "他帮完你，走的时候只说了一句下次注意。", "shareText": "别废话，地址发我。" }
+  ]
+}

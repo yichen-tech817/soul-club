@@ -1,0 +1,127 @@
+{
+  "id": "xiuxian",
+  "version": 1,
+  "title": "修仙人生剧本",
+  "category": "fantasy",
+  "theme": "ink",
+  "cover": "仙",
+  "description": "灵根、功法、道侣、结局——你这辈子是哪本修仙文。",
+  "duration": "3 分钟",
+  "scoring": { "type": "weights" },
+  "questions": [
+    { "id": "q1", "text": "刚入宗门，执事让你挑一份差事，你选：", "options": [
+      { "id": "q1a", "text": "守剑冢，每天对着那些断剑练", "score": { "jianxiu": 2, "tixiu": 1 } },
+      { "id": "q1b", "text": "守丹房，看火候，记时辰", "score": { "danxiu": 2, "yixiu": 1 } },
+      { "id": "q1c", "text": "管阵法图，负责抄录和修补", "score": { "zhenxiu": 2, "qixiu": 1 } }
+    ] },
+    { "id": "q2", "text": "第一笔月例发下来，你怎么花：", "options": [
+      { "id": "q2a", "text": "全换成淬体的药浴，一次泡个够", "score": { "tixiu": 2, "jianxiu": 1 } },
+      { "id": "q2b", "text": "买一沓空符纸，先囤着", "score": { "fuxiu": 2, "zhenxiu": 1 } },
+      { "id": "q2c", "text": "买一套刻刀和几块好材料", "score": { "qixiu": 2, "danxiu": 1 } }
+    ] },
+    { "id": "q3", "text": "你被同门冤枉，宗门却要你认错：", "options": [
+      { "id": "q3a", "text": "认，但记住是谁推的我", "score": { "moxiu": 2, "sanxiu": 1 } },
+      { "id": "q3b", "text": "认，抄经三月，这事就过了", "score": { "foxiu": 2, "yixiu": 1 } },
+      { "id": "q3c", "text": "不认，走宗门规矩，一条条辩", "score": { "ruxiu": 2, "zhenxiu": 1 } }
+    ] },
+    { "id": "q4", "text": "你的洞府最想建在哪：", "options": [
+      { "id": "q4a", "text": "药圃边上，方便照看", "score": { "yixiu": 2, "danxiu": 1 } },
+      { "id": "q4b", "text": "瀑布旁边，水声好听", "score": { "yuexiu": 2, "foxiu": 1 } },
+      { "id": "q4c", "text": "不在宗门里，找一座没人管的野山", "score": { "sanxiu": 2, "moxiu": 1 } }
+    ] },
+    { "id": "q5", "text": "修行卡在一个境界，三年没有寸进，你：", "options": [
+      { "id": "q5a", "text": "闭关，守着炉子慢慢熬", "score": { "danxiu": 2, "yixiu": 1 } },
+      { "id": "q5b", "text": "把自己的功法路径重新推演一遍", "score": { "zhenxiu": 2, "ruxiu": 1 } },
+      { "id": "q5c", "text": "下山，用最笨的办法把身体练到极限", "score": { "tixiu": 2, "jianxiu": 1 } }
+    ] },
+    { "id": "q6", "text": "你得到一张威力极大的残符，材料只够画一次：", "options": [
+      { "id": "q6a", "text": "现在就画，用完再说", "score": { "fuxiu": 2, "moxiu": 1 } },
+      { "id": "q6b", "text": "先研究它的结构，试着复刻", "score": { "qixiu": 2, "zhenxiu": 1 } },
+      { "id": "q6c", "text": "找一条能稳定供能的路子，不管正不正", "score": { "moxiu": 2, "fuxiu": 1 } }
+    ] },
+    { "id": "q7", "text": "山下大旱，凡人求到山门，你：", "options": [
+      { "id": "q7a", "text": "下山施粥，能做多少做多少", "score": { "foxiu": 2, "ruxiu": 1 } },
+      { "id": "q7b", "text": "上书宗门，请以宗门名义赈济", "score": { "ruxiu": 2, "foxiu": 1 } },
+      { "id": "q7c", "text": "背药箱下去，先治疫病", "score": { "yixiu": 2, "danxiu": 1 } }
+    ] },
+    { "id": "q8", "text": "宗门大比，你被排到压轴那场：", "options": [
+      { "id": "q8a", "text": "上台先弹一曲，把场子压住", "score": { "yuexiu": 2, "yixiu": 1 } },
+      { "id": "q8b", "text": "不比了，我本来也没报名", "score": { "sanxiu": 2, "foxiu": 1 } },
+      { "id": "q8c", "text": "上去一剑，不多话", "score": { "jianxiu": 2, "tixiu": 1 } }
+    ] },
+    { "id": "q9", "text": "秘境里，队友被机关困住，你：", "options": [
+      { "id": "q9a", "text": "先看机关的规律，找生门", "score": { "zhenxiu": 2, "qixiu": 1 } },
+      { "id": "q9b", "text": "直接上手掰，掰不开就撞", "score": { "tixiu": 2, "jianxiu": 1 } },
+      { "id": "q9c", "text": "甩一张符过去，赌它管用", "score": { "fuxiu": 2, "moxiu": 1 } }
+    ] },
+    { "id": "q10", "text": "你的本命法宝被魔气侵了，你：", "options": [
+      { "id": "q10a", "text": "拆开重炼，一点点把魔气逼出来", "score": { "qixiu": 2, "fuxiu": 1 } },
+      { "id": "q10b", "text": "索性养着它，让它更凶一点", "score": { "moxiu": 2, "tixiu": 1 } },
+      { "id": "q10c", "text": "封起来，日日诵经化解", "score": { "foxiu": 2, "ruxiu": 1 } }
+    ] },
+    { "id": "q11", "text": "长老要你收一个天赋极差、心性极好的徒弟：", "options": [
+      { "id": "q11a", "text": "收，先教他做人做事的规矩", "score": { "ruxiu": 2, "foxiu": 1 } },
+      { "id": "q11b", "text": "收，慢慢调理他的根基", "score": { "yixiu": 2, "danxiu": 1 } },
+      { "id": "q11c", "text": "收，教他一门他学得会的乐器", "score": { "yuexiu": 2, "sanxiu": 1 } }
+    ] },
+    { "id": "q12", "text": "有人出高价买你的功法，你：", "options": [
+      { "id": "q12a", "text": "卖，反正我早就想换个地方", "score": { "sanxiu": 2, "moxiu": 1 } },
+      { "id": "q12b", "text": "不卖，但可以跟他打一场", "score": { "jianxiu": 2, "tixiu": 1 } },
+      { "id": "q12c", "text": "不卖，用丹药跟他换材料", "score": { "danxiu": 2, "yixiu": 1 } }
+    ] },
+    { "id": "q13", "text": "同门笑你「只会用笨办法」，你：", "options": [
+      { "id": "q13a", "text": "笨办法管用就行", "score": { "tixiu": 2, "sanxiu": 1 } },
+      { "id": "q13b", "text": "我一次能甩十张符，你行吗", "score": { "fuxiu": 2, "jianxiu": 1 } },
+      { "id": "q13c", "text": "你手上那把法器，还是我做的", "score": { "qixiu": 2, "danxiu": 1 } }
+    ] },
+    { "id": "q14", "text": "师父入魔了，就站在你面前：", "options": [
+      { "id": "q14a", "text": "跟他走，我认的是人不是道", "score": { "moxiu": 2, "sanxiu": 1 } },
+      { "id": "q14b", "text": "跪下，把那一部经念完", "score": { "foxiu": 2, "yixiu": 1 } },
+      { "id": "q14c", "text": "拔剑，按门规清理门户", "score": { "ruxiu": 2, "jianxiu": 1 } }
+    ] },
+    { "id": "q15", "text": "寿元只剩十年，你：", "options": [
+      { "id": "q15a", "text": "把剩下的时间都用来救人", "score": { "yixiu": 2, "foxiu": 1 } },
+      { "id": "q15b", "text": "找个安静地方，把想写的曲子写完", "score": { "yuexiu": 2, "ruxiu": 1 } },
+      { "id": "q15c", "text": "走，去看看没看过的山河", "score": { "sanxiu": 2, "jianxiu": 1 } }
+    ] },
+    { "id": "q16", "text": "渡劫失败，跌了一个大境界，你：", "options": [
+      { "id": "q16a", "text": "从头再练那三千剑", "score": { "jianxiu": 2, "tixiu": 1 } },
+      { "id": "q16b", "text": "回到炉边，重新配一炉丹", "score": { "danxiu": 2, "yixiu": 1 } },
+      { "id": "q16c", "text": "把整座山的灵脉走势重算一遍", "score": { "zhenxiu": 2, "qixiu": 1 } }
+    ] },
+    { "id": "q17", "text": "有人当众折了你的剑：", "options": [
+      { "id": "q17a", "text": "剑断了人还在，我再去打一把", "score": { "jianxiu": 2, "qixiu": 1 } },
+      { "id": "q17b", "text": "我本来就不需要剑", "score": { "tixiu": 2, "foxiu": 1 } },
+      { "id": "q17c", "text": "那我就用他的方式还回去", "score": { "moxiu": 2, "fuxiu": 1 } }
+    ] },
+    { "id": "q18", "text": "你花了三十年做成的东西，被人一夜毁了：", "options": [
+      { "id": "q18a", "text": "再做一炉，这次会更慢", "score": { "danxiu": 2, "qixiu": 1 } },
+      { "id": "q18b", "text": "我早留了后手，阵眼不在那里", "score": { "zhenxiu": 2, "fuxiu": 1 } },
+      { "id": "q18c", "text": "随它去，本来也是空的", "score": { "foxiu": 2, "sanxiu": 1 } }
+    ] },
+    { "id": "q19", "text": "宗门要你写一部功法留给后人：", "options": [
+      { "id": "q19a", "text": "写最实用的，谁都能照着用", "score": { "fuxiu": 2, "qixiu": 1 } },
+      { "id": "q19b", "text": "写一本讲材料和火候的册子", "score": { "qixiu": 2, "danxiu": 1 } },
+      { "id": "q19c", "text": "写一部讲为什么要修、该怎么修的书", "score": { "ruxiu": 2, "zhenxiu": 1 } }
+    ] },
+    { "id": "q20", "text": "飞升的名额只有一个，你：", "options": [
+      { "id": "q20a", "text": "让给更需要活命的那个人", "score": { "yixiu": 2, "foxiu": 1 } },
+      { "id": "q20b", "text": "在山顶弹完最后一曲，谁爱走谁走", "score": { "yuexiu": 2, "sanxiu": 1 } },
+      { "id": "q20c", "text": "我不飞升，我还没玩够", "score": { "sanxiu": 2, "yuexiu": 1 } }
+    ] }
+  ],
+  "results": [
+    { "id": "jianxiu", "seal": "剑", "title": "剑修", "tag": "一剑破万法", "subtitle": "灵根：金｜道途：剑｜结局：一个人站在剑冢上", "summary": "你信一件事：把一样东西练到极致，胜过会一百样。", "traits": ["直，不喜欢绕", "认准了就不改", "输也要站着输"], "strengths": ["决断快，不给自己留退路", "出手的准头极狠", "在绝境里反而更稳"], "matchingReason": "在「守剑冢」「大比压轴」「有人折了你的剑」这几题里，你都选了把话写在剑上。", "easterEgg": "你的剑穗换过七次，剑一次没换。", "shareText": "我这一生，只练一剑。" },
+    { "id": "danxiu", "seal": "丹", "title": "丹修", "tag": "慢火出真东西", "subtitle": "灵根：木｜道途：丹｜结局：炉火三十年不灭", "summary": "你相信时间能换来别人拿不走的东西。", "traits": ["耐得住，不怕等", "对火候和时间敏感", "慢，但不拖"], "strengths": ["长期专注，能守一件事很久", "把复杂流程做到稳", "关键时候能救命"], "matchingReason": "在「月例怎么花」「瓶颈三年」「再做一炉」这几题里，你都选了守着炉子。", "easterEgg": "你身上总有一股淡药味，自己闻不到。", "shareText": "急不得，火候差一点就是废丹。" },
+    { "id": "zhenxiu", "seal": "阵", "title": "阵修", "tag": "先算，再赢", "subtitle": "灵根：水｜道途：阵｜结局：整座山都是你的棋盘", "summary": "你不喜欢正面硬碰，你更喜欢让局面自己倒向你。", "traits": ["想得远，习惯算后手", "耐心极好", "不爱解释，懒得争"], "strengths": ["布局，能提前把路铺好", "调度资源，用最少的力办最大的事", "以弱胜强"], "matchingReason": "在「管阵法图」「秘境找生门」「东西被毁」这几题里，你都先看的是全局。", "easterEgg": "你院子里那几块石头，位置都是有讲究的。", "shareText": "你走进来的时候，就已经输了。" },
+    { "id": "tixiu", "seal": "体", "title": "体修", "tag": "肉身就是法宝", "subtitle": "灵根：土｜道途：体｜结局：站着，谁也没能让你跪下", "summary": "你信最笨的办法，因为它从来不骗人。", "traits": ["能扛，不喊疼", "不废话，直接做", "认死理"], "strengths": ["抗压，越打越硬", "耐力惊人", "不靠外物也能打"], "matchingReason": "在「月例换药浴」「瓶颈下山练身」「被笑只会笨办法」这几题里，你都选了最实的那条。", "easterEgg": "你搬山那件事，同门讲了三十年。", "shareText": "我没法宝，我就是法宝。" },
+    { "id": "fuxiu", "seal": "符", "title": "符修", "tag": "一次性的爆发", "subtitle": "灵根：火｜道途：符｜结局：最后一张符，留给最要紧的那次", "summary": "你擅长在最短的时间里，把力气用在对的地方。", "traits": ["反应快，手也快", "灵巧，善用巧劲", "有一点赌性"], "strengths": ["临场爆发，越急越有办法", "速成，短时间能撑住场面", "以小博大"], "matchingReason": "在「囤符纸」「残符只够画一次」「队友被机关困住」这几题里，你都选了当场就动手。", "easterEgg": "你袖子里的符，比你的钱多。", "shareText": "我只管这一下，但这一下够了。" },
+    { "id": "qixiu", "seal": "器", "title": "器修", "tag": "自己造的才靠得住", "subtitle": "灵根：金｜道途：器｜结局：留下的东西，比你活得久", "summary": "你对「亲手做出来」这件事，有近乎固执的执念。", "traits": ["手稳，心细", "耐心，能磨", "挑剔，看不上将就的东西"], "strengths": ["造物，从零做出成品", "改良，把旧东西救回来", "把东西做得能用一百年"], "matchingReason": "在「买刻刀」「法宝被魔气侵」「写一部功法」这几题里，你都选了动手做。", "easterEgg": "你送人的东西，都偷偷刻了自己的记号。", "shareText": "别人的法宝会坏，我做的不会。" },
+    { "id": "moxiu", "seal": "魔", "title": "魔修", "tag": "我要的我自己拿", "subtitle": "灵根：暗｜道途：魔｜结局：一路走到黑，但没人拦得住", "summary": "你对「规矩说不行」这件事，没那么服气。", "traits": ["狠，下手不留情", "直接，不爱绕", "不在意别人怎么评价"], "strengths": ["破局，敢走没人走的路", "速度，比别人快一步", "肯付代价，也付得起"], "matchingReason": "在「被冤枉」「残符供能」「师父入魔」这几题里，你都选了不管规矩的那条路。", "easterEgg": "你入魔那年，其实只是想赢一次。", "shareText": "正道的路太慢了，我等不了。" },
+    { "id": "foxiu", "seal": "佛", "title": "佛修", "tag": "放下也是一种赢", "subtitle": "灵根：空｜道途：佛｜结局：渡了别人，最后渡自己", "summary": "你不是不争，你是知道争到最后还剩下什么。", "traits": ["能忍，忍得下也放得下", "心软，见不得人受苦", "看得开，不太执着"], "strengths": ["稳定，是乱局里的那口气", "化解，能把仇恨降下来", "让人放下"], "matchingReason": "在「认错抄经」「法宝染魔气」「三十年一夜被毁」这几题里，你都选了松手。", "easterEgg": "你念经念到一半，会想起山下的糖糕。", "shareText": "我放下的，比拿到的多。" },
+    { "id": "ruxiu", "seal": "儒", "title": "儒修", "tag": "先立规矩再谈修行", "subtitle": "灵根：文｜道途：儒｜结局：一部门规，用了三百年", "summary": "你相信秩序能救很多人，包括你自己。", "traits": ["有原则，底线清楚", "讲道理，不靠嗓门", "责任感重，扛得住骂名"], "strengths": ["统筹，把散的拢成一套规矩", "教化，能让人变好", "把混乱变成制度"], "matchingReason": "在「被冤枉讲规矩」「大旱上书」「收资质差的徒弟」这几题里，你都选了按规矩来。", "easterEgg": "你写的门规第一条是「不许欺瞒同门」。", "shareText": "规矩不是绑人的，是护人的。" },
+    { "id": "yixiu", "seal": "医", "title": "医修", "tag": "只要还有一口气", "subtitle": "灵根：木｜道途：医｜结局：你救过的人，替你走完了路", "summary": "你见不得有人在眼前撑不住。", "traits": ["心软，狠不下心", "手稳，越急越稳", "不太会拒绝"], "strengths": ["救急，能在崩之前把人拉回来", "续命，把不可能拖成可能", "在乱局里保持清醒"], "matchingReason": "在「洞府建在药圃边」「山下大旱」「寿元只剩十年」这几题里，你都选了去治人。", "easterEgg": "你的药箱里，永远多备一份给自己。", "shareText": "先别死，我还有办法。" },
+    { "id": "yuexiu", "seal": "乐", "title": "乐修", "tag": "一曲动人心", "subtitle": "灵根：水｜道途：乐｜结局：山空了，曲子还在", "summary": "你的力量不在于打，在于让别人的心跟着动。", "traits": ["敏感，情绪接收器", "浪漫，喜欢没用但美的东西", "情绪浓度高"], "strengths": ["感染，一首曲子能改一场局", "安抚，能让人安静下来", "把话说到人心里"], "matchingReason": "在「洞府建在瀑布边」「大比先弹一曲」「寿元将尽写曲」这几题里，你都选了用声音解决。", "easterEgg": "你弹错一个音，只有你自己知道。", "shareText": "我不用剑，我弹一曲就够了。" },
+    { "id": "sanxiu", "seal": "散", "title": "散修", "tag": "无门无派无人管", "subtitle": "灵根：杂｜道途：散｜结局：地图上没标的地方，你都去过", "summary": "你受不了别人替你安排路，哪怕那条路更稳。", "traits": ["自由，讨厌被管", "适应力强，到哪都能活", "不喜欢欠人情"], "strengths": ["野外生存，一个人也能走", "见得多，什么路数都懂一点", "不被任何身份绑住"], "matchingReason": "在「洞府建在野山」「大比不报名」「名额只有一个」这几题里，你都选了走开。", "easterEgg": "你没有师门，但你认识半个修真界的人。", "shareText": "我的道，不在任何一本功法里。" }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "vibe",
+  "version": 1,
+  "title": "专属氛围感人格",
+  "category": "abstract",
+  "theme": "pastel",
+  "cover": "氛",
+  "description": "你身上那种说不清的味道，到底是什么？",
+  "duration": "3 分钟",
+  "scoring": { "type": "weights" },
+  "questions": [
+    { "id": "q1", "text": "下雨天你最想：", "options": [
+      { "id": "q1a", "text": "开窗，听雨打在空调外机上", "score": { "rain": 2, "pine": 1 } },
+      { "id": "q1b", "text": "翻一本旧书，纸有点潮的那种", "score": { "oldbook": 2, "wood": 1 } },
+      { "id": "q1c", "text": "去楼下便利店坐着，看外面的人跑", "score": { "store": 2, "subway": 1 } }
+    ] },
+    { "id": "q2", "text": "你房间里最不能少的是：", "options": [
+      { "id": "q2a", "text": "一扇能开很大的窗", "score": { "seasalt": 2, "rain": 1 } },
+      { "id": "q2b", "text": "一盏暖光的灯", "score": { "wood": 2, "candle": 1 } },
+      { "id": "q2c", "text": "冰箱里永远有气泡水", "score": { "citrus": 2, "store": 1 } }
+    ] },
+    { "id": "q3", "text": "你更喜欢的约会方式是：", "options": [
+      { "id": "q3a", "text": "去人很少的展，走累了坐着不说话", "score": { "candle": 2, "oldbook": 1 } },
+      { "id": "q3b", "text": "看一场老电影，散场后走一段路", "score": { "cinema": 2, "rain": 1 } },
+      { "id": "q3c", "text": "坐地铁到终点站，再坐回来", "score": { "subway": 2, "seasalt": 1 } }
+    ] },
+    { "id": "q4", "text": "你身上最常被说到的味道是：", "options": [
+      { "id": "q4a", "text": "有点像洗衣液，干净得有点冷", "score": { "pine": 2, "seasalt": 1 } },
+      { "id": "q4b", "text": "说不上来，但下雨天特别明显", "score": { "rain": 2, "wood": 1 } },
+      { "id": "q4c", "text": "像旧纸和樟脑，闻着安心", "score": { "oldbook": 2, "candle": 1 } }
+    ] },
+    { "id": "q5", "text": "凌晨两点，你在：", "options": [
+      { "id": "q5a", "text": "便利店，买一瓶水站一会儿", "score": { "store": 2, "subway": 1 } },
+      { "id": "q5b", "text": "阳台上吹风，脑子很空", "score": { "seasalt": 2, "pine": 1 } },
+      { "id": "q5c", "text": "厨房，煮点东西，听水开的声音", "score": { "wood": 2, "oldbook": 1 } }
+    ] },
+    { "id": "q6", "text": "你随手拍的照片，多半是：", "options": [
+      { "id": "q6a", "text": "汽水、光斑、朋友大笑的瞬间", "score": { "citrus": 2, "store": 1 } },
+      { "id": "q6b", "text": "空房间、一根蜡烛、半开的门", "score": { "candle": 2, "cinema": 1 } },
+      { "id": "q6c", "text": "电影院散场后的空座位", "score": { "cinema": 2, "rain": 1 } }
+    ] },
+    { "id": "q7", "text": "通勤路上你戴着耳机听：", "options": [
+      { "id": "q7a", "text": "什么也没放，就听车厢的声音", "score": { "subway": 2, "store": 1 } },
+      { "id": "q7b", "text": "纯音乐，越冷越好", "score": { "pine": 2, "candle": 1 } },
+      { "id": "q7c", "text": "老歌，跟着情绪走", "score": { "rain": 2, "cinema": 1 } }
+    ] },
+    { "id": "q8", "text": "你买衣服最看重：", "options": [
+      { "id": "q8a", "text": "材质和年份感，最好是旧的", "score": { "oldbook": 2, "wood": 1 } },
+      { "id": "q8b", "text": "好穿、耐脏、不用想搭配", "score": { "store": 2, "subway": 1 } },
+      { "id": "q8c", "text": "轻，风一吹能动", "score": { "seasalt": 2, "citrus": 1 } }
+    ] },
+    { "id": "q9", "text": "你更愿意待一下午的地方：", "options": [
+      { "id": "q9a", "text": "朋友家的沙发，有人做饭", "score": { "wood": 2, "oldbook": 1 } },
+      { "id": "q9b", "text": "露天的咖啡座，有太阳", "score": { "citrus": 2, "seasalt": 1 } },
+      { "id": "q9c", "text": "寺庙、教堂，或者任何安静的大房间", "score": { "candle": 2, "pine": 1 } }
+    ] },
+    { "id": "q10", "text": "你最喜欢的一天是：", "options": [
+      { "id": "q10a", "text": "下过雨，看完电影出来天刚黑", "score": { "cinema": 2, "rain": 1 } },
+      { "id": "q10b", "text": "什么都没干，但走了很多路", "score": { "subway": 2, "store": 1 } },
+      { "id": "q10c", "text": "早起上山，风很大，人很少", "score": { "pine": 2, "seasalt": 1 } }
+    ] },
+    { "id": "q11", "text": "别人形容你，最贴切的是：", "options": [
+      { "id": "q11a", "text": "有点距离感，但不冷", "score": { "rain": 2, "pine": 1 } },
+      { "id": "q11b", "text": "慢，稳，像上个年代的人", "score": { "oldbook": 2, "wood": 1 } },
+      { "id": "q11c", "text": "待着很舒服，但说不上哪里好", "score": { "wood": 2, "candle": 1 } }
+    ] },
+    { "id": "q12", "text": "你手机壁纸通常是：", "options": [
+      { "id": "q12a", "text": "便利店的灯，或者街边的招牌", "score": { "store": 2, "subway": 1 } },
+      { "id": "q12b", "text": "海，或者一大片没有人的天", "score": { "seasalt": 2, "rain": 1 } },
+      { "id": "q12c", "text": "亮的颜色，看了心情好", "score": { "citrus": 2, "cinema": 1 } }
+    ] },
+    { "id": "q13", "text": "你更容易被什么打动：", "options": [
+      { "id": "q13a", "text": "一个人认真做一件没人看的事", "score": { "candle": 2, "oldbook": 1 } },
+      { "id": "q13b", "text": "一句很普通的告别台词", "score": { "cinema": 2, "rain": 1 } },
+      { "id": "q13c", "text": "末班车上靠着睡着的人", "score": { "subway": 2, "store": 1 } }
+    ] },
+    { "id": "q14", "text": "你最喜欢的季节感是：", "options": [
+      { "id": "q14a", "text": "梅雨，潮，闷，但是安静", "score": { "rain": 2, "store": 1 } },
+      { "id": "q14b", "text": "深秋，风一吹就得穿外套", "score": { "pine": 2, "seasalt": 1 } },
+      { "id": "q14c", "text": "冬天下午四点，光斜进来", "score": { "oldbook": 2, "wood": 1 } }
+    ] },
+    { "id": "q15", "text": "如果有一种氛围属于你，它是：", "options": [
+      { "id": "q15a", "text": "白炽灯下的安全感，不算浪漫但很实在", "score": { "store": 2, "subway": 1 } },
+      { "id": "q15b", "text": "海风，什么都留不住的那种", "score": { "seasalt": 2, "pine": 1 } },
+      { "id": "q15c", "text": "旧木头，越用越亮", "score": { "wood": 2, "oldbook": 1 } }
+    ] }
+  ],
+  "results": [
+    { "id": "rain", "seal": "雨", "title": "雨后柏油路", "tag": "潮的，安静的", "subtitle": "雨停之后那十分钟，是我的", "summary": "你身上有种刚洗完的清醒感，靠近会发现下面还潮着。", "traits": ["喜欢雨声胜过晴天", "情绪不声张，但持续很久", "在潮湿的空气里反而放松"], "strengths": ["安静但不空", "共情不逼人", "能陪人待在低谷里"], "matchingReason": "「开窗听雨」「说不上来的味道下雨天最明显」「梅雨安静」——你选的都是有湿度的那种氛围。", "easterEgg": "你手机里存着一段下雨的录音，存了三年。", "shareText": "我不太晴朗，但我很干净。" },
+    { "id": "oldbook", "seal": "纸", "title": "旧书页", "tag": "有年份感", "subtitle": "我慢，但我记得久", "summary": "你有种旧物的温度，不新，但耐看。", "traits": ["对旧东西有执念", "说话慢，想得久", "不喜欢太快的关系"], "strengths": ["稳重", "有分寸", "值得长期相处"], "matchingReason": "「翻一本有点潮的旧书」「材质和年份感」「冬天下午四点的光」——你偏爱有时间痕迹的东西。", "easterEgg": "你留着的票根，比照片多。", "shareText": "我身上有旧纸的味道，闻久了会上瘾。" },
+    { "id": "store", "seal": "灯", "title": "便利店灯", "tag": "白炽灯下的安全感", "subtitle": "不算浪漫，但永远开着", "summary": "你要的不是浪漫，是那种还亮着的确定。", "traits": ["深夜活动半径很小", "喜欢有人的背景音", "对便利和稳定有执念"], "strengths": ["可靠", "情绪稳定", "能自己照顾自己"], "matchingReason": "「去便利店坐着看外面的人跑」「凌晨两点买一瓶水」「好穿耐脏不用搭配」——你要的是随时能用的那种安心。", "easterEgg": "你和便利店店员说过的话，比和某些朋友多。", "shareText": "我不需要烟火，我需要一盏一直亮的灯。" },
+    { "id": "seasalt", "seal": "盐", "title": "海盐海风", "tag": "干净的，留不住的", "subtitle": "我可以靠近，但别想抓住", "summary": "你身上有一种通透的疏离，很轻，也很自由。", "traits": ["不喜欢被定义", "对束缚敏感", "喜欢开阔的空间"], "strengths": ["想得开", "不纠缠", "让人放松"], "matchingReason": "「一扇能开很大的窗」「坐地铁到终点站再回来」「海或者一大片没有人的天」——你要的是能呼吸的空间。", "easterEgg": "你说走就走，行李从来不超过一个包。", "shareText": "我很好相处，但你别想留住我。" },
+    { "id": "wood", "seal": "木", "title": "旧木质调", "tag": "待着舒服，说不上哪好", "subtitle": "我不香，但我让人安心", "summary": "你不是第一眼惊艳的那种，你是待久了离不开的那种。", "traits": ["话不多但句句在点上", "重视日常胜过仪式", "越熟越有味道"], "strengths": ["稳定踏实", "会照顾人", "给人安全感"], "matchingReason": "「一盏暖光的灯」「厨房煮东西听水开」「朋友家沙发有人做饭」——你偏爱的都是有人味的场景。", "easterEgg": "你家的椅子，别人坐下就不想起来。", "shareText": "我不惊艳，但我耐待。" },
+    { "id": "citrus", "seal": "汽", "title": "柑橘汽水", "tag": "明亮的，短暂的", "subtitle": "我很快乐，但别指望我一直在", "summary": "你身上有种一开盖就冒泡的劲，来得快，散得也快。", "traits": ["情绪外放", "喜欢明亮的东西", "不耐闷，需要新鲜感"], "strengths": ["感染力强", "容易开心", "行动快"], "matchingReason": "「冰箱里永远有气泡水」「露天的咖啡座有太阳」「亮的颜色看了心情好」——你要的是那种一下就上头的感觉。", "easterEgg": "你的快乐和你的待机时间一样，都不长。", "shareText": "我是那种打开就要马上喝掉的气。" },
+    { "id": "candle", "seal": "烛", "title": "教堂蜡烛", "tag": "安静的，有距离的", "subtitle": "别靠太近，我在发光也在烧", "summary": "你有种不自觉的庄重感，让人不敢随便开玩笑。", "traits": ["需要一个完全安静的空间", "对轻浮的场合耐受度低", "看起来温和，其实很有边界"], "strengths": ["专注", "有精神内核", "守得住寂寞"], "matchingReason": "「去人很少的展」「寺庙教堂那种安静的大房间」「一个人认真做没人看的事」——你总往安静里走。", "easterEgg": "你说过最狠的话，是用很平静的语气说的。", "shareText": "我不热，但我一直亮着。" },
+    { "id": "cinema", "seal": "影", "title": "散场电影院", "tag": "散场后的那十分钟", "subtitle": "故事结束了，我还坐在那儿", "summary": "你容易沉进去，也容易在结束之后缓不过来。", "traits": ["代入感强", "喜欢有结尾的故事", "在热闹散场时最失落"], "strengths": ["共情深", "有审美", "记得住细节"], "matchingReason": "「看一场老电影散场后走一段路」「散场后的空座位」「一句很普通的告别台词」——你总在散场之后还留着。", "easterEgg": "你哭得最厉害的一次，是因为一段配乐。", "shareText": "灯亮了，我还没从那个故事里出来。" },
+    { "id": "subway", "seal": "铁", "title": "深夜地铁", "tag": "疲惫但还在往前", "subtitle": "末班车上的人都懂", "summary": "你不浪漫，你只是很能忍，而且忍得体面。", "traits": ["习惯了疲惫", "不轻易抱怨", "对都市的孤独很熟悉"], "strengths": ["扛得住", "务实", "不给人添麻烦"], "matchingReason": "「坐地铁到终点站再回来」「通勤什么都不放就听车厢声音」「什么都没干但走了很多路」——你和城市的关系是沉默的。", "easterEgg": "你在末班车上想通的事，第二天全忘了。", "shareText": "末班车上的人，都不需要被安慰。" },
+    { "id": "pine", "seal": "松", "title": "松针冷雾", "tag": "冷，但清醒", "subtitle": "我喜欢那种风一吹就清醒的地方", "summary": "你用距离保护自己，也用距离看清事情。", "traits": ["喜欢冷和空", "不喜欢黏腻的关系", "需要独处来维持清醒"], "strengths": ["判断清醒", "不情绪化", "耐得住孤独"], "matchingReason": "「纯音乐越冷越好」「早起上山风很大人很少」「深秋风一吹得穿外套」——你偏爱的都是清冽的东西。", "easterEgg": "你心情不好的时候，会去有风的地方站着。", "shareText": "我不需要被暖，我需要被吹醒。" }
+  ]
+}

@@ -1,0 +1,6 @@
+﻿# 只提交站点本体，不提交本地验收产物
+qa/
+*.zip
+*.log
+.DS_Store
+Thumbs.db

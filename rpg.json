@@ -1,0 +1,98 @@
+{
+  "id": "rpg",
+  "version": 1,
+  "title": "RPG 世界职业测试",
+  "category": "fantasy",
+  "theme": "mystic",
+  "cover": "职",
+  "description": "如果人生是一场 RPG，你出生在哪个职业。",
+  "duration": "3 分钟",
+  "scoring": { "type": "weights" },
+  "questions": [
+    { "id": "q1", "text": "第一次进入一个全新的世界，你先做的是：", "options": [
+      { "id": "q1a", "text": "摸清地图和规矩，把安全区走一遍", "score": { "ranger": 2, "bard": 1 } },
+      { "id": "q1b", "text": "找人搭话，把这里的传闻听完", "score": { "bard": 2, "priest": 1 } },
+      { "id": "q1c", "text": "挨个试那些看不懂的东西，看会炸出什么", "score": { "alchemist": 2, "mage": 1 } }
+    ] },
+    { "id": "q2", "text": "组队下副本，你最自然的位置是：", "options": [
+      { "id": "q2a", "text": "站在最前面，先挨第一下", "score": { "warrior": 2, "priest": 1 } },
+      { "id": "q2b", "text": "站在最后面，等一个能翻盘的时机", "score": { "mage": 2, "alchemist": 1 } },
+      { "id": "q2c", "text": "不站固定位置，哪缺人去哪", "score": { "summoner": 2, "ranger": 1 } }
+    ] },
+    { "id": "q3", "text": "遇到一扇打不开的门，你：", "options": [
+      { "id": "q3a", "text": "找机关，找不到就拆墙", "score": { "rogue": 2, "warrior": 1 } },
+      { "id": "q3b", "text": "读门上那行看不懂的字，试着解它", "score": { "mage": 2, "alchemist": 1 } },
+      { "id": "q3c", "text": "去问附近的人，这门的来历", "score": { "bard": 2, "priest": 1 } }
+    ] },
+    { "id": "q4", "text": "你的背包里一定有：", "options": [
+      { "id": "q4a", "text": "绷带、干粮，还有一把备用武器", "score": { "ranger": 2, "warrior": 1 } },
+      { "id": "q4b", "text": "写满字的笔记和半瓶不明液体", "score": { "alchemist": 2, "mage": 1 } },
+      { "id": "q4c", "text": "几件小工具，和一个舍不得扔的旧东西", "score": { "rogue": 2, "bard": 1 } }
+    ] },
+    { "id": "q5", "text": "队伍里有人受了伤，你先：", "options": [
+      { "id": "q5a", "text": "把他拖到安全的地方，再处理伤口", "score": { "priest": 2, "warrior": 1 } },
+      { "id": "q5b", "text": "检查伤口类型，判断是毒还是咒", "score": { "alchemist": 2, "mage": 1 } },
+      { "id": "q5c", "text": "让他别慌，一边讲废话一边包扎", "score": { "bard": 2, "priest": 1 } }
+    ] },
+    { "id": "q6", "text": "你更愿意把时间花在：", "options": [
+      { "id": "q6a", "text": "把一招练到极致", "score": { "warrior": 2, "rogue": 1 } },
+      { "id": "q6b", "text": "搞懂这套系统背后的原理", "score": { "mage": 2, "alchemist": 1 } },
+      { "id": "q6c", "text": "认识更多的人，记住每个人的用处", "score": { "bard": 2, "summoner": 1 } }
+    ] },
+    { "id": "q7", "text": "面对一只从没见过的怪，你第一反应：", "options": [
+      { "id": "q7a", "text": "先打一下，看它怎么反应", "score": { "warrior": 2, "ranger": 1 } },
+      { "id": "q7b", "text": "退后观察它的行动规律", "score": { "ranger": 2, "rogue": 1 } },
+      { "id": "q7c", "text": "试着跟它沟通，或者召点东西出来", "score": { "summoner": 2, "priest": 1 } }
+    ] },
+    { "id": "q8", "text": "你被关进一间牢房，你：", "options": [
+      { "id": "q8a", "text": "研究门锁，等巡逻的间隙", "score": { "rogue": 2, "ranger": 1 } },
+      { "id": "q8b", "text": "原地坐下，等外面的人来救", "score": { "priest": 2, "mage": 1 } },
+      { "id": "q8c", "text": "跟看守聊起来，聊到他开始同情你", "score": { "bard": 2, "summoner": 1 } }
+    ] },
+    { "id": "q9", "text": "升级了，第一笔点数你加在：", "options": [
+      { "id": "q9a", "text": "力量，能扛住才谈别的", "score": { "warrior": 2, "ranger": 1 } },
+      { "id": "q9b", "text": "智力，多一个法术就多一条路", "score": { "mage": 2, "alchemist": 1 } },
+      { "id": "q9c", "text": "魅力，走到哪都有人愿意搭把手", "score": { "summoner": 2, "bard": 1 } }
+    ] },
+    { "id": "q10", "text": "一个任务报酬很低，你还是接了，因为：", "options": [
+      { "id": "q10a", "text": "委托人快哭了", "score": { "priest": 2, "warrior": 1 } },
+      { "id": "q10b", "text": "这事有意思，我想知道结果", "score": { "alchemist": 2, "mage": 1 } },
+      { "id": "q10c", "text": "路上能顺道去个没去过的地方", "score": { "ranger": 2, "bard": 1 } }
+    ] },
+    { "id": "q11", "text": "你的战斗风格更接近：", "options": [
+      { "id": "q11a", "text": "一击解决，不拖到第二个回合", "score": { "rogue": 2, "warrior": 1 } },
+      { "id": "q11b", "text": "先把场面铺好，再一次性收掉", "score": { "summoner": 2, "mage": 1 } },
+      { "id": "q11c", "text": "打不过就跑，跑不掉就谈", "score": { "bard": 2, "rogue": 1 } }
+    ] },
+    { "id": "q12", "text": "队友在分战利品，你：", "options": [
+      { "id": "q12a", "text": "拿走最有用的那件，其余无所谓", "score": { "rogue": 2, "warrior": 1 } },
+      { "id": "q12b", "text": "挑别人不要的，那些往往有别的用处", "score": { "alchemist": 2, "mage": 1 } },
+      { "id": "q12c", "text": "让大家先挑，我最后拿", "score": { "priest": 2, "summoner": 1 } }
+    ] },
+    { "id": "q13", "text": "你在酒馆里最常做的事：", "options": [
+      { "id": "q13a", "text": "听别人吹牛，顺便记下有用的信息", "score": { "rogue": 2, "bard": 1 } },
+      { "id": "q13b", "text": "坐在角落，看谁在说谎", "score": { "ranger": 2, "rogue": 1 } },
+      { "id": "q13c", "text": "一个人喝完就走", "score": { "mage": 2, "warrior": 1 } }
+    ] },
+    { "id": "q14", "text": "如果注定要死在这个世界，你希望是：", "options": [
+      { "id": "q14a", "text": "站在最前面，替别人挡下那一下", "score": { "warrior": 2, "priest": 1 } },
+      { "id": "q14b", "text": "在没人知道的角落，做完最后那个实验", "score": { "alchemist": 2, "mage": 1 } },
+      { "id": "q14c", "text": "身边围着一群我救过的人", "score": { "priest": 2, "summoner": 1 } }
+    ] },
+    { "id": "q15", "text": "你最终想在这个世界留下：", "options": [
+      { "id": "q15a", "text": "一个没人敢惹的名字", "score": { "warrior": 2, "rogue": 1 } },
+      { "id": "q15b", "text": "一套别人会接着用的方法", "score": { "mage": 2, "alchemist": 1 } },
+      { "id": "q15c", "text": "一群还记得我的人", "score": { "summoner": 2, "bard": 1 } }
+    ] }
+  ],
+  "results": [
+    { "id": "warrior", "seal": "战", "title": "战士", "tag": "血条就是底气", "subtitle": "我不一定赢，但我一定不退", "summary": "你更相信顶上去，而不是想明白。很多事真的是被这样顶开的。", "traits": ["冲突来了先站稳，不先躲", "耐力好，能撑到别人松手", "不擅长说漂亮话，但说到的会做到"], "strengths": ["扛压，越是难局越清醒", "执行到底，不会半路掉链子", "给身边的人安全感"], "matchingReason": "在「站哪儿」「背包里有什么」「希望怎么结束」这几题上，你都选了最靠前的位置。", "easterEgg": "你受伤了也要先把这波打完，才肯坐下。", "shareText": "别怕，这波我先上。" },
+    { "id": "mage", "seal": "法", "title": "法师", "tag": "靠脑子翻盘", "subtitle": "你们的力气，抵不过我算得远", "summary": "你习惯先看懂规则，再动手。你赢的时候，别人往往还没明白发生了什么。", "traits": ["想得多，出手前已经在脑子里演过一遍", "对原理有兴趣，不满足于会用", "体力一般，但关键时刻敢押全部"], "strengths": ["抓本质，能一眼看出关键变量", "长期积累，越到后面越强", "敢做别人不敢做的判断"], "matchingReason": "在「打不开的门」「升级加点」「战斗风格」这几题上，你都选了先算清楚再动。", "easterEgg": "你随口的一句提醒，往往救了整个队伍。", "shareText": "别急，让我先算一遍。" },
+    { "id": "ranger", "seal": "野", "title": "游侠", "tag": "路痴的克星", "subtitle": "路我记着，你们跟着走就行", "summary": "你对环境的敏感度，比对自己的情绪还高。", "traits": ["方向感好，走到哪都知道退路在哪", "习惯先观察，不急着表态", "一个人也能过得不错"], "strengths": ["适应力强，换个环境立刻能上手", "看得远，能提前发现风险", "不添麻烦，还能兜底"], "matchingReason": "在「新世界先做什么」「背包里有什么」「低报酬任务」这几题上，你都选了往外走。", "easterEgg": "你出门前会看一眼天气，然后带上一件用不上的东西。", "shareText": "别慌，退路我早就看好了。" },
+    { "id": "priest", "seal": "牧", "title": "牧师", "tag": "队伍的血条", "subtitle": "你们往前冲，我在后面接着", "summary": "你在意的不是赢，是别有人掉队。", "traits": ["对别人的状态特别敏感", "习惯先照顾人，再照顾自己", "不太会拒绝，累也不说"], "strengths": ["稳定军心，乱的时候最靠得住", "共情准，知道谁真的需要帮忙", "长期主义，愿意慢慢陪一件事长起来"], "matchingReason": "在「有人受伤」「分战利品」「接不接这个任务」这几题上，你都先想到别人。", "easterEgg": "你包里永远多带一份药，虽然从来没人问你要。", "shareText": "你先走，我断后。" },
+    { "id": "rogue", "seal": "影", "title": "盗贼", "tag": "不走正门", "subtitle": "规则是给走正门的人准备的", "summary": "你擅长找到那个所有人都忽略的入口。", "traits": ["观察力强，先看漏洞再看正面", "效率优先，讨厌绕远路", "对得失算得很清楚"], "strengths": ["找捷径，能用三分力办成十分事", "临场反应快，越乱越有办法", "知道什么该拿，什么该放"], "matchingReason": "在「打不开的门」「牢房」「分战利品」这几题上，你都选了不按常理的那条路。", "easterEgg": "你小时候就发现，家里的零食柜其实没锁。", "shareText": "正门太挤了，我走别的。" },
+    { "id": "bard", "seal": "歌", "title": "吟游诗人", "tag": "走到哪都能聊", "subtitle": "打不过的事，我一般都聊得过去", "summary": "你的武器是嘴，但真正起作用的是你让人放松的能力。", "traits": ["自来熟，三句话能摸清对方底细", "情绪外放，藏不住也不想藏", "讨厌无聊，宁愿出事也不愿没事"], "strengths": ["破冰，能把陌生人变成自己人", "信息灵，什么消息都能飘到你耳朵里", "会讲，能把复杂的事说成人话"], "matchingReason": "在「新世界先做什么」「牢房」「酒馆」这几题上，你都选了先开口。", "easterEgg": "你讲的故事，细节每次都有一点点不一样。", "shareText": "别动手，先听我说两句。" },
+    { "id": "alchemist", "seal": "炼", "title": "炼金术士", "tag": "把废物变成宝", "subtitle": "别人扔的东西，在我这儿都还有用", "summary": "你对「还可以再试一次」有近乎固执的相信。", "traits": ["好奇心重，见什么想拆开看看", "耐心好，能守着一个没结果的东西很久", "不太在意别人的评价"], "strengths": ["转化力，能把没用的资源盘活", "实验精神，失败了就改参数再来", "细节敏感，能发现别人看不见的变量"], "matchingReason": "在「背包里有什么」「低报酬任务」「分战利品」这几题上，你都选了别人不要的那一堆。", "easterEgg": "你家冰箱里有一瓶标注了日期但没人敢喝的东西。", "shareText": "别扔，这个我还能用。" },
+    { "id": "summoner", "seal": "契", "title": "召唤师", "tag": "身边总有人", "subtitle": "我不最强，但我叫来的人都很强", "summary": "你真正的能力，是让别人愿意站在你这边。", "traits": ["擅长调度，知道谁适合做什么", "不爱亲自冲，但很会铺路", "对关系有长期经营的习惯"], "strengths": ["整合资源，能把一盘散沙捏成队伍", "看人准，用人在长处", "不急，愿意等一个合适的时机"], "matchingReason": "在「组队位置」「加点」「战斗风格」这几题上，你都选了把场面交给整体。", "easterEgg": "你手机里有个分组，叫「以后可能用得上」。", "shareText": "我一个人不行，但我们行。" }
+  ]
+}

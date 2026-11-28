@@ -1,0 +1,34 @@
+/* ---------- 答题页 ---------- */
+.quiz{max-width:680px;margin:0 auto;padding:10px 0 40px}
+.quiz-head{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:12px}
+.quiz-head .exit{border:none;background:none;color:var(--muted);cursor:pointer;font-size:13px;padding:6px 0}
+.quiz-head .exit:hover{color:var(--text)}
+.progress{height:6px;border-radius:99px;background:var(--panel-2);overflow:hidden;margin-bottom:26px}
+.progress i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .35s ease}
+.q-index{font-size:12px;letter-spacing:.18em;color:var(--accent-2);margin-bottom:10px}
+.q-text{font-size:clamp(19px,2.6vw,24px);line-height:1.6;margin:0 0 26px;min-height:80px;font-weight:500}
+.options{display:flex;flex-direction:column;gap:12px}
+.option{
+  display:flex;align-items:flex-start;gap:14px;width:100%;text-align:left;
+  padding:16px 18px;border-radius:var(--radius-sm);border:1px solid var(--line);
+  background:var(--panel);color:var(--text);font-size:15.5px;line-height:1.6;cursor:pointer;
+  transition:border-color .16s, background .16s, transform .12s;
+}
+.option:hover{border-color:color-mix(in srgb,var(--accent) 55%,var(--line));background:var(--panel-2)}
+.option:active{transform:scale(.995)}
+.option .dot{
+  flex:0 0 24px;height:24px;border-radius:50%;border:1px solid var(--line);
+  display:grid;place-items:center;font-size:12px;color:var(--dim);margin-top:1px;
+}
+.option.sel{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,var(--panel))}
+.option.sel .dot{background:var(--accent);border-color:var(--accent);color:#fff}
+.quiz-foot{display:flex;align-items:center;justify-content:space-between;margin-top:26px;gap:12px}
+.quiz-tip{font-size:12px;color:var(--dim);text-align:center;margin-top:18px}
+.quiz-exit{margin-top:10px}
+
+@media (max-width:720px){
+  .kbd-tip{display:none}
+  .q-text{min-height:0;margin-bottom:18px}
+  .quiz-foot{margin-top:18px}
+  .quiz{padding-bottom:24px}
+}

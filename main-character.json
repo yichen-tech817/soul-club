@@ -1,0 +1,83 @@
+{
+  "id": "main-character",
+  "version": 1,
+  "title": "显眼包指数测试",
+  "category": "abstract",
+  "theme": "candy",
+  "cover": "包",
+  "description": "你在人群里，是发光体还是隐身衣？",
+  "duration": "2 分钟",
+  "scoring": { "type": "weights" },
+  "questions": [
+    { "id": "q1", "text": "走进一个已经坐满人的包厢，你：", "options": [
+      { "id": "q1a", "text": "直接走到中间坐下，先跟所有人打个招呼", "score": { "main": 2, "sidekick": 1 } },
+      { "id": "q1b", "text": "一进门说句自嘲的玩笑，把气氛点着", "score": { "clown": 2, "main": 1 } },
+      { "id": "q1c", "text": "找最靠门的位置，先看别人怎么坐", "score": { "stealth": 2, "observer": 1 } }
+    ] },
+    { "id": "q2", "text": "公司聚会上突然没人说话，你：", "options": [
+      { "id": "q2a", "text": "继续吃，顺便观察谁和谁关系好", "score": { "observer": 2, "stealth": 1 } },
+      { "id": "q2b", "text": "接住上一个话题，别让说话的人冷场", "score": { "sidekick": 2, "clown": 1 } },
+      { "id": "q2c", "text": "去催菜、加椅子、把空调调一下", "score": { "fixer": 2, "main": 1 } }
+    ] },
+    { "id": "q3", "text": "活动开始四十分钟后，你最想：", "options": [
+      { "id": "q3a", "text": "看时间，算什么时候走不显眼", "score": { "exiter": 2, "stealth": 1 } },
+      { "id": "q3b", "text": "等熟的人来了再说，现在还没进入状态", "score": { "switch": 2, "observer": 1 } },
+      { "id": "q3c", "text": "组织下一轮，换个地方继续", "score": { "main": 2, "clown": 1 } }
+    ] },
+    { "id": "q4", "text": "被要求当众自我介绍，你：", "options": [
+      { "id": "q4a", "text": "讲个段子把自己介绍完，全场都记住", "score": { "clown": 2, "main": 1 } },
+      { "id": "q4b", "text": "三句话说完，赶紧坐下", "score": { "stealth": 2, "exiter": 1 } },
+      { "id": "q4c", "text": "说得很普通，但把每个人的名字记住了", "score": { "observer": 2, "sidekick": 1 } }
+    ] },
+    { "id": "q5", "text": "朋友在台上讲话冷场了，你：", "options": [
+      { "id": "q5a", "text": "第一个笑，把场子托住", "score": { "sidekick": 2, "clown": 1 } },
+      { "id": "q5b", "text": "在下面递水、提醒时间", "score": { "fixer": 2, "main": 1 } },
+      { "id": "q5c", "text": "悄悄往后退，替他难受", "score": { "exiter": 2, "stealth": 1 } }
+    ] },
+    { "id": "q6", "text": "和不熟的人吃饭，你：", "options": [
+      { "id": "q6a", "text": "话很少，等熟了能讲一整晚", "score": { "switch": 2, "observer": 1 } },
+      { "id": "q6b", "text": "主动张罗点菜，把每个人都照顾到", "score": { "main": 2, "fixer": 1 } },
+      { "id": "q6c", "text": "靠讲别人的糗事把场子弄热", "score": { "clown": 2, "sidekick": 1 } }
+    ] },
+    { "id": "q7", "text": "拍合照的时候，你：", "options": [
+      { "id": "q7a", "text": "站最边上，能挡就挡", "score": { "stealth": 2, "exiter": 1 } },
+      { "id": "q7b", "text": "站后面，正好看得见所有人", "score": { "observer": 2, "switch": 1 } },
+      { "id": "q7c", "text": "主动帮大家拍，自己最后入镜", "score": { "sidekick": 2, "fixer": 1 } }
+    ] },
+    { "id": "q8", "text": "朋友临时叫你去做一件很麻烦的事，你：", "options": [
+      { "id": "q8a", "text": "先问清楚要准备什么，然后开始办", "score": { "fixer": 2, "main": 1 } },
+      { "id": "q8b", "text": "去，但提前说好我只能待一会儿", "score": { "exiter": 2, "stealth": 1 } },
+      { "id": "q8c", "text": "看都有谁去，有熟人才去", "score": { "switch": 2, "observer": 1 } }
+    ] },
+    { "id": "q9", "text": "群里要选一个人去对接，你：", "options": [
+      { "id": "q9a", "text": "我来，我对接最快", "score": { "main": 2, "fixer": 1 } },
+      { "id": "q9b", "text": "我先去热个场，正事你们谈", "score": { "clown": 2, "sidekick": 1 } },
+      { "id": "q9c", "text": "装没看见，等别人接", "score": { "stealth": 2, "exiter": 1 } }
+    ] },
+    { "id": "q10", "text": "在一场婚礼上，你最常待的位置是：", "options": [
+      { "id": "q10a", "text": "靠边那桌，看得见全场", "score": { "observer": 2, "stealth": 1 } },
+      { "id": "q10b", "text": "新郎新娘旁边，随时接话", "score": { "sidekick": 2, "main": 1 } },
+      { "id": "q10c", "text": "门口，负责迎宾和指路", "score": { "fixer": 2, "exiter": 1 } }
+    ] },
+    { "id": "q11", "text": "电梯里遇到领导，你：", "options": [
+      { "id": "q11a", "text": "说句您好，然后按了最近的一层", "score": { "exiter": 2, "stealth": 1 } },
+      { "id": "q11b", "text": "看领导开不开口，他聊我就聊", "score": { "switch": 2, "observer": 1 } },
+      { "id": "q11c", "text": "主动聊两句，顺便把事说了", "score": { "main": 2, "sidekick": 1 } }
+    ] },
+    { "id": "q12", "text": "散场之后，你通常是：", "options": [
+      { "id": "q12a", "text": "最后一个走，还在讲刚才那个段子", "score": { "clown": 2, "main": 1 } },
+      { "id": "q12b", "text": "留下来收拾、结账、送人上车", "score": { "fixer": 2, "sidekick": 1 } },
+      { "id": "q12c", "text": "跟几个人再聊半小时才走", "score": { "sidekick": 2, "observer": 1 } }
+    ] }
+  ],
+  "results": [
+    { "id": "main", "seal": "主", "title": "主角", "tag": "走进来就是场子", "subtitle": "灯打在我身上，我不躲", "summary": "你不是爱出风头，你是真的不知道怎么缩着活。", "traits": ["天然接过控场的活", "不怕被看", "临场反应快"], "strengths": ["镇得住场", "敢做决定", "把散的人聚起来"], "matchingReason": "「直接走到中间」「我对接最快」「主动聊两句把事说了」——你在人群里的默认动作是往前。", "easterEgg": "你说我不太会讲话，然后讲了二十分钟。", "shareText": "我不是非要站中间，我站着的位置就变成了中间。" },
+    { "id": "clown", "seal": "笑", "title": "气氛组", "tag": "靠搞笑换存在感", "subtitle": "我怕安静，安静里我不知道手往哪放", "summary": "你把尴尬都吸到自己身上，用自嘲换大家放松。", "traits": ["随时能接梗", "自嘲比谁都快", "情绪低的时候反而更能逗人"], "strengths": ["救场能力强", "让人放松", "对气氛感知敏锐"], "matchingReason": "「一进门说句自嘲」「讲个段子介绍自己」「靠讲糗事热场」——你总用自己的面子换气氛。", "easterEgg": "你笑得最大声的时候，不一定是最开心的时候。", "shareText": "我把尴尬都吃了，你们随意。" },
+    { "id": "stealth", "seal": "隐", "title": "隐身衣", "tag": "最好没人注意到我", "subtitle": "我不是没想法，我是不想被点到", "summary": "你的理想状态是：在场，但不被点名。", "traits": ["对注视极度不适", "发言前先想三遍", "能躲就躲，躲不掉就简短"], "strengths": ["不添乱", "观察仔细", "该做的事会做完"], "matchingReason": "「找最靠门的位置」「三句话说完赶紧坐下」「装没看见」——你的首选永远是降低存在感。", "easterEgg": "你被叫到名字的瞬间，心跳会先漏一拍。", "shareText": "我不是高冷，我是希望你别点我名。" },
+    { "id": "observer", "seal": "察", "title": "角落观察员", "tag": "不说话但都看见", "subtitle": "我不参与，我在记录", "summary": "你对人的兴趣大于对事的兴趣，而且看得比说得多。", "traits": ["喜欢坐在能看见全场的位置", "记得住细节", "不轻易表态"], "strengths": ["看人准", "不传话", "信息量大"], "matchingReason": "「继续吃顺便看谁和谁好」「站后面看得见所有人」「靠边那桌看得见全场」——你一直在找一个好视角。", "easterEgg": "聚会结束你什么都没说，回家路上在脑内复盘两小时。", "shareText": "我什么都没说，但我什么都知道了。" },
+    { "id": "sidekick", "seal": "配", "title": "捧场王", "tag": "我是最好的第二个人", "subtitle": "主角需要一个接得住的人", "summary": "你不抢话，但没有你，话就掉地上了。", "traits": ["接梗快", "会替别人圆场", "在别人的高光里也很自在"], "strengths": ["情商高", "让人舒服", "关键时刻能补位"], "matchingReason": "「接住上一个话题」「第一个笑把场子托住」「帮大家拍自己最后入镜」——你总在托着别人。", "easterEgg": "你手机里有一半照片，是别人的合影。", "shareText": "没有我，你们的热闹会掉在地上。" },
+    { "id": "fixer", "seal": "办", "title": "场务", "tag": "事成了就行，不用谢我", "subtitle": "我在后台，你们在台上", "summary": "你不太在乎被看见，你在乎这事有没有办成。", "traits": ["习惯解决具体问题", "不在意也不太会表达", "别人玩的时候你在盯流程"], "strengths": ["可靠", "执行力强", "把混乱变有序"], "matchingReason": "「催菜加椅子调空调」「递水提醒时间」「留下来收拾结账送人」——你总在没人注意的地方把事办完。", "easterEgg": "散场后最后一个走的，通常是你。", "shareText": "你们负责热闹，我负责让热闹不塌。" },
+    { "id": "exiter", "seal": "撤", "title": "提前退场", "tag": "到场半小时就想走", "subtitle": "我来了，这就是我的诚意", "summary": "你对社交的耐心像手机电量，到百分之二十就开始找出口。", "traits": ["到得早走得早", "讨厌没完没了的场合", "在门口就开始算时间"], "strengths": ["边界清楚", "不勉强自己", "来的时候是真诚的"], "matchingReason": "「算什么时候走不显眼」「悄悄往后退」「说句您好按了最近一层」——你随时准备撤。", "easterEgg": "你走之后，才是那场聚会最好玩的部分。", "shareText": "我来了，也笑了，现在我要走了。" },
+    { "id": "switch", "seal": "换", "title": "两档切换", "tag": "熟人面前另一个我", "subtitle": "不是两面派，是两档功率", "summary": "你的社交开关很极端：不熟时省电，熟了以后直接过载。", "traits": ["前期沉默后期话痨", "需要预热", "在熟人堆里像换了个人"], "strengths": ["适应力强", "熟后极有感染力", "不装熟"], "matchingReason": "「等熟的人来再说」「等熟了能讲一整晚」「看都有谁去」——你的状态取决于在场是谁。", "easterEgg": "你的朋友分两拨，一拨以为你内向，一拨以为你疯了。", "shareText": "我不是慢热，我是在等对的人开机。" }
+  ]
+}

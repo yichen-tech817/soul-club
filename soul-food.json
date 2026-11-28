@@ -1,0 +1,87 @@
+{
+  "id": "soul-food",
+  "version": 1,
+  "title": "灵魂食物测试",
+  "category": "abstract",
+  "theme": "candy",
+  "cover": "食",
+  "description": "你是火锅、螺蛳粉，还是凌晨那碗泡面？",
+  "duration": "2 分钟",
+  "scoring": { "type": "weights" },
+  "questions": [
+    { "id": "q1", "text": "朋友问你今晚吃什么，你最想说的是：", "options": [
+      { "id": "q1a", "text": "叫上人，火锅，人多才好吃", "score": { "hotpot": 2, "bbq": 1 } },
+      { "id": "q1b", "text": "螺蛳粉，加臭加辣，别劝我", "score": { "luosifen": 2, "latiao": 1 } },
+      { "id": "q1c", "text": "泡面，加个蛋，五分钟解决", "score": { "noodle": 2, "congee": 1 } }
+    ] },
+    { "id": "q2", "text": "心情差到极点，你会去买：", "options": [
+      { "id": "q2a", "text": "一杯全糖奶茶，先甜了再说", "score": { "milktea": 2, "cake": 1 } },
+      { "id": "q2b", "text": "烧烤配啤酒，坐到摊子收", "score": { "bbq": 2, "hotpot": 1 } },
+      { "id": "q2c", "text": "麻辣烫，想吃什么自己夹", "score": { "malatang": 2, "luosifen": 1 } }
+    ] },
+    { "id": "q3", "text": "一个人过节，你会：", "options": [
+      { "id": "q3a", "text": "包一顿饺子，冻起来慢慢吃", "score": { "dumpling": 2, "noodle": 1 } },
+      { "id": "q3b", "text": "煮锅粥，配点小菜，安静过完", "score": { "congee": 2, "milktea": 1 } },
+      { "id": "q3c", "text": "买个蛋糕，插根蜡烛，自己许愿", "score": { "cake": 2, "icecream": 1 } }
+    ] },
+    { "id": "q4", "text": "下午三点，工位上最需要的是：", "options": [
+      { "id": "q4a", "text": "一包辣条，越辣越清醒", "score": { "latiao": 2, "luosifen": 1 } },
+      { "id": "q4b", "text": "第三杯咖啡，不然撑不到下班", "score": { "coffee": 2, "milktea": 1 } },
+      { "id": "q4c", "text": "一个冰淇淋，甜一下午", "score": { "icecream": 2, "cake": 1 } }
+    ] },
+    { "id": "q5", "text": "你请客最常选：", "options": [
+      { "id": "q5a", "text": "火锅，谁都能吃到自己想吃的", "score": { "hotpot": 2, "malatang": 1 } },
+      { "id": "q5b", "text": "奶茶，人手一杯，不用挑店", "score": { "milktea": 2, "cake": 1 } },
+      { "id": "q5c", "text": "家里包饺子，热闹又省事", "score": { "dumpling": 2, "congee": 1 } }
+    ] },
+    { "id": "q6", "text": "凌晨一点还醒着，你会：", "options": [
+      { "id": "q6a", "text": "煮一包螺蛳粉，整屋都是味", "score": { "luosifen": 2, "noodle": 1 } },
+      { "id": "q6b", "text": "下楼吃烧烤，反正也睡不着", "score": { "bbq": 2, "latiao": 1 } },
+      { "id": "q6c", "text": "热碗粥，胃舒服了才睡得着", "score": { "congee": 2, "milktea": 1 } }
+    ] },
+    { "id": "q7", "text": "赶时间的时候你吃：", "options": [
+      { "id": "q7a", "text": "泡面，水开了就行", "score": { "noodle": 2, "congee": 1 } },
+      { "id": "q7b", "text": "麻辣烫，夹完就煮，比等外卖快", "score": { "malatang": 2, "hotpot": 1 } },
+      { "id": "q7c", "text": "面包蛋糕，拿起来就能吃", "score": { "cake": 2, "coffee": 1 } }
+    ] },
+    { "id": "q8", "text": "你冰箱里一定有的：", "options": [
+      { "id": "q8a", "text": "冰淇淋，不开心的时候挖两勺", "score": { "icecream": 2, "milktea": 1 } },
+      { "id": "q8b", "text": "辣条，永远有一包没拆", "score": { "latiao": 2, "luosifen": 1 } },
+      { "id": "q8c", "text": "咖啡，速溶也算", "score": { "coffee": 2, "cake": 1 } }
+    ] },
+    { "id": "q9", "text": "跟朋友吵架之后，你会：", "options": [
+      { "id": "q9a", "text": "叫他出来吃火锅，吃着吃着就好了", "score": { "hotpot": 2, "bbq": 1 } },
+      { "id": "q9b", "text": "自己煮碗螺蛳粉，边吃边把话想清楚", "score": { "luosifen": 2, "noodle": 1 } },
+      { "id": "q9c", "text": "点两杯奶茶，一杯给他", "score": { "milktea": 2, "cake": 1 } }
+    ] },
+    { "id": "q10", "text": "你能聊到最晚的场合是：", "options": [
+      { "id": "q10a", "text": "路边烧烤摊，越晚越有话", "score": { "bbq": 2, "latiao": 1 } },
+      { "id": "q10b", "text": "麻辣烫店里，一人一盆慢慢吃", "score": { "malatang": 2, "hotpot": 1 } },
+      { "id": "q10c", "text": "家里，煮点粥，小声说话", "score": { "congee": 2, "dumpling": 1 } }
+    ] },
+    { "id": "q11", "text": "你更愿意为谁花时间做饭：", "options": [
+      { "id": "q11a", "text": "包一桌饺子，让他们带走", "score": { "dumpling": 2, "hotpot": 1 } },
+      { "id": "q11b", "text": "烤个蛋糕，等他说一句好吃", "score": { "cake": 2, "milktea": 1 } },
+      { "id": "q11c", "text": "给自己煮碗面，加两个蛋", "score": { "noodle": 2, "congee": 1 } }
+    ] },
+    { "id": "q12", "text": "你的快乐通常来自：", "options": [
+      { "id": "q12a", "text": "一杯咖啡换来的两小时专注", "score": { "coffee": 2, "congee": 1 } },
+      { "id": "q12b", "text": "刚好路过的那家冰淇淋店", "score": { "icecream": 2, "cake": 1 } },
+      { "id": "q12c", "text": "五块钱一包的辣条，没人知道", "score": { "latiao": 2, "luosifen": 1 } }
+    ] }
+  ],
+  "results": [
+    { "id": "hotpot", "seal": "锅", "title": "火锅", "tag": "什么都往锅里下", "subtitle": "人齐了才叫吃饭", "summary": "你怕的不是一个人，是一个人吃饭没有人说话。", "traits": ["吃饭必须凑人", "口味杂，什么都愿意试", "越热闹越有胃口"], "strengths": ["会组局", "包容度高", "能把陌生人变熟人"], "matchingReason": "「叫上人吃火锅」「请客选火锅」「吵架了叫他出来吃火锅」——你的解法几乎都绕不开一桌人。", "easterEgg": "你点菜时说随便，最后全是自己爱吃的。", "shareText": "锅可以一个人吃，但热闹不行。" },
+    { "id": "luosifen", "seal": "螺", "title": "螺蛳粉", "tag": "爱我的爱死，恨我的绕道", "subtitle": "我味道大，但我真", "summary": "你不打算为了让人舒服，把味道收起来。", "traits": ["喜恶分明", "不太会看场合", "越被嫌弃越要吃"], "strengths": ["真诚不装", "立场清楚", "快乐来得便宜"], "matchingReason": "「加臭加辣别劝我」「整屋都是味」「自己煮一碗把话想清楚」——你从不为自己的味道道歉。", "easterEgg": "你问有没有人一起吃，其实是想找人懂你。", "shareText": "嫌我味大的人，从来没尝过。" },
+    { "id": "noodle", "seal": "面", "title": "泡面", "tag": "五分钟能救一条命", "subtitle": "不隆重，但从不缺席", "summary": "你最擅长的不是解决大问题，是把今晚先熬过去。", "traits": ["对凑合有极高的容忍度", "深夜行动力强", "不麻烦别人"], "strengths": ["抗压", "恢复快", "随时随地能活下去"], "matchingReason": "「泡面加个蛋五分钟」「水开了就行」「给自己煮碗面加两个蛋」——你总选最快能让自己好起来的那个。", "easterEgg": "你家那箱泡面，是安全感不是食物。", "shareText": "我不需要仪式感，我需要一口热的。" },
+    { "id": "milktea", "seal": "茶", "title": "奶茶", "tag": "靠甜续命", "subtitle": "我不是馋，我是需要一点好心情", "summary": "你把情绪管理外包给了一杯饮料，效果还不错。", "traits": ["情绪和糖分绑在一起", "对口味很挑但不承认", "开心和不开心都要买一杯"], "strengths": ["很会哄自己", "记得别人的口味", "能把小事变成一个理由"], "matchingReason": "「全糖先甜了再说」「人手一杯不用挑店」「点两杯一杯给他」——你的解决方案总是甜的。", "easterEgg": "你说减糖，从五分减到七分。", "shareText": "不是渴，是今天需要一个甜的理由。" },
+    { "id": "bbq", "seal": "烤", "title": "烧烤", "tag": "越晚越有话说", "subtitle": "白天聊不出口的，晚上都能说", "summary": "你需要的是那种可以坐着不说话也不尴尬的场合。", "traits": ["越晚越清醒", "喜欢露天和烟火气", "重要的决定都在深夜做"], "strengths": ["能陪人熬", "看破不说破", "把氛围拉到位"], "matchingReason": "「烧烤配啤酒坐到收摊」「下楼吃烧烤反正睡不着」「路边摊越晚越有话」——你最舒服的对话都在深夜。", "easterEgg": "你发过最长的消息，是凌晨两点在烧烤摊发的。", "shareText": "我不擅长安慰人，但我能陪到天亮。" },
+    { "id": "malatang", "seal": "烫", "title": "麻辣烫", "tag": "想要什么自己夹", "subtitle": "我不挑，但我什么都要一点", "summary": "你不喜欢被安排，哪怕只是一顿饭。", "traits": ["讨厌套餐，喜欢自选", "什么都想尝一口", "决定快，不纠结"], "strengths": ["适应力强", "清楚自己要什么", "不挑场合"], "matchingReason": "「想吃什么自己夹」「夹完就煮比外卖快」「一人一盆慢慢吃」——你要的其实是选择权。", "easterEgg": "你说随便，然后夹了十七样。", "shareText": "别给我配好的，我要自己夹。" },
+    { "id": "dumpling", "seal": "饺", "title": "饺子", "tag": "什么都包在里面", "subtitle": "我不说，但我做了", "summary": "你的爱是动手做出来的，不是讲出来的。", "traits": ["表达感情靠做事", "喜欢把东西包起来", "重视过节和一起吃饭"], "strengths": ["务实", "有耐心", "能让人有家的感觉"], "matchingReason": "「包一顿饺子冻起来」「家里包饺子热闹省事」「包一桌让他们带走」——你的关心都是能吃的。", "easterEgg": "你包饺子的手法，是跟家里某个人学的。", "shareText": "我不会说想你，我给你包了饺子。" },
+    { "id": "congee", "seal": "粥", "title": "白粥", "tag": "清淡但不将就", "subtitle": "热闹是他们的，我有我的小火", "summary": "你不是没有欲望，你只是不想再被欲望拽着跑。", "traits": ["需要安静才能恢复", "对刺激的东西兴趣不大", "生活有自己的节奏"], "strengths": ["稳定", "自我修复能力强", "不跟风不攀比"], "matchingReason": "「煮锅粥安静过完」「热碗粥才睡得着」「家里煮点粥小声说话」——你选的都是慢和轻。", "easterEgg": "你手机里有一个从不外放的歌单，配粥刚好。", "shareText": "我不需要热闹，我需要一碗刚好的粥。" },
+    { "id": "cake", "seal": "糕", "title": "蛋糕", "tag": "仪式感不能省", "subtitle": "没人给我过，我也要自己过", "summary": "你会认真对待那些别人觉得没必要的时刻。", "traits": ["记得每个纪念日", "对形式感有要求", "喜欢把普通日子过成节日"], "strengths": ["会制造惊喜", "重视关系里的节点", "审美有一套"], "matchingReason": "「买蛋糕插根蜡烛自己许愿」「请客选奶茶人手一杯」「烤个蛋糕等他说好吃」——你总要给事情一个仪式。", "easterEgg": "你许的愿，连续三年是同一个。", "shareText": "没有庆祝的日子，也可以有蛋糕。" },
+    { "id": "latiao", "seal": "辣", "title": "辣条", "tag": "五块钱的快乐", "subtitle": "贵的不一定好，便宜的也能上头", "summary": "你的快乐门槛很低，这其实是种能力。", "traits": ["对小确幸特别敏感", "不太在乎体面", "压力大的时候要吃辣"], "strengths": ["容易被满足", "有童心", "不用花很多钱就能开心"], "matchingReason": "「越辣越清醒」「永远有一包没拆」「五块钱一包没人知道」——你的快乐向来便宜又直接。", "easterEgg": "你办公室抽屉里的辣条，是给最熟的那个同事留的。", "shareText": "我很快乐，而且只花了五块钱。" },
+    { "id": "coffee", "seal": "苦", "title": "咖啡", "tag": "苦完才清醒", "subtitle": "我喝的不是味道，是那两个小时", "summary": "你靠一点苦把日子撑住，还从中喝出了自己的一套。", "traits": ["需要仪式才能进入状态", "对昏沉特别敏感", "习惯了把苦当成日常"], "strengths": ["专注力强", "自律", "能扛高压"], "matchingReason": "「第三杯咖啡撑到下班」「一杯换两小时专注」「速溶也算」——你把它当成工具，也当成依靠。", "easterEgg": "你说只喝一杯，杯数看你今天有多难。", "shareText": "我不困，我只是需要有人替我把眼睛撑开。" },
+    { "id": "icecream", "seal": "冰", "title": "冰淇淋", "tag": "快乐要趁化之前", "subtitle": "我知道会化，所以我吃得更快", "summary": "你擅长在很短的时间里，把快乐吃到最满。", "traits": ["追求即时反馈", "情绪来得快去得快", "对短暂的东西特别留恋"], "strengths": ["活在当下", "容易被小事点亮", "不记仇"], "matchingReason": "「买一个冰淇淋甜一下午」「不开心的时候挖两勺」「刚好路过那家店」——你的快乐都是当下的。", "easterEgg": "你吃冰淇淋的速度，暴露了你今天的状态。", "shareText": "会化的东西，才要马上吃。" }
+  ]
+}

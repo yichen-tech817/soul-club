@@ -1,0 +1,122 @@
+{
+  "id": "seven-sins",
+  "version": 1,
+  "title": "七宗罪人格",
+  "category": "personality",
+  "theme": "ink",
+  "cover": "罪",
+  "description": "不是审判，是照镜子。看看你心里哪一宗最响——它不一定坏，可能只是你一直没被满足的那部分。",
+  "duration": "3 分钟",
+  "scoring": { "type": "weights" },
+  "questions": [
+    { "id": "q1", "text": "听说同事升职了，你第一反应是：", "options": [
+      { "id": "q1a", "text": "他凭什么，肯定有背景", "score": { "envy": 2, "wrath": 1 } },
+      { "id": "q1b", "text": "我早晚比他强", "score": { "pride": 2, "greed": 1 } },
+      { "id": "q1c", "text": "关我什么事，继续摸鱼", "score": { "sloth": 2, "gluttony": 1 } }
+    ] },
+    { "id": "q2", "text": "排队被人插队，你会：", "options": [
+      { "id": "q2a", "text": "直接开口怼回去", "score": { "wrath": 2, "pride": 1 } },
+      { "id": "q2b", "text": "算了，不差这一会儿", "score": { "sloth": 2, "envy": 1 } },
+      { "id": "q2c", "text": "不说话，心里骂一路", "score": { "wrath": 2, "envy": 1 } }
+    ] },
+    { "id": "q3", "text": "深夜刷到别人晒的生活，你：", "options": [
+      { "id": "q3a", "text": "有点酸，关掉又点开", "score": { "envy": 2, "lust": 1 } },
+      { "id": "q3b", "text": "点个赞，然后去吃点东西", "score": { "gluttony": 2, "sloth": 1 } },
+      { "id": "q3c", "text": "截图存下来，我也要", "score": { "greed": 2, "pride": 1 } }
+    ] },
+    { "id": "q4", "text": "你最容易在什么时候失控：", "options": [
+      { "id": "q4a", "text": "被当众否定的时候", "score": { "wrath": 2, "pride": 1 } },
+      { "id": "q4b", "text": "看到别人比我过得好", "score": { "envy": 2, "greed": 1 } },
+      { "id": "q4c", "text": "饿的时候，什么都干得出来", "score": { "gluttony": 2, "wrath": 1 } }
+    ] },
+    { "id": "q5", "text": "周末的计划，你通常：", "options": [
+      { "id": "q5a", "text": "列了八件事，做了半件", "score": { "sloth": 2, "greed": 1 } },
+      { "id": "q5b", "text": "全排满，一件不落", "score": { "pride": 2, "greed": 1 } },
+      { "id": "q5c", "text": "没有计划，躺到哪算哪", "score": { "sloth": 2, "gluttony": 1 } }
+    ] },
+    { "id": "q6", "text": "看到一件很贵但很想要的东西，你：", "options": [
+      { "id": "q6a", "text": "先买，钱的事以后再说", "score": { "greed": 2, "gluttony": 1 } },
+      { "id": "q6b", "text": "加购物车，反复看，最后没买", "score": { "envy": 2, "sloth": 1 } },
+      { "id": "q6c", "text": "买更好的，一步到位", "score": { "pride": 2, "greed": 1 } }
+    ] },
+    { "id": "q7", "text": "朋友比你瘦/比你有钱/比你顺利，你：", "options": [
+      { "id": "q7a", "text": "真心替他高兴，但有点堵", "score": { "envy": 2, "pride": 1 } },
+      { "id": "q7b", "text": "那我得更努力了", "score": { "greed": 2, "pride": 1 } },
+      { "id": "q7c", "text": "请他吃一顿，化悲愤为食欲", "score": { "gluttony": 2, "wrath": 1 } }
+    ] },
+    { "id": "q8", "text": "你最难拒绝的是：", "options": [
+      { "id": "q8a", "text": "好吃的东西", "score": { "gluttony": 2, "sloth": 1 } },
+      { "id": "q8b", "text": "好看的人", "score": { "lust": 2, "pride": 1 } },
+      { "id": "q8c", "text": "一个能证明自己的机会", "score": { "pride": 2, "greed": 1 } }
+    ] },
+    { "id": "q9", "text": "被安排做不想做的事，你：", "options": [
+      { "id": "q9a", "text": "嘴上答应，手上不动", "score": { "sloth": 2, "envy": 1 } },
+      { "id": "q9b", "text": "当场黑脸", "score": { "wrath": 2, "pride": 1 } },
+      { "id": "q9c", "text": "做，但要做到最好给他们看", "score": { "pride": 2, "wrath": 1 } }
+    ] },
+    { "id": "q10", "text": "你手机里最常打开的是：", "options": [
+      { "id": "q10a", "text": "外卖软件", "score": { "gluttony": 2, "sloth": 1 } },
+      { "id": "q10b", "text": "社交平台，看别人在干嘛", "score": { "envy": 2, "lust": 1 } },
+      { "id": "q10c", "text": "购物软件", "score": { "greed": 2, "pride": 1 } }
+    ] },
+    { "id": "q11", "text": "有人在你面前炫耀，你：", "options": [
+      { "id": "q11a", "text": "轻描淡写地压回去", "score": { "pride": 2, "envy": 1 } },
+      { "id": "q11b", "text": "心里翻白眼，脸上笑嘻嘻", "score": { "envy": 2, "wrath": 1 } },
+      { "id": "q11c", "text": "认真听，顺便想想自己缺什么", "score": { "greed": 2, "sloth": 1 } }
+    ] },
+    { "id": "q12", "text": "你的「明天再说」通常发生在：", "options": [
+      { "id": "q12a", "text": "运动、学习、早起", "score": { "sloth": 2, "gluttony": 1 } },
+      { "id": "q12b", "text": "回消息、回电话", "score": { "sloth": 2, "envy": 1 } },
+      { "id": "q12c", "text": "我很少说这句话", "score": { "pride": 2, "wrath": 1 } }
+    ] },
+    { "id": "q13", "text": "你更容易因为什么和人翻脸：", "options": [
+      { "id": "q13a", "text": "对方不尊重我", "score": { "pride": 2, "wrath": 1 } },
+      { "id": "q13b", "text": "对方占我便宜", "score": { "greed": 2, "wrath": 1 } },
+      { "id": "q13c", "text": "对方比我受欢迎", "score": { "envy": 2, "lust": 1 } }
+    ] },
+    { "id": "q14", "text": "一个人吃饭，你会：", "options": [
+      { "id": "q14a", "text": "点一桌子，吃不完也要点", "score": { "gluttony": 2, "greed": 1 } },
+      { "id": "q14b", "text": "随便对付一口", "score": { "sloth": 2, "gluttony": 1 } },
+      { "id": "q14c", "text": "挑一家最好的，一个人也要体面", "score": { "pride": 2, "lust": 1 } }
+    ] },
+    { "id": "q15", "text": "朋友找你借钱，你：", "options": [
+      { "id": "q15a", "text": "先问多少，再想怎么拒绝", "score": { "greed": 2, "sloth": 1 } },
+      { "id": "q15b", "text": "借，但心里记着账", "score": { "greed": 2, "envy": 1 } },
+      { "id": "q15c", "text": "借，还不好意思催", "score": { "lust": 2, "gluttony": 1 } }
+    ] },
+    { "id": "q16", "text": "你最容易上瘾的是：", "options": [
+      { "id": "q16a", "text": "吃", "score": { "gluttony": 2, "sloth": 1 } },
+      { "id": "q16b", "text": "买", "score": { "greed": 2, "pride": 1 } },
+      { "id": "q16c", "text": "被人喜欢的感觉", "score": { "lust": 2, "envy": 1 } }
+    ] },
+    { "id": "q17", "text": "看到别人倒霉，你心里：", "options": [
+      { "id": "q17a", "text": "有点爽，但不会说", "score": { "envy": 2, "wrath": 1 } },
+      { "id": "q17b", "text": "活该", "score": { "wrath": 2, "pride": 1 } },
+      { "id": "q17c", "text": "没感觉，继续刷", "score": { "sloth": 2, "gluttony": 1 } }
+    ] },
+    { "id": "q18", "text": "如果能许一个愿，你选：", "options": [
+      { "id": "q18a", "text": "所有人都服我", "score": { "pride": 2, "wrath": 1 } },
+      { "id": "q18b", "text": "想要什么就有什么", "score": { "greed": 2, "gluttony": 1 } },
+      { "id": "q18c", "text": "什么都不用做，也没人管我", "score": { "sloth": 2, "lust": 1 } }
+    ] },
+    { "id": "q19", "text": "你更受不了自己哪一点：", "options": [
+      { "id": "q19a", "text": "明明在意，还要装不在乎", "score": { "pride": 2, "envy": 1 } },
+      { "id": "q19b", "text": "控制不住脾气", "score": { "wrath": 2, "greed": 1 } },
+      { "id": "q19c", "text": "什么都想要，什么都做不成", "score": { "greed": 2, "sloth": 1 } }
+    ] },
+    { "id": "q20", "text": "夜深人静时，你最常想的是：", "options": [
+      { "id": "q20a", "text": "今天那口气还没咽下去", "score": { "wrath": 2, "pride": 1 } },
+      { "id": "q20b", "text": "为什么别人都有，就我没有", "score": { "envy": 2, "greed": 1 } },
+      { "id": "q20c", "text": "算了，明天再说", "score": { "sloth": 2, "gluttony": 1 } }
+    ] }
+  ],
+  "results": [
+    { "id": "pride", "seal": "傲", "title": "傲慢", "tag": "骨子里的优越感", "subtitle": "我可以不赢，但不能被看轻", "summary": "你的自尊心比大多数人硬，也比大多数人累。", "traits": ["非常在意被怎么看待", "不服输，也不轻易认错", "宁可硬撑，不肯示弱"], "strengths": ["自我要求高", "关键时刻撑得住", "不轻易被人带偏"], "matchingReason": "你在「被否定」「被安排」「被比较」这几类题里，都选了更硬的那一边。", "easterEgg": "你道歉的时候，通常先讲一堆理由。", "shareText": "我不是看不起你，我是没空看你。" },
+    { "id": "envy", "seal": "妒", "title": "嫉妒", "tag": "见不得别人好", "subtitle": "我不是坏，我只是忍不住比较", "summary": "你心里有一把一直在量的尺子。", "traits": ["对别人的生活格外敏感", "容易拿自己和别人比", "嘴上说不在意，心里记得清"], "strengths": ["对差距敏感，进步快", "观察细致", "知道自己想要什么"], "matchingReason": "你在「刷到别人生活」「朋友过得更好」这类题上，几乎都选了同一个方向。", "easterEgg": "你屏蔽的人，通常是曾经最好的朋友。", "shareText": "我不是坏，我只是忍不住比较。" },
+    { "id": "wrath", "seal": "怒", "title": "暴怒", "tag": "一点就着", "subtitle": "我脾气好，是因为还没轮到你", "summary": "你的火来得快，去得也快，但烧过的地方会留痕。", "traits": ["对不公平零容忍", "情绪上来时不管后果", "事后会后悔，但下次还这样"], "strengths": ["有底线", "敢说真话", "保护自己和身边的人"], "matchingReason": "你在冲突题里几乎不选「算了」——你更愿意当场解决。", "easterEgg": "你发完火，最难受的其实是你自己。", "shareText": "我脾气好，是因为还没轮到你。" },
+    { "id": "sloth", "seal": "懒", "title": "懒惰", "tag": "能拖就拖", "subtitle": "我不是不做，我是在等一个非做不可的理由", "summary": "你不是没能力，你只是很难被「应该」驱动。", "traits": ["对没兴趣的事零动力", "擅长用最小的力气交差", "deadline 是第一生产力"], "strengths": ["省力高效", "不内耗", "关键时刻能爆发"], "matchingReason": "你在「计划」「明天再说」「被安排」这几题上，都选了更省力的那边。", "easterEgg": "你摸鱼时想出来的方案，比开会时好。", "shareText": "我不是不做，我是在等一个理由。" },
+    { "id": "greed", "seal": "贪", "title": "贪婪", "tag": "什么都想要", "subtitle": "我不是贪，我是不想再缺一次", "summary": "你对「不够」有一种深层的恐惧。", "traits": ["什么都想抓住", "很难对现状满意", "对失去敏感"], "strengths": ["进取", "资源意识强", "不轻易满足"], "matchingReason": "你在「买」「许愿」「机会」这类题上，几乎都选更多的那个。", "easterEgg": "你的收藏夹比你的生活丰富。", "shareText": "我不是贪，我是不想再缺一次。" },
+    { "id": "gluttony", "seal": "食", "title": "暴食", "tag": "靠吃续命", "subtitle": "我不是饿，我是需要一点安慰", "summary": "你用吃来填的，通常不是胃。", "traits": ["情绪和食欲绑在一起", "深夜最容易破防", "对味道有执念"], "strengths": ["懂得享受", "会照顾人", "生活有烟火气"], "matchingReason": "你在「深夜」「一个人吃饭」「受不了什么」这些题里，都绕不开吃。", "easterEgg": "你说「随便吃点」，最后点了三样。", "shareText": "我不是饿，我是需要一点安慰。" },
+    { "id": "lust", "seal": "欲", "title": "情欲", "tag": "心动上瘾", "subtitle": "我不是花心，我是容易被打动", "summary": "你对「被喜欢」这件事，比对「喜欢谁」更上心。", "traits": ["容易心动", "需要被确认", "享受暧昧的过程"], "strengths": ["浪漫", "共情", "会制造气氛"], "matchingReason": "你在「好看的人」「被人喜欢」「上瘾」这类题里，都指向同一件事。", "easterEgg": "你怀念的往往不是那个人，是被喜欢的感觉。", "shareText": "我不是花心，我是容易被打动。" }
+  ]
+}

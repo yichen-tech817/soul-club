@@ -1,0 +1,119 @@
+{
+  "id": "attachment",
+  "version": 1,
+  "title": "亲密关系依恋风格",
+  "category": "love",
+  "theme": "pastel",
+  "cover": "依",
+  "description": "你在关系里的靠近与后退，是怎么发生的。",
+  "duration": "4 分钟",
+  "scoring": { "type": "weights" },
+  "questions": [
+    { "id": "q1", "text": "对方三个小时没回你消息，你会：", "options": [
+      { "id": "q1a", "text": "该干嘛干嘛，晚上自然会聊上", "score": { "secure": 2, "avoidant": 1 } },
+      { "id": "q1b", "text": "把聊天记录翻一遍，找自己哪句说错了", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q1c", "text": "干脆也不回，等他先开口", "score": { "avoidant": 2, "mixed": 1 } }
+    ] },
+    { "id": "q2", "text": "吵完架，你最想做的是：", "options": [
+      { "id": "q2a", "text": "先把话说开，谁对谁错不重要", "score": { "secure": 2, "anxious": 1 } },
+      { "id": "q2b", "text": "什么也不做，等他先来哄我", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q2c", "text": "嘴上说没事，心里已经开始记账", "score": { "mixed": 2, "avoidant": 1 } }
+    ] },
+    { "id": "q3", "text": "对方说「我们谈谈」，你的第一反应是：", "options": [
+      { "id": "q3a", "text": "好啊，什么时候，我把事排开", "score": { "secure": 2, "anxious": 1 } },
+      { "id": "q3b", "text": "心里咯噔一下，先想最坏的结果", "score": { "mixed": 2, "anxious": 1 } },
+      { "id": "q3c", "text": "能不能过两天，我还没准备好", "score": { "avoidant": 2, "mixed": 1 } }
+    ] },
+    { "id": "q4", "text": "关系稳定下来以后，你：", "options": [
+      { "id": "q4a", "text": "反而更不安，怕好日子不长久", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q4b", "text": "松了口气，终于有自己的空间了", "score": { "avoidant": 2, "secure": 1 } },
+      { "id": "q4c", "text": "一边觉得踏实，一边想找点事证明他还在意", "score": { "mixed": 2, "anxious": 1 } }
+    ] },
+    { "id": "q5", "text": "你生病的时候，最希望对方：", "options": [
+      { "id": "q5a", "text": "该忙忙他的，我自己能行，说一声就行", "score": { "avoidant": 2, "secure": 1 } },
+      { "id": "q5b", "text": "陪着，哪怕什么都不做", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q5c", "text": "直接买药过来，不用问我需不需要", "score": { "secure": 2, "anxious": 1 } }
+    ] },
+    { "id": "q6", "text": "对方说「你真好」，你会：", "options": [
+      { "id": "q6a", "text": "谢谢，我也这么觉得", "score": { "secure": 2 } },
+      { "id": "q6b", "text": "反复回味，然后想他是不是有事求我", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q6c", "text": "有点不好意思，赶紧岔开话题", "score": { "mixed": 2, "avoidant": 1 } }
+    ] },
+    { "id": "q7", "text": "对方要出差一周，你：", "options": [
+      { "id": "q7a", "text": "正好，把攒了半年的剧看完", "score": { "avoidant": 2, "secure": 1 } },
+      { "id": "q7b", "text": "会想他，但日子照样过", "score": { "secure": 2, "avoidant": 1 } },
+      { "id": "q7c", "text": "前三天很爽，第四天开始胡思乱想", "score": { "mixed": 2, "anxious": 1 } }
+    ] },
+    { "id": "q8", "text": "你难过的时候，通常：", "options": [
+      { "id": "q8a", "text": "发一条含糊的动态，等有人来问", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q8b", "text": "自己待着，谁也别来找我", "score": { "avoidant": 2, "mixed": 1 } },
+      { "id": "q8c", "text": "想说，又说不出口，最后说一句没事", "score": { "mixed": 2, "anxious": 1 } }
+    ] },
+    { "id": "q9", "text": "把伴侣介绍给朋友，你：", "options": [
+      { "id": "q9a", "text": "很自然，两拨人迟早要认识", "score": { "secure": 2, "anxious": 1 } },
+      { "id": "q9b", "text": "有点紧张，怕朋友看出问题", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q9c", "text": "不太想，感情是两个人的事", "score": { "avoidant": 2, "secure": 1 } }
+    ] },
+    { "id": "q10", "text": "对方情绪很低落，你会：", "options": [
+      { "id": "q10a", "text": "问他，要陪着还是要空间", "score": { "secure": 2, "avoidant": 1 } },
+      { "id": "q10b", "text": "一直问怎么了，问到他烦", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q10c", "text": "陪着，但心里也跟着沉下去", "score": { "mixed": 2, "anxious": 1 } }
+    ] },
+    { "id": "q11", "text": "有人对你说「你好像不太需要我」，你：", "options": [
+      { "id": "q11a", "text": "不是不需要，是我习惯自己扛", "score": { "avoidant": 2, "mixed": 1 } },
+      { "id": "q11b", "text": "那我讲清楚，我需要什么我直说", "score": { "secure": 2, "anxious": 1 } },
+      { "id": "q11c", "text": "心里一惊，怕他真的走", "score": { "mixed": 2, "anxious": 1 } }
+    ] },
+    { "id": "q12", "text": "关系里最让你害怕的是：", "options": [
+      { "id": "q12a", "text": "他不喜欢我了，只是还没说", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q12b", "text": "被管得太紧，喘不过气", "score": { "avoidant": 2, "anxious": 1 } },
+      { "id": "q12c", "text": "我靠得太近，会把关系弄坏", "score": { "mixed": 2, "avoidant": 1 } }
+    ] },
+    { "id": "q13", "text": "对方忘了你们的纪念日，你：", "options": [
+      { "id": "q13a", "text": "直接说我不高兴，然后一起补过", "score": { "secure": 2, "anxious": 1 } },
+      { "id": "q13b", "text": "不说，等他自己想起来", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q13c", "text": "算了，这种日子本来也没什么意义", "score": { "avoidant": 2, "mixed": 1 } }
+    ] },
+    { "id": "q14", "text": "深夜一个人，你最容易想：", "options": [
+      { "id": "q14a", "text": "明天吃什么", "score": { "secure": 2, "avoidant": 1 } },
+      { "id": "q14b", "text": "他今天那句话，到底什么意思", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q14c", "text": "我是不是根本不适合谈恋爱", "score": { "mixed": 2, "avoidant": 1 } }
+    ] },
+    { "id": "q15", "text": "对方想看你的手机，你：", "options": [
+      { "id": "q15a", "text": "可以看，但我也想看看你的", "score": { "secure": 2, "anxious": 1 } },
+      { "id": "q15b", "text": "不愿意，这是我的边界", "score": { "avoidant": 2, "secure": 1 } },
+      { "id": "q15c", "text": "给了，但心里开始不舒服", "score": { "mixed": 2, "anxious": 1 } }
+    ] },
+    { "id": "q16", "text": "你说完「我有点喜欢你」之后，最可能：", "options": [
+      { "id": "q16a", "text": "盯着手机等回复，一秒像一年", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q16b", "text": "马上补一句「开玩笑的」", "score": { "avoidant": 2, "mixed": 1 } },
+      { "id": "q16c", "text": "说完就后悔，觉得自己暴露太多", "score": { "mixed": 2, "anxious": 1 } }
+    ] },
+    { "id": "q17", "text": "你们冷战了两天，你会：", "options": [
+      { "id": "q17a", "text": "主动开口，冷战太浪费日子", "score": { "secure": 2, "anxious": 1 } },
+      { "id": "q17b", "text": "等他先低头，不然显得我卑微", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q17c", "text": "冷战挺好，清净", "score": { "avoidant": 2, "secure": 1 } }
+    ] },
+    { "id": "q18", "text": "对方说「我需要一点空间」，你：", "options": [
+      { "id": "q18a", "text": "好，我不打扰，你需要就找我", "score": { "secure": 2, "avoidant": 1 } },
+      { "id": "q18b", "text": "是不是我做错了什么", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q18c", "text": "嘴上答应，心里已经开始准备最坏的结果", "score": { "mixed": 2, "anxious": 1 } }
+    ] },
+    { "id": "q19", "text": "你觉得最舒服的距离是：", "options": [
+      { "id": "q19a", "text": "各过各的，但知道对方在", "score": { "secure": 2, "avoidant": 1 } },
+      { "id": "q19b", "text": "最好每天都能见到，随时找得到", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q19c", "text": "近一点怕腻，远一点怕淡", "score": { "mixed": 2, "anxious": 1 } }
+    ] },
+    { "id": "q20", "text": "如果这段关系结束，你：", "options": [
+      { "id": "q20a", "text": "会反复想自己哪里不够好", "score": { "anxious": 2, "mixed": 1 } },
+      { "id": "q20b", "text": "删掉所有东西，往前看", "score": { "avoidant": 2, "secure": 1 } },
+      { "id": "q20c", "text": "过一阵才发现，自己其实早就知道", "score": { "mixed": 2, "avoidant": 1 } }
+    ] }
+  ],
+  "results": [
+    { "id": "secure", "seal": "安", "title": "安全型", "tag": "稳得住的关系", "subtitle": "我可以靠近你，也可以自己站着", "summary": "你相信关系经得起说真话，也经得起各自忙。", "traits": ["能直接说出自己需要什么", "不怕短暂的疏远", "吵完架愿意先开口"], "strengths": ["情绪稳定，能给人安全感", "边界清楚，不消耗别人", "修得快，不翻旧账"], "matchingReason": "在「没回消息」「吵架」「要空间」这些场景里，你更多选了先稳住自己、再沟通的那一边。", "easterEgg": "你不是天生不慌，你只是学会了先深呼吸三次。", "shareText": "我不需要你一直看着我，但我知道你在。" },
+    { "id": "anxious", "seal": "念", "title": "焦虑型", "tag": "一直在确认", "subtitle": "我不是要控制你，我只是想确认你还在", "summary": "你对关系的风吹草动格外灵敏，因为你在意得太用力。", "traits": ["很会察觉语气里那一点点变化", "容易把沉默读成否定", "需要明确的回应才安心"], "strengths": ["投入、真诚，不藏着", "共情细，能接住别人的情绪", "愿意为关系花力气"], "matchingReason": "在「他回得慢」「纪念日」「要不要先低头」这些题里，你更多选了想确认、想被看见的那一边。", "easterEgg": "你打了一大段话，最后发出去的是一个「嗯」。", "shareText": "我不是要控制你，我只是想确认你还在。" },
+    { "id": "avoidant", "seal": "退", "title": "回避型", "tag": "习惯自己扛", "subtitle": "我不是不在乎，我只是不擅长被看见", "summary": "你把独立练成了本能，靠近的时候会先退半步。", "traits": ["情绪习惯自己消化", "被追问的时候很想逃", "需要很多自己的空间"], "strengths": ["抗压强，不乱摊派情绪", "不轻易依赖，也不轻易绑架", "冷静，关键时刻靠得住"], "matchingReason": "在「生病」「冷战」「介绍给朋友」这些题里，你更多选了留一点距离、自己处理的那一边。", "easterEgg": "你说「我没事」的时候，通常有事。", "shareText": "我不是不在乎，我只是不擅长被看见。" },
+    { "id": "mixed", "seal": "摇", "title": "混乱型", "tag": "又靠近又后退", "subtitle": "我想要你，也怕真的得到", "summary": "你心里同时住着「想被抱住」和「快跑」两个声音。", "traits": ["靠近之后又想撤一步", "被冷落时又忍不住去追", "情绪起伏大，自己也被绕进去"], "strengths": ["感受力强，看得见关系的复杂", "一旦觉得安全，投入得很深", "对人的洞察是真的"], "matchingReason": "在同类场景里，你有时想靠近、有时想退出，答案常常前后不一致，那正是你的方式。", "easterEgg": "你最想要的，是一个不会因为你摇摆就走的人。", "shareText": "我想要你，也怕真的得到。" }
+  ]
+}

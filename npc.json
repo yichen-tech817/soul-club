@@ -1,0 +1,545 @@
+{
+  "id": "npc",
+  "version": 1,
+  "title": "NPC 感指数测试",
+  "category": "abstract",
+  "theme": "candy",
+  "cover": "NPC",
+  "description": "在别人的故事里，你是主线角色、隐藏 BOSS，还是那个站在街角重复同一句话的人？",
+  "duration": "2 分钟",
+  "scoring": {
+    "type": "weights"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "text": "一群人决定去哪吃饭，你：",
+      "options": [
+        {
+          "id": "q1a",
+          "text": "直接定，别磨叽",
+          "score": {
+            "protagonist": 2,
+            "boss": 1
+          }
+        },
+        {
+          "id": "q1b",
+          "text": "都行，你们定",
+          "score": {
+            "passerby": 2,
+            "savepoint": 1
+          }
+        },
+        {
+          "id": "q1c",
+          "text": "提一个所有人都没想到的地方",
+          "score": {
+            "easteregg": 2,
+            "sidequest": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "你的存在感最强的时刻是：",
+      "options": [
+        {
+          "id": "q2a",
+          "text": "关键时刻一句话镇场",
+          "score": {
+            "boss": 2,
+            "protagonist": 1
+          }
+        },
+        {
+          "id": "q2b",
+          "text": "帮别人解决麻烦的时候",
+          "score": {
+            "guide": 2,
+            "savepoint": 1
+          }
+        },
+        {
+          "id": "q2c",
+          "text": "好像没有，我一直挺安静",
+          "score": {
+            "passerby": 2,
+            "sidequest": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "别人对你的第一印象通常是：",
+      "options": [
+        {
+          "id": "q3a",
+          "text": "这人挺有主意的",
+          "score": {
+            "protagonist": 2,
+            "boss": 1
+          }
+        },
+        {
+          "id": "q3b",
+          "text": "挺好相处的",
+          "score": {
+            "savepoint": 2,
+            "guide": 1
+          }
+        },
+        {
+          "id": "q3c",
+          "text": "有点神秘，看不透",
+          "score": {
+            "easteregg": 2,
+            "boss": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "你更愿意：",
+      "options": [
+        {
+          "id": "q4a",
+          "text": "当那个写剧本的人",
+          "score": {
+            "protagonist": 2,
+            "boss": 1
+          }
+        },
+        {
+          "id": "q4b",
+          "text": "当那个在旁边看的人",
+          "score": {
+            "passerby": 2,
+            "easteregg": 1
+          }
+        },
+        {
+          "id": "q4c",
+          "text": "当那个别人需要时就在的人",
+          "score": {
+            "savepoint": 2,
+            "guide": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "新的团队里，你通常：",
+      "options": [
+        {
+          "id": "q5a",
+          "text": "很快就成了核心",
+          "score": {
+            "protagonist": 2,
+            "guide": 1
+          }
+        },
+        {
+          "id": "q5b",
+          "text": "默默把事做好",
+          "score": {
+            "sidequest": 2,
+            "savepoint": 1
+          }
+        },
+        {
+          "id": "q5c",
+          "text": "谁都不认识，也不着急",
+          "score": {
+            "passerby": 2,
+            "easteregg": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "你手机里最常出现的通知是：",
+      "options": [
+        {
+          "id": "q6a",
+          "text": "有人问我这事怎么办",
+          "score": {
+            "guide": 2,
+            "savepoint": 1
+          }
+        },
+        {
+          "id": "q6b",
+          "text": "群里的热闹，但我很少回",
+          "score": {
+            "passerby": 2,
+            "sidequest": 1
+          }
+        },
+        {
+          "id": "q6c",
+          "text": "几乎没有通知",
+          "score": {
+            "dungeonboss": 2,
+            "boss": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "text": "如果人生有隐藏任务，你的会是：",
+      "options": [
+        {
+          "id": "q7a",
+          "text": "帮一个陌生人改变命运",
+          "score": {
+            "guide": 2,
+            "savepoint": 1
+          }
+        },
+        {
+          "id": "q7b",
+          "text": "在某天突然爆发",
+          "score": {
+            "boss": 2,
+            "protagonist": 1
+          }
+        },
+        {
+          "id": "q7c",
+          "text": "被某个人偶然发现",
+          "score": {
+            "easteregg": 2,
+            "sidequest": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "text": "你怎么看待被忽略：",
+      "options": [
+        {
+          "id": "q8a",
+          "text": "不舒服，我会刷存在感",
+          "score": {
+            "protagonist": 2,
+            "boss": 1
+          }
+        },
+        {
+          "id": "q8b",
+          "text": "挺好，省事",
+          "score": {
+            "passerby": 2,
+            "easteregg": 1
+          }
+        },
+        {
+          "id": "q8c",
+          "text": "无所谓，我本来也没想说",
+          "score": {
+            "sidequest": 2,
+            "boss": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "text": "别人讲起你，最可能说：",
+      "options": [
+        {
+          "id": "q9a",
+          "text": "那家伙挺厉害的",
+          "score": {
+            "boss": 2,
+            "protagonist": 1
+          }
+        },
+        {
+          "id": "q9b",
+          "text": "他人很好",
+          "score": {
+            "savepoint": 2,
+            "guide": 1
+          }
+        },
+        {
+          "id": "q9c",
+          "text": "哦，他啊",
+          "score": {
+            "passerby": 2,
+            "easteregg": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "text": "遇到冲突，你通常：",
+      "options": [
+        {
+          "id": "q10a",
+          "text": "正面解决",
+          "score": {
+            "protagonist": 2,
+            "boss": 1
+          }
+        },
+        {
+          "id": "q10b",
+          "text": "当和事佬",
+          "score": {
+            "savepoint": 2,
+            "guide": 1
+          }
+        },
+        {
+          "id": "q10c",
+          "text": "消失一阵子",
+          "score": {
+            "passerby": 2,
+            "easteregg": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "text": "你更享受：",
+      "options": [
+        {
+          "id": "q11a",
+          "text": "被人需要",
+          "score": {
+            "guide": 2,
+            "savepoint": 1
+          }
+        },
+        {
+          "id": "q11b",
+          "text": "被人低估后翻盘",
+          "score": {
+            "dungeonboss": 2,
+            "sidequest": 1
+          }
+        },
+        {
+          "id": "q11c",
+          "text": "没人管我",
+          "score": {
+            "passerby": 2,
+            "easteregg": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "text": "如果这段人生有旁白，你的那句是：",
+      "options": [
+        {
+          "id": "q12a",
+          "text": "他改变了这里的规则",
+          "score": {
+            "protagonist": 2,
+            "boss": 1
+          }
+        },
+        {
+          "id": "q12b",
+          "text": "他一直都在，只是你没注意",
+          "score": {
+            "savepoint": 2,
+            "sidequest": 1
+          }
+        },
+        {
+          "id": "q12c",
+          "text": "他后来去了哪里，没人知道",
+          "score": {
+            "easteregg": 2,
+            "passerby": 1
+          }
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "protagonist",
+      "seal": "主",
+      "title": "主线角色",
+      "tag": "自己写剧本",
+      "subtitle": "你走到哪，剧情就跟到哪",
+      "summary": "你不太会等别人安排，你更习惯自己把局面推着走。",
+      "traits": [
+        "主动",
+        "有主见",
+        "不太能忍受被动"
+      ],
+      "strengths": [
+        "推动事情",
+        "吸引资源",
+        "在混乱里定方向"
+      ],
+      "matchingReason": "你在决定、冲突、存在感这些题上，几乎都选了更主动的那一边。",
+      "easterEgg": "你也会累，但你不习惯让人看见。",
+      "shareText": "剧本我自己写，你们负责看。"
+    },
+    {
+      "id": "boss",
+      "seal": "隐",
+      "title": "隐藏 BOSS",
+      "tag": "不鸣则已",
+      "subtitle": "平时不出声，一出手就收场",
+      "summary": "你的能量是蓄着的，不到时候不亮出来。",
+      "traits": [
+        "低调",
+        "爆发力强",
+        "被人低估时最舒服"
+      ],
+      "strengths": [
+        "关键时刻的能力",
+        "忍耐",
+        "一击致命"
+      ],
+      "matchingReason": "你在「被忽略」「突然爆发」「被低估」这些选项上，几乎都选了同一边。",
+      "easterEgg": "你不是没脾气，是在等性价比最高的时机。",
+      "shareText": "别急，我还没认真。"
+    },
+    {
+      "id": "sidequest",
+      "seal": "支",
+      "title": "支线 NPC",
+      "tag": "有自己的小宇宙",
+      "subtitle": "你没在主线里，但你有自己的故事",
+      "summary": "你不抢戏，但你的生活密度不比任何人低。",
+      "traits": [
+        "自洽",
+        "有小圈子",
+        "不爱解释"
+      ],
+      "strengths": [
+        "独立",
+        "专注",
+        "把小事过出滋味"
+      ],
+      "matchingReason": "你总选「默默把事做好」「无所谓」这类答案。",
+      "easterEgg": "你的支线，比主线好看多了。",
+      "shareText": "主线不带上我，我自己开一条。"
+    },
+    {
+      "id": "passerby",
+      "seal": "路",
+      "title": "路人甲",
+      "tag": "背景板但自在",
+      "subtitle": "你不想被写进任何人的剧本",
+      "summary": "你对「被看见」没有执念，这反而让你轻松。",
+      "traits": [
+        "低存在感",
+        "怕麻烦",
+        "不爱社交"
+      ],
+      "matchingReason": "你在大部分题里都选了「都行」「无所谓」「消失一阵」。",
+      "easterEgg": "你以为自己是背景板，其实有人一直在看你。",
+      "shareText": "别找我，我在过自己的日子。",
+      "strengths": [
+        "自在",
+        "不内耗",
+        "观察力"
+      ]
+    },
+    {
+      "id": "savepoint",
+      "seal": "存",
+      "title": "存档点",
+      "tag": "让人安心",
+      "subtitle": "你在，别人就敢往前走",
+      "summary": "你提供的不是热闹，是安全感。",
+      "traits": [
+        "稳定",
+        "可靠",
+        "不太表达需求"
+      ],
+      "strengths": [
+        "兜底",
+        "陪伴",
+        "让人放松"
+      ],
+      "matchingReason": "你在「被人需要」「和事佬」这些选项上，几乎都点头。",
+      "easterEgg": "你救了很多人，但没人给你存档。",
+      "shareText": "你往前走吧，我在后面。"
+    },
+    {
+      "id": "guide",
+      "seal": "导",
+      "title": "新手村向导",
+      "tag": "带人上路",
+      "subtitle": "你总在教别人怎么玩这个游戏",
+      "summary": "你对「帮别人少走弯路」有一种天然的耐心。",
+      "traits": [
+        "热心",
+        "爱解释",
+        "容易操心"
+      ],
+      "strengths": [
+        "教学",
+        "耐心",
+        "把复杂讲简单"
+      ],
+      "matchingReason": "你在「帮别人解决麻烦」「有人问我怎么办」这些题上，几乎都不拒绝。",
+      "easterEgg": "你教了所有人，自己那关还没过。",
+      "shareText": "来，我教你，别怕。"
+    },
+    {
+      "id": "dungeonboss",
+      "seal": "关",
+      "title": "副本 BOSS",
+      "tag": "只在关键时刻出现",
+      "subtitle": "平时找不到你，出事第一个想到你",
+      "summary": "你不常出现，但你的出现通常意味着事情严重了。",
+      "traits": [
+        "神秘",
+        "能力强",
+        "不爱社交"
+      ],
+      "strengths": [
+        "解决难题",
+        "抗压",
+        "关键时刻可靠"
+      ],
+      "matchingReason": "你在「几乎没有通知」「突然爆发」这些选项上，几乎都选了同一边。",
+      "easterEgg": "你不是高冷，是懒得寒暄。",
+      "shareText": "叫我干嘛，出什么事了。"
+    },
+    {
+      "id": "easteregg",
+      "seal": "彩",
+      "title": "彩蛋 NPC",
+      "tag": "隐藏惊喜",
+      "subtitle": "你得走到某个角落，才会遇到我",
+      "summary": "你不适合被安排在主线上，你适合被偶然发现。",
+      "traits": [
+        "有趣",
+        "跳脱",
+        "不按常理"
+      ],
+      "strengths": [
+        "制造惊喜",
+        "反差感",
+        "让人记住"
+      ],
+      "matchingReason": "你总选「提一个所有人都没想到的」「消失一阵子」这类答案。",
+      "easterEgg": "你消失的时候，才是别人开始找你的时候。",
+      "shareText": "我不是路人，我是隐藏关卡。"
+    }
+  ]
+}

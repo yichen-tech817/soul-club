@@ -1,0 +1,127 @@
+{
+  "id": "history",
+  "version": 1,
+  "title": "中国历史人物匹配",
+  "category": "fantasy",
+  "theme": "ink",
+  "cover": "史",
+  "description": "你的处事风格，更接近哪一位历史人物。",
+  "duration": "3 分钟",
+  "scoring": { "type": "weights" },
+  "questions": [
+    { "id": "q1", "text": "周末突然空出一整天，你最先想做的事是：", "options": [
+      { "id": "q1a", "text": "出门走走，走到哪算哪", "score": { "xu-xiake": 2, "li-bai": 1 } },
+      { "id": "q1b", "text": "睡到自然醒，再慢慢弄点吃的", "score": { "tao-yuanming": 2, "su-shi": 1 } },
+      { "id": "q1c", "text": "把积压的事一次性清完", "score": { "zhuge-liang": 2, "li-shimin": 1 } }
+    ] },
+    { "id": "q2", "text": "一群人要做一个决定，吵了半小时还没结果，你：", "options": [
+      { "id": "q2a", "text": "直接拍板，先按这个来，错了再改", "score": { "li-shimin": 2, "wu-zetian": 1 } },
+      { "id": "q2b", "text": "把每个人的诉求记下来，找一个大家都能接受的", "score": { "zhang-liang": 2, "zhuge-liang": 1 } },
+      { "id": "q2c", "text": "不表态，等大家吵完，再看谁占上风", "score": { "wang-wei": 2, "zhang-liang": 1 } }
+    ] },
+    { "id": "q3", "text": "被人当面说「你不行」，你：", "options": [
+      { "id": "q3a", "text": "当场就想证明给他看", "score": { "xin-qiji": 2, "jing-ke": 1 } },
+      { "id": "q3b", "text": "记下来，等有一天让他自己看见", "score": { "han-xin": 2, "wu-zetian": 1 } },
+      { "id": "q3c", "text": "笑一下，心里把这个人往后挪了挪", "score": { "su-shi": 2, "wang-wei": 1 } }
+    ] },
+    { "id": "q4", "text": "你做一件事的动力，最接近哪一种：", "options": [
+      { "id": "q4a", "text": "有个非我不可的位置在等我", "score": { "zhuge-liang": 2, "li-shimin": 1 } },
+      { "id": "q4b", "text": "我想看看自己到底能做到多大", "score": { "wu-zetian": 2, "han-xin": 1 } },
+      { "id": "q4c", "text": "有趣，光是这件事本身就有趣", "score": { "xu-xiake": 2, "li-bai": 1 } }
+    ] },
+    { "id": "q5", "text": "计划被临时打乱，你：", "options": [
+      { "id": "q5a", "text": "立刻重排，新的顺序几分钟就出来", "score": { "li-shimin": 2, "zhang-liang": 1 } },
+      { "id": "q5b", "text": "有点烦，但先把眼前这一步做好", "score": { "zhuge-liang": 2, "xin-qiji": 1 } },
+      { "id": "q5c", "text": "那就算了，换个方向也挺好", "score": { "tao-yuanming": 2, "xu-xiake": 1 } }
+    ] },
+    { "id": "q6", "text": "需要在一个谁也不认识的场合待三个小时，你：", "options": [
+      { "id": "q6a", "text": "找个角落，先看别人怎么玩", "score": { "wang-wei": 2, "zhang-liang": 1 } },
+      { "id": "q6b", "text": "主动找人搭话，很快就熟了", "score": { "li-bai": 2, "li-shimin": 1 } },
+      { "id": "q6c", "text": "观察谁说了算，再决定跟谁聊", "score": { "wu-zetian": 2, "zhang-liang": 1 } }
+    ] },
+    { "id": "q7", "text": "你更容易因为什么和人翻脸：", "options": [
+      { "id": "q7a", "text": "对方拿我当傻子", "score": { "jing-ke": 2, "xin-qiji": 1 } },
+      { "id": "q7b", "text": "对方不守约定", "score": { "han-xin": 2, "jing-ke": 1 } },
+      { "id": "q7c", "text": "对方踩着别人往上走", "score": { "xin-qiji": 2, "zhuge-liang": 1 } }
+    ] },
+    { "id": "q8", "text": "一件事你做了很久，还是没成，你：", "options": [
+      { "id": "q8a", "text": "换条路，沉没成本不算成本", "score": { "zhang-liang": 2, "xu-xiake": 1 } },
+      { "id": "q8b", "text": "再加一把劲，我还没到极限", "score": { "xin-qiji": 2, "zhuge-liang": 1 } },
+      { "id": "q8c", "text": "收起来，先过自己的日子", "score": { "tao-yuanming": 2, "wang-wei": 1 } }
+    ] },
+    { "id": "q9", "text": "别人夸你，你最受用的是哪一句：", "options": [
+      { "id": "q9a", "text": "这事换别人真做不成", "score": { "han-xin": 2, "wu-zetian": 1 } },
+      { "id": "q9b", "text": "你这人真有意思", "score": { "li-bai": 2, "su-shi": 1 } },
+      { "id": "q9c", "text": "跟你在一起很安心", "score": { "wang-wei": 2, "tao-yuanming": 1 } }
+    ] },
+    { "id": "q10", "text": "手里多出一笔闲钱，你更愿意：", "options": [
+      { "id": "q10a", "text": "拿去换一段没去过的路", "score": { "xu-xiake": 2, "li-bai": 1 } },
+      { "id": "q10b", "text": "存着，等一个值得出手的时机", "score": { "li-shimin": 2, "zhang-liang": 1 } },
+      { "id": "q10c", "text": "花在吃和住上，日子要过得像样", "score": { "su-shi": 2, "tao-yuanming": 1 } }
+    ] },
+    { "id": "q11", "text": "你希望别人记住你的哪一面：", "options": [
+      { "id": "q11a", "text": "我做成过什么", "score": { "li-shimin": 2, "wu-zetian": 1 } },
+      { "id": "q11b", "text": "我这个人本身", "score": { "li-bai": 2, "su-shi": 1 } },
+      { "id": "q11c", "text": "我在最难的时候没退", "score": { "jing-ke": 2, "xin-qiji": 1 } }
+    ] },
+    { "id": "q12", "text": "遇到一个比你强很多的人，你：", "options": [
+      { "id": "q12a", "text": "想办法靠近他，学他的方法", "score": { "han-xin": 2, "zhang-liang": 1 } },
+      { "id": "q12b", "text": "心里较劲，先记下差距", "score": { "wu-zetian": 2, "xin-qiji": 1 } },
+      { "id": "q12c", "text": "欣赏就好，不必成为他", "score": { "wang-wei": 2, "tao-yuanming": 1 } }
+    ] },
+    { "id": "q13", "text": "夜里睡不着，你脑子里转的通常是：", "options": [
+      { "id": "q13a", "text": "明天那件事还有哪几处没对", "score": { "zhuge-liang": 2, "li-shimin": 1 } },
+      { "id": "q13b", "text": "很久以前某个没说出口的瞬间", "score": { "wang-wei": 2, "su-shi": 1 } },
+      { "id": "q13c", "text": "某个我还没去过的地方", "score": { "xu-xiake": 2, "li-bai": 1 } }
+    ] },
+    { "id": "q14", "text": "在一个团队里，最合适你的位置是：", "options": [
+      { "id": "q14a", "text": "定方向的那个人", "score": { "li-shimin": 2, "wu-zetian": 1 } },
+      { "id": "q14b", "text": "把方案算到最细的那个人", "score": { "zhang-liang": 2, "zhuge-liang": 1 } },
+      { "id": "q14c", "text": "冲在最前面、把气氛带起来的那个人", "score": { "jing-ke": 2, "xin-qiji": 1 } }
+    ] },
+    { "id": "q15", "text": "你怎么处理「不甘心」这种情绪：", "options": [
+      { "id": "q15a", "text": "把它变成下一步的计划", "score": { "han-xin": 2, "zhang-liang": 1 } },
+      { "id": "q15b", "text": "把它写成点什么，或者唱出来", "score": { "xin-qiji": 2, "li-bai": 1 } },
+      { "id": "q15c", "text": "承认它，然后该干嘛干嘛", "score": { "su-shi": 2, "tao-yuanming": 1 } }
+    ] },
+    { "id": "q16", "text": "一个很亲近的人误解了你，你：", "options": [
+      { "id": "q16a", "text": "解释一遍，说不通就不再解释", "score": { "jing-ke": 2, "wang-wei": 1 } },
+      { "id": "q16b", "text": "先把事情做完，时间会说明", "score": { "han-xin": 2, "zhuge-liang": 1 } },
+      { "id": "q16c", "text": "找个晚上，好好聊一次", "score": { "su-shi": 2, "li-shimin": 1 } }
+    ] },
+    { "id": "q17", "text": "如果必须在一个地方待上十年，你选：", "options": [
+      { "id": "q17a", "text": "热闹的、每天都有新事的地方", "score": { "li-bai": 2, "li-shimin": 1 } },
+      { "id": "q17b", "text": "安静的、能看见山的地方", "score": { "wang-wei": 2, "tao-yuanming": 1 } },
+      { "id": "q17c", "text": "哪里都行，只要还能出发", "score": { "xu-xiake": 2, "jing-ke": 1 } }
+    ] },
+    { "id": "q18", "text": "你怎么看待「规则」这件事：", "options": [
+      { "id": "q18a", "text": "规则是给大多数人用的，我想改它", "score": { "wu-zetian": 2, "han-xin": 1 } },
+      { "id": "q18b", "text": "规则能省很多事，我按它来", "score": { "zhuge-liang": 2, "li-shimin": 1 } },
+      { "id": "q18c", "text": "能绕就绕，不必硬碰", "score": { "zhang-liang": 2, "su-shi": 1 } }
+    ] },
+    { "id": "q19", "text": "你身上最拧巴的地方是：", "options": [
+      { "id": "q19a", "text": "想被看见，又怕被看穿", "score": { "xin-qiji": 2, "li-bai": 1 } },
+      { "id": "q19b", "text": "什么都算得很清，还是不甘心", "score": { "zhang-liang": 2, "han-xin": 1 } },
+      { "id": "q19c", "text": "明明可以争，却先退了", "score": { "tao-yuanming": 2, "wang-wei": 1 } }
+    ] },
+    { "id": "q20", "text": "很多年以后，你希望自己的结局是：", "options": [
+      { "id": "q20a", "text": "功成，身退，不留尾巴", "score": { "zhang-liang": 2, "tao-yuanming": 1 } },
+      { "id": "q20b", "text": "倒在自己认的那件事上", "score": { "zhuge-liang": 2, "jing-ke": 1 } },
+      { "id": "q20c", "text": "还在路上，还没走完", "score": { "xu-xiake": 2, "li-bai": 1 } }
+    ] }
+  ],
+  "results": [
+    { "id": "su-shi", "seal": "苏", "title": "苏轼", "tag": "把日子过成诗", "subtitle": "此心安处是吾乡", "summary": "你有一种把苦日子也过出滋味的能力，这比顺风顺水更难。", "traits": ["情绪消化得比谁都快", "对吃住有真讲究", "不跟命运硬碰，但也不认输"], "strengths": ["抗打击，摔了能自己爬起来", "会生活，能把寻常日子过热", "在身边人崩的时候稳住场"], "matchingReason": "在「被否定」「钱怎么花」「怎么处理不甘心」这几题上，你都选了更松的那一边。", "easterEgg": "你被扔到哪儿，都能先找到当地最好吃的那家店。", "shareText": "此心安处，就是我的老家。" },
+    { "id": "li-shimin", "seal": "民", "title": "李世民", "tag": "天生的决策者", "subtitle": "先把事定下来，再谈对错", "summary": "在一团乱里，你最先做的是让事情重新有一个方向。", "traits": ["决策快，不怕担后果", "看人准，敢用比自己强的人", "对低效的容忍度极低"], "strengths": ["定方向，把散的人拢到一起", "压力越大越清醒", "能让比他强的人心甘情愿跟着走"], "matchingReason": "在「谁拍板」「团队位置」「希望被记住哪一面」这几题里，你都站在最前面。", "easterEgg": "你开会时最常说的一句是「那就这么定」。", "shareText": "别争了，先按这个来，错了算我的。" },
+    { "id": "zhang-liang", "seal": "谋", "title": "张良", "tag": "站在幕后的那个人", "subtitle": "我不出手，我只让事情朝我要的方向走", "summary": "你更相信方法，而不是力气。", "traits": ["习惯想三步以后", "不爱站在灯下", "懂得什么时候该收"], "strengths": ["布局，让复杂的事自己走到位", "看人准，知道谁该放什么位置", "功成之后退得干净"], "matchingReason": "在「怎么说服人」「怎么看待规则」「什么结局最好」这几题上，你都选了绕一步。", "easterEgg": "你早就想好了退路，只是一直没说出口。", "shareText": "功劳给你，我要的是结果。" },
+    { "id": "li-bai", "seal": "白", "title": "李白", "tag": "不肯被安排", "subtitle": "人生得意须尽欢", "summary": "你对自由的渴望，一直大过对安稳的渴望。", "traits": ["情绪浓度高，藏不住", "说走就走，讨厌被定义", "在人群里自带光"], "strengths": ["感染力，能把一桌人点着", "想象力，敢想别人不敢想的", "不被场面吓住"], "matchingReason": "在「突然有空」「陌生场合」「愿意待在哪里」这几题里，你都挑了更远的那一边。", "easterEgg": "你的旅行计划，通常是在路上才定下来的。", "shareText": "我不是不稳，我是不想稳。" },
+    { "id": "jing-ke", "seal": "荆", "title": "荆轲", "tag": "认死理的人", "subtitle": "答应的事，我拿命去还", "summary": "你身上有一种不太划算的义气，可你就是改不掉。", "traits": ["把承诺看得比得失重", "不计成本，说做就做", "关键时刻不退"], "strengths": ["忠诚，让人敢把后背交给你", "胆量，别人犹豫时你已经动了", "在难处不撒手"], "matchingReason": "在「为什么翻脸」「希望被记住什么」「被误解怎么办」这几题里，你都选了最硬的那条。", "easterEgg": "你答应别人的事，比答应自己的记得清。", "shareText": "我知道不划算，但我答应了。" },
+    { "id": "han-xin", "seal": "忍", "title": "韩信", "tag": "忍到最后一击", "subtitle": "我不是怕，我是在等", "summary": "你能把委屈存起来，换成以后的本钱。", "traits": ["忍得住，也记得住", "目标感强过自尊", "对机会的嗅觉很灵"], "strengths": ["抗压，能在低处待很久", "一出手就要结果", "把劣势熬成筹码"], "matchingReason": "在「被说不行」「面对强者」「处理不甘心」这几题里，你都选了先咽下去。", "easterEgg": "你嘴上说算了，心里那笔账一直没销。", "shareText": "我不是不敢，我是在等一个更好的时机。" },
+    { "id": "tao-yuanming", "seal": "隐", "title": "陶渊明", "tag": "主动退场", "subtitle": "不为五斗米折腰", "summary": "你不是躺平，你是想明白了什么叫不值得。", "traits": ["边界清楚，不勉强自己", "对热闹保持距离", "喜欢简单、具体的生活"], "strengths": ["自洽，不靠别人的评价活着", "不内耗，说放下就放下", "守得住自己想要的日子"], "matchingReason": "在「计划被打乱」「事情没成」「愿意待在哪里」这几题里，你都选了往回收。", "easterEgg": "你辞职的念头，通常比辞职这件事早出现三年。", "shareText": "我不是放弃，我是算过了，不划算。" },
+    { "id": "wang-wei", "seal": "静", "title": "王维", "tag": "安静地看得清", "subtitle": "行到水穷处，坐看云起时", "summary": "你习惯退半步，先看清楚，再决定说不说。", "traits": ["观察细，记得住别人的小动作", "不爱解释，也不爱争辩", "对分寸和美感敏感"], "strengths": ["分寸感，知道话说到哪儿停", "审美在线，做东西有质感", "情绪稳定，是人群里的缓冲"], "matchingReason": "在「陌生场合」「被夸哪一句」「夜里想什么」这几题里，你都选了更安静的那一边。", "easterEgg": "你在一群人里话最少，回去写得最多。", "shareText": "我没说话，不代表我没看见。" },
+    { "id": "xin-qiji", "seal": "剑", "title": "辛弃疾", "tag": "心里有一把没放下的剑", "subtitle": "想当年，金戈铁马", "summary": "你身上一直有一股没使完的劲，它让你比谁都活得用力。", "traits": ["热血，看不惯就想动手", "不甘心，旧事能记很多年", "责任感压过个人得失"], "strengths": ["行动力，别人还在想你已经出发", "号召力，能带着一群人往前", "扛得住事，越难越不肯退"], "matchingReason": "在「被说不行」「最拧巴的地方」「怎么处理不甘」这几题里，你都选了往前顶。", "easterEgg": "你喝多了，会聊起一件很久以前没做成的事。", "shareText": "我不是放不下，我是还没打完。" },
+    { "id": "wu-zetian", "seal": "权", "title": "武则天", "tag": "自己写规则", "subtitle": "你们定的规矩，我可以改", "summary": "你不接受别人给你安排好的位置，哪怕那个位置很舒服。", "traits": ["掌控欲强，讨厌被安排", "目标明确，不在意评价", "记性好，尤其记仇"], "strengths": ["魄力，敢做别人不敢做的决定", "执行力，定了就推到底", "打破天花板的那股狠劲"], "matchingReason": "在「谁拍板」「怎么看待规则」「面对强者」这几题里，你都选了要主导。", "easterEgg": "你最讨厌听到的一句话是「你别太要强」。", "shareText": "位置不是留给我的，是我自己拿的。" },
+    { "id": "zhuge-liang", "seal": "忠", "title": "诸葛亮", "tag": "把责任背到底", "subtitle": "鞠躬尽瘁，死而后已", "summary": "你一旦答应，就会把这件事当成自己的命。", "traits": ["责任心过重，什么都想管", "追求周全，容不下明显漏洞", "很难真正放手"], "strengths": ["统筹，能把千头万绪理成一条线", "细节控，交给你的事不会掉地上", "值得托付，答应就等于做到"], "matchingReason": "在「空出一天」「团队位置」「希望什么结局」这几题里，你都选了最费心的那条。", "easterEgg": "你交接工作时，会写一份对方根本不看的文档。", "shareText": "我答应了，就得有人把它做完。" },
+    { "id": "xu-xiake", "seal": "游", "title": "徐霞客", "tag": "一辈子在路上", "subtitle": "丈夫当朝碧海而暮苍梧", "summary": "你对世界的好奇，大过对安稳的耐心。", "traits": ["好奇，见什么都想凑近看", "能吃苦，条件差也不抱怨", "不在意标准人生的时间表"], "strengths": ["探索，敢往没人走过的方向去", "适应力，换个环境照样活得下去", "一个人也能走很远"], "matchingReason": "在「突然有空」「钱怎么花」「待在哪里」这几题里，你都选了出发。", "easterEgg": "你收藏的地图，比你的存款多。", "shareText": "我没什么大志向，我就想去看看。" }
+  ]
+}
