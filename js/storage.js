@@ -23,6 +23,11 @@ export function tryUnlock(code) {
   return true;
 }
 
+// 服务端核销成功后直接标记解锁（不需要演示码）
+export function markUnlocked() {
+  safe(() => localStorage.setItem(K.unlock, '1'));
+}
+
 export function lockAgain() {
   safe(() => localStorage.removeItem(K.unlock));
 }

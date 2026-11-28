@@ -4,6 +4,7 @@ import { scoreTest } from './scoring.js';
 import { mountQuiz } from './quiz-engine.js';
 import { resultHTML } from './result-renderer.js';
 import { copyText, makeCard, downloadCanvas } from './share.js';
+import * as Ent from './entitlement.js';
 
 const THEMES = {
   default: ['#7b61ff', '#ff6ba6'],
@@ -395,17 +396,31 @@ function unlockView() {
       </section>
 
       <section class="detail-section">
-        <h3>演示说明</h3>
-        <p>当前是静态演示版，没有接真实支付。点「去支付」会提示输入演示兑换码，兑换码是 <b>SOUL2026</b>。
-        正式上线时，这一页会替换成服务端下单 + 支付回调 + 权益校验（详见项目文档第七节）。</p>
+        <h3>${Ent.configured() ? '怎么解锁' : '演示说明'}</h3>
+        ${Ent.configured()
+          ? '<p>购买后会收到一个兑换码，回到这一页输入即可解锁。权益绑定当前设备，换设备请联系客服重新绑定。</p>'
+          : '<p>当前是静态演示版，没有接真实支付。点「去支付」会提示输入演示兑换码，兑换码是 <b>SOUL2026</b>。正式上线时，这一页会替换成服务端下单 + 支付回调 + 权益校验（详见项目文档第七节）。</p>'}
       </section>
     </div>`;
 
   const pay = $('#pay');
   if (pay) {
-    pay.onclick = () => {
-      const code = prompt('演示模式：请输入兑换码（SOUL2026）');
+    pay.onclick = async () => {
+      const live = Ent.configured();
+      const code = prompt(live
+        ? '请输入兑换码（购买后会自动发货到你手上）'
+        : '演示模式：请输入兑换码（SOUL2026）');
       if (code === null) return;
+
+      if (live) {
+        pay.disabled = true;
+        const r = await Ent.redeem(code);
+        pay.disabled = false;
+        if (r.ok) { Store.markUnlocked(); toast('解锁成功，20 款测试随便玩'); go('/'); }
+        else toast(r.message);
+        return;
+      }
+
       if (Store.tryUnlock(code)) { toast('解锁成功，20 款测试随便玩'); go('/'); }
       else toast('兑换码不对，演示码是 SOUL2026');
     };
@@ -465,6 +480,11 @@ async function boot() {
   ]);
 
   router.start();
+
+  // 有服务端时校验一次权益：token 失效就收回解锁状态
+  Ent.verify().then((ok) => {
+    if (ok === false) { Store.lockAgain(); Ent.clearToken(); }
+  });
 }
 
 boot();

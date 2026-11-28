@@ -1,0 +1,15 @@
+name = "soul-lab-api"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+# 部署前用 `npx wrangler kv namespace create CODES` 生成，把 id 填这里
+[[kv_namespaces]]
+binding = "CODES"
+id = "把_CODES_的_id_填这里"
+
+# 同上：`npx wrangler kv namespace create ENTITLEMENTS`
+[[kv_namespaces]]
+binding = "ENTITLEMENTS"
+id = "把_ENTITLEMENTS_的_id_填这里"
+
+# 密钥不放这里，用 `npx wrangler secret put SECRET` 写入
