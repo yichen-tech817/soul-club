@@ -22,7 +22,7 @@ export function resultHTML(cfg, calc, { unlocked }) {
       当前是<b>免费预览</b>：你已看到结果标签和一句专属文案。
       解锁后可查看完整报告（性格底色、匹配理由、隐藏优势、趣味彩蛋、分享卡片）。
       <div class="cta-unlock">
-        <a class="btn primary small" href="#/unlock">解锁全部 20 款 · ¥5.99</a>
+        <a class="btn primary small" href="#/unlock">解锁全部 20 款 · ¥3.99</a>
         <a class="btn ghost small" href="#/unlock">我有兑换码</a>
       </div>
     </div>`;

@@ -6,13 +6,14 @@ import { fileURLToPath } from 'node:url';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const n = Number(process.argv[2] || 100);
+const prefix = String(process.argv[3] || "SL").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6) || "SL";
 
 // 去掉了容易看错的 I O 0 1
 const ABC = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 const block = () => Array.from({ length: 4 }, () => ABC[Math.floor(Math.random() * ABC.length)]).join('');
 
 const set = new Set();
-while (set.size < n) set.add(`SL-${block()}-${block()}`);
+while (set.size < n) set.add(`${prefix}-${block()}-${block()}`);
 const codes = [...set];
 
 fs.writeFileSync(path.join(HERE, 'codes.txt'), codes.join('\n') + '\n');

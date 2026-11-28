@@ -234,7 +234,7 @@ async function detailView({ id }) {
         </div>
         <div class="detail-actions">
           <a class="btn primary" href="#/q/${cfg.id}">开始测试</a>
-          ${unlocked ? '' : '<a class="btn ghost" href="#/unlock">解锁全部 20 款 · ¥5.99</a>'}
+          ${unlocked ? '' : '<a class="btn ghost" href="#/unlock">解锁全部 20 款 · ¥3.99</a>'}
         </div>
       </div>
 
@@ -374,57 +374,59 @@ function unlockView() {
   document.body.dataset.view = 'unlock';
   const unlocked = Store.isUnlocked();
 
+  const payUrl = String(window.SOUL_PAY_URL || '').trim();
+  const live = Ent.configured();
+
   $('#view').innerHTML = `
     <div class="detail fade-in">
       <div class="detail-hero" style="text-align:center">
         <div class="eyebrow">SOUL LAB · 全部解锁</div>
         <h1>一次解锁 20 款测试</h1>
         <p style="margin-left:auto;margin-right:auto">完整报告：性格底色、匹配理由、隐藏优势、趣味彩蛋、可保存的结果卡片。</p>
-        <div style="font-size:44px;font-weight:600;margin:6px 0 2px">¥5.99</div>
-        <div class="dim" style="font-size:12px">一次买断 · 含后续新增测试 · 支持换设备找回</div>
+        <div style="font-size:48px;font-weight:600;margin:6px 0 2px">¥3.99</div>
+        <div class="dim" style="font-size:12px">一次买断 · 含后续新增测试</div>
         <div class="detail-actions" style="justify-content:center;margin-top:18px">
           ${unlocked
             ? '<span class="chip on">已解锁，去挑一个测试吧</span>'
-            : '<button class="btn primary" id="pay">去支付（演示）</button>'}
+            : (payUrl
+                ? `<a class="btn primary" href="${payUrl}" target="_blank" rel="noopener">去购买 · ¥3.99</a>`
+                : '<button class="btn primary" id="pay">去支付（演示）</button>')}
+          ${unlocked ? '' : '<button class="btn ghost" id="redeem">我有兑换码</button>'}
           <a class="btn ghost" href="#/">回到首页</a>
         </div>
       </div>
 
       <section class="detail-section">
         <h3>包含什么</h3>
-        <p>20 款测试的完整报告，全部由固定规则计算；新增测试自动包含，不用再次付费。</p>
+        <p>20 款测试的完整报告，全部由固定规则计算；新增测试自动包含，不用再次付费。购买后你会收到一个兑换码，在站内输入即可解锁。</p>
       </section>
 
       <section class="detail-section">
-        <h3>${Ent.configured() ? '怎么解锁' : '演示说明'}</h3>
-        ${Ent.configured()
-          ? '<p>购买后会收到一个兑换码，回到这一页输入即可解锁。权益绑定当前设备，换设备请联系客服重新绑定。</p>'
-          : '<p>当前是静态演示版，没有接真实支付。点「去支付」会提示输入演示兑换码，兑换码是 <b>SOUL2026</b>。正式上线时，这一页会替换成服务端下单 + 支付回调 + 权益校验（详见项目文档第七节）。</p>'}
+        <h3>${live || payUrl ? '怎么解锁' : '演示说明'}</h3>
+        ${live || payUrl
+          ? '<p>付款成功后，系统会发给你一个兑换码（形如 SL-XXXX-XXXX）。回到这一页点「我有兑换码」输入即可，权益绑定当前设备；换设备请联系客服。</p>'
+          : '<p>当前是演示版：没有配置支付页，也没有部署核销服务。点「去支付」会提示输入演示码 <b>SOUL2026</b>。正式上线需要部署 Cloudflare Worker，并在 index.html 里填好 SOUL_API 与 SOUL_PAY_URL。</p>'}
       </section>
     </div>`;
 
+  const redeem = async () => {
+    const code = prompt(live ? '请输入兑换码（形如 SL-XXXX-XXXX）' : '演示模式：请输入兑换码（SOUL2026）');
+    if (code === null) return;
+    if (live) {
+      toast('正在核验…');
+      const r = await Ent.redeem(code);
+      if (r.ok) { Store.markUnlocked(); toast('解锁成功，20 款测试随便玩'); go('/'); }
+      else toast(r.message);
+      return;
+    }
+    if (Store.tryUnlock(code)) { toast('解锁成功，20 款测试随便玩'); go('/'); }
+    else toast('兑换码不对，演示码是 SOUL2026');
+  };
+
   const pay = $('#pay');
-  if (pay) {
-    pay.onclick = async () => {
-      const live = Ent.configured();
-      const code = prompt(live
-        ? '请输入兑换码（购买后会自动发货到你手上）'
-        : '演示模式：请输入兑换码（SOUL2026）');
-      if (code === null) return;
-
-      if (live) {
-        pay.disabled = true;
-        const r = await Ent.redeem(code);
-        pay.disabled = false;
-        if (r.ok) { Store.markUnlocked(); toast('解锁成功，20 款测试随便玩'); go('/'); }
-        else toast(r.message);
-        return;
-      }
-
-      if (Store.tryUnlock(code)) { toast('解锁成功，20 款测试随便玩'); go('/'); }
-      else toast('兑换码不对，演示码是 SOUL2026');
-    };
-  }
+  if (pay) pay.onclick = redeem;
+  const rbtn = $('#redeem');
+  if (rbtn) rbtn.onclick = redeem;
 }
 
 /* ---------------- 外壳与启动 ---------------- */
